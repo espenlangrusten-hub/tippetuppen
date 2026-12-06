@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import path from "node:path";
 import { z } from "zod";
-import { and, eq, notInArray } from "drizzle-orm";
+import { and, eq, gt, notInArray } from "drizzle-orm";
 import { DATA_DIR } from "@/data/load";
 import { osloDateKey } from "@/lib/dates";
 import type { Db } from "@/server/db";
@@ -150,6 +150,10 @@ export async function scheduleJuleSpecial(db: Db): Promise<{ upserted: number; s
     });
     upserted++;
   }
+
+  // Unique (game, number) means we cannot upsert 7.12 as round 1 while the old
+  // 8.12 row still holds that number. Drop future rows first; opened days stay.
+  await db.delete(s.schedule).where(and(eq(s.schedule.game, "julespesial"), gt(s.schedule.date, today)));
 
   let scheduled = 0;
   for (const puzzle of puzzles) {
