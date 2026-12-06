@@ -2598,12 +2598,12 @@
         "prompt": "Hvilket land vant OL-gull i fotball for menn i Beijing 2008, med Lionel Messi på laget?",
         "options": [
           "Belgia",
-          "Nigeria",
+          "Elfenbenskysten",
           "Argentina",
           "Brasil"
         ],
         "answer": "Argentina",
-        "fact": "Ángel Di María scoret finalens eneste mål mot Nigeria.",
+        "fact": "Ángel Di María scoret finalens eneste mål.",
         "sources": [
           {
             "title": "Wikipedia (engelsk): Football at the 2008 Summer Olympics – Men's tournament",
@@ -6397,7 +6397,7 @@
           "Valencia"
         ],
         "answer": "Barcelona",
-        "fact": "Camp Nou åpnet i 1957 og ble gjenåpnet etter ombygging i 2026.",
+        "fact": "Camp Nou åpnet i 1957 og ble delvis gjenåpnet 22. november 2025 etter ombygging; hele stadion ferdigstilles i 2028.",
         "sources": [
           {
             "title": "Wikipedia (engelsk): Camp Nou",
