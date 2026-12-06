@@ -9,20 +9,23 @@ export function StatsView({ today }: { today: string }) {
   const [finn, setFinn] = useState<GameRecord[]>([]);
   const [genius, setGenius] = useState<GameRecord[]>([]);
   const [gull, setGull] = useState<GameRecord[]>([]);
+  const [jule, setJule] = useState<GameRecord[]>([]);
   useEffect(() => {
     setMxi(loadRecords("mangler-xi"));
     setMal(loadRecords("maalloes"));
     setFinn(loadRecords("finn-spilleren"));
     setGenius(loadRecords("trener-genius"));
     setGull(loadRecords("gullordet"));
+    setJule(loadRecords("julespesial"));
   }, []);
-  const all = [...mxi, ...mal, ...finn, ...genius, ...gull];
+  const all = [...mxi, ...mal, ...finn, ...genius, ...gull, ...jule];
   const streak = computeStreak(all, today);
   const sMxi = computeStreak(mxi, today);
   const sMal = computeStreak(mal, today);
   const sFinn = computeStreak(finn, today);
   const sGenius = computeStreak(genius, today);
   const sGull = computeStreak(gull, today);
+  const sJule = computeStreak(jule, today);
   const officialMxi = mxi.filter((r) => !r.archive);
   const officialMal = mal.filter((r) => !r.archive);
   const avg = (xs: number[]) => (xs.length ? Math.round((xs.reduce((a, b) => a + b, 0) / xs.length) * 10) / 10 : null);
@@ -89,6 +92,15 @@ export function StatsView({ today }: { today: string }) {
           <Stat label="Snitt poeng" value={avg(genius.map((r) => r.score))?.toString() ?? "–"} small />
         </div>
         <p className="mt-2 text-xs text-mist">Rekke: {sGenius.current} · beste {sGenius.best}</p>
+      </section>
+      <section className="card p-4">
+        <h2 className="font-display text-2xl font-bold uppercase">🎄 Julespesial</h2>
+        <div className="mt-2 grid grid-cols-3 gap-3">
+          <Stat label="Spilt" value={String(jule.length)} small />
+          <Stat label="15 av 15" value={String(jule.filter((r) => r.won).length)} small />
+          <Stat label="Snitt poeng" value={avg(jule.map((r) => r.score))?.toString() ?? "–"} small />
+        </div>
+        <p className="mt-2 text-xs text-mist">Rekke: {sJule.current} · beste {sJule.best}</p>
       </section>
       <section className="card p-4">
         <h2 className="font-display text-2xl font-bold uppercase">🟩 Gullordet</h2>

@@ -47,6 +47,7 @@ const KAISER_GAME_LABEL: Record<string, string> = {
   straffespark: "Elfmeter",
   gullordet: "Goldwort",
   "trener-genius": "Trainer-Genie",
+  "weihnachts-special": "Weihnachts-Special",
 };
 
 export const REPORT_GAME_LABEL: Record<string, string> = {
@@ -56,6 +57,7 @@ export const REPORT_GAME_LABEL: Record<string, string> = {
   straffespark: "Straffespark",
   gullordet: "Gullordet",
   "trener-genius": "Trener Genius",
+  julespesial: "Julespesial",
   kjappen: "Kjappen",
 };
 

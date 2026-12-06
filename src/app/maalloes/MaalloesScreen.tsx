@@ -7,6 +7,7 @@ import { formatDateNo } from "@/lib/dates";
 import { BASE_PATH } from "@/lib/site";
 import type { CSSProperties } from "react";
 import design from "@/components/maalloes/Maalloes.module.css";
+import { SeasonEyebrow, SeasonHeroDecor } from "@/components/layout/JuleSesong";
 
 export function MaalloesScreen() {
   const params = useSearchParams();
@@ -22,8 +23,9 @@ export function MaalloesScreen() {
         "--game-art": `url("${BASE_PATH}/design/goal.webp")`,
       } as CSSProperties}
     >
-      <div className={design.heading}>
-        <p className={design.eyebrow}>Fotballkunnskap <span>•</span> Hver dag <span>•</span> Målløs</p>
+      <div className={`${design.heading} season-surface`}>
+        <SeasonHeroDecor />
+      <SeasonEyebrow className={design.eyebrow} tail="Målløs" />
         <h1 className={design.title}>
           Målløs{state.status === "ready" && state.isArchive && <span> #{state.puzzle.number}</span>}
         </h1>

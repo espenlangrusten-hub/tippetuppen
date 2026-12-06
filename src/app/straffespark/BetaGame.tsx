@@ -12,6 +12,7 @@ import {
   type BetaQuestion,
 } from "@/lib/straffespark-beta";
 import design from "./Straffespark.module.css";
+import { SeasonHeroDecor, useJuleSesong } from "@/components/layout/JuleSesong";
 
 export function BetaGame({ pool }: { pool: BetaQuestion[] }) {
   // Keep the server-rendered shell date-neutral. The browser resolves Oslo's calendar
@@ -23,6 +24,7 @@ export function BetaGame({ pool }: { pool: BetaQuestion[] }) {
   const [results, setResults] = useState<boolean[]>([]);
   const [mediaError, setMediaError] = useState(false);
   const heading = useRef<HTMLHeadingElement>(null);
+  const xmas = useJuleSesong();
 
   useEffect(() => {
     let timer: ReturnType<typeof setTimeout> | null = null;
@@ -74,8 +76,9 @@ export function BetaGame({ pool }: { pool: BetaQuestion[] }) {
   }
 
   const intro = (
-    <header className={design.hero}>
-      <span className={design.badge}>Dagens runde</span>
+    <header className={`${design.hero} season-surface`}>
+      <SeasonHeroDecor />
+      <span className={design.badge}>{xmas ? "Julerunde" : "Dagens runde"}</span>
       <h1 className="mt-3 font-display text-4xl font-bold uppercase">Straffespark, 5 kjappe</h1>
       <p className="mt-2 text-sm text-mist">
         Fem nye spørsmål hver dag. Samme spørsmål kommer ikke tilbake før det har gått minst {MIN_STRAFFESPARK_REPEAT_DAYS} dager.

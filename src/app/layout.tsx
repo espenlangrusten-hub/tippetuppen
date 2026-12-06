@@ -1,7 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import "./reference-redesign.css";
+import "./jule-sesong.css";
 import { Header } from "@/components/layout/Header";
+import { JuleSesongRoot } from "@/components/layout/JuleSesong";
 import { Footer } from "@/components/layout/Footer";
 import { ConsentProvider } from "@/components/consent/ConsentProvider";
 import { PageViewBeacon } from "@/components/analytics/Beacon";
@@ -49,6 +51,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="antialiased">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
         <ConsentProvider>
+          <JuleSesongRoot />
           <Header />
           <main className="site-main">{children}</main>
           <Footer />
