@@ -23,7 +23,7 @@ export function useJuleSesong(): boolean {
   return open;
 }
 
-/** Toggles `html.xmas-season` for the season window 7–31 Dec (Europe/Oslo); gone automatically from 1 January. */
+/** Toggles `html.xmas-season` for the season window 6–31 Dec (Europe/Oslo); gone automatically from 1 January. */
 export function JuleSesongRoot() {
   const open = useJuleSesong();
 

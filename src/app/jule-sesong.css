@@ -1,5 +1,5 @@
 /* Site-wide Christmas chrome. Applied only when <html> has .xmas-season,
-   which a client component sets from the Europe/Oslo date (7–31 December).
+   which a client component sets from the Europe/Oslo date (6–31 December).
    Outside the window, and before hydration, none of this is visible.
    Pixel snow is CSS-only (no canvas) so mobile stays light. */
 

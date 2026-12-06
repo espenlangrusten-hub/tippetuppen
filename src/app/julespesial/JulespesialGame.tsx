@@ -119,7 +119,7 @@ export function JulespesialGame() {
       <div className={s.stage}>
         <header className={s.header}>
           <div>
-            <p className={s.kicker}>Julespesial · 8.–31. desember</p>
+            <p className={s.kicker}>Julespesial · 7.–30. desember</p>
             <h1>Jule<span>spesial</span></h1>
             <p>Fem lette, fem middels og fem vanskelige spørsmål. Poengene teller i månedsligaen.</p>
           </div>
@@ -133,7 +133,7 @@ export function JulespesialGame() {
         {closed && (
           <section className={s.closed}>
             <h2>Julespesialen er stengt</h2>
-            <p>Julespesialen går fra 8. til 31. desember 2026. Utenom denne perioden vises den ikke på forsiden.</p>
+            <p>Julespesialen går fra 7. til 30. desember 2026. Utenom denne perioden vises den ikke på forsiden.</p>
             <Link className={s.primary} href="/" style={{ marginTop: 22, maxWidth: 280 }}>Til forsiden</Link>
           </section>
         )}
@@ -272,7 +272,7 @@ export function JulespesialGame() {
             <button className={s.primary} onClick={() => void share()}>Del resultatet ↗</button>
             {shareText && <p className={s.shareText} role="status">{shareText}</p>}
             <div className={s.resultLinks}><Link href="/liga/">Se månedsligaen →</Link><Link href="/">Flere spill →</Link></div>
-            <p className={s.note}>Nye spørsmål kl. 00.00 norsk tid · til og med 31. desember</p>
+            <p className={s.note}>Nye spørsmål kl. 00.00 norsk tid · til og med 30. desember</p>
           </section>
         )}
       </div>

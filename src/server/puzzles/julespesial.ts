@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import path from "node:path";
 import { z } from "zod";
-import { and, eq } from "drizzle-orm";
+import { and, eq, notInArray } from "drizzle-orm";
 import { DATA_DIR } from "@/data/load";
 import { osloDateKey } from "@/lib/dates";
 import type { Db } from "@/server/db";
@@ -160,7 +160,8 @@ export async function scheduleJuleSpecial(db: Db): Promise<{ upserted: number; s
       .select({ date: s.schedule.date, locked: s.schedule.locked, puzzleId: s.schedule.puzzleId })
       .from(s.schedule)
       .where(and(eq(s.schedule.game, "julespesial"), eq(s.schedule.date, date)));
-    if (existing[0]?.locked) continue;
+    // Future locked rows may be rewritten (e.g. the window moved); a day that has already opened stays frozen.
+    if (existing[0]?.locked && date <= today) continue;
     await db
       .insert(s.schedule)
       .values({ game: "julespesial", date, number, puzzleId: puzzle.id, locked: true })
@@ -170,5 +171,7 @@ export async function scheduleJuleSpecial(db: Db): Promise<{ upserted: number; s
       });
     scheduled++;
   }
+  const keep = juleDates();
+  await db.delete(s.schedule).where(and(eq(s.schedule.game, "julespesial"), notInArray(s.schedule.date, keep)));
   return { upserted, scheduled };
 }

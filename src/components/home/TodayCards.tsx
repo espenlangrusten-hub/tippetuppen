@@ -105,7 +105,7 @@ export function TodayCards() {
             <div className={s.xmasCopy}>
               <p className={s.xmasKicker}>Julespesial · {formatDateNo(special.today)}</p>
               <h2>Jule<span>spesial</span></h2>
-              <p>Fem lette, fem middels og fem vanskelige spørsmål. Poengene teller i ligaen — helt til 31. desember.</p>
+              <p>Fem lette, fem middels og fem vanskelige spørsmål. Poengene teller i ligaen — helt til 30. desember.</p>
             </div>
             <span className={s.xmasCta}>
               {done.julespesial ? "Se resultat" : "Spill Julespesialen"} <span aria-hidden="true">→</span>

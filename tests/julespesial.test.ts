@@ -48,26 +48,28 @@ function playLevel(state: JuleState, level: "lett" | "middels" | "vanskelig", co
 }
 
 describe("Julespesial period", () => {
-  it("is open from 8 through 31 December 2026 and hidden otherwise", () => {
-    expect(isJuleOpen("2026-12-07")).toBe(false);
-    expect(isJuleOpen("2026-12-08")).toBe(true);
+  it("is open from 7 through 30 December 2026 and hidden otherwise", () => {
+    expect(isJuleOpen("2026-12-06")).toBe(false);
+    expect(isJuleOpen("2026-12-07")).toBe(true);
     expect(isJuleOpen("2026-12-24")).toBe(true);
-    expect(isJuleOpen("2026-12-31")).toBe(true);
+    expect(isJuleOpen("2026-12-30")).toBe(true);
+    expect(isJuleOpen("2026-12-31")).toBe(false);
     expect(isJuleOpen("2027-01-01")).toBe(false);
     expect(isJuleOpen("2025-12-24")).toBe(false);
     expect(isJuleOpen("not-a-date")).toBe(false);
-    expect(juleRoundNumber("2026-12-07")).toBeNull();
-    expect(juleRoundNumber("2026-12-08")).toBe(1);
-    expect(juleRoundNumber("2026-12-31")).toBe(24);
+    expect(juleRoundNumber("2026-12-06")).toBeNull();
+    expect(juleRoundNumber("2026-12-07")).toBe(1);
+    expect(juleRoundNumber("2026-12-30")).toBe(24);
+    expect(juleRoundNumber("2026-12-31")).toBeNull();
     const days = juleDates();
     expect(days).toHaveLength(24);
     expect(days[0]).toBe(JULE_START);
     expect(days.at(-1)).toBe(JULE_END);
   });
 
-  it("shows seasonal decor from 7 December and removes it automatically on 1 January", () => {
-    expect(isJuleSeason("2026-12-06")).toBe(false);
-    expect(isJuleSeason("2026-12-07")).toBe(true);
+  it("shows seasonal decor from 6 December and removes it automatically on 1 January", () => {
+    expect(isJuleSeason("2026-12-05")).toBe(false);
+    expect(isJuleSeason("2026-12-06")).toBe(true);
     expect(isJuleSeason("2026-12-31")).toBe(true);
     expect(isJuleSeason("2027-01-01")).toBe(false);
   });
