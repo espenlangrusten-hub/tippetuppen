@@ -1,9 +1,9 @@
 [
   {
-    "date": "2026-12-08",
+    "date": "2026-12-07",
     "questions": [
       {
-        "id": "jul-2026-12-08-lett-1",
+        "id": "jul-2026-12-07-lett-1",
         "level": "lett",
         "prompt": "Hvilken klubb er Johan Cruyff mest forbundet med i Nederland?",
         "options": [
@@ -22,7 +22,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-08-lett-2",
+        "id": "jul-2026-12-07-lett-2",
         "level": "lett",
         "prompt": "Hvilken tysk klubb gikk Harry Kane til fra Tottenham i 2023?",
         "options": [
@@ -41,7 +41,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-08-lett-3",
+        "id": "jul-2026-12-07-lett-3",
         "level": "lett",
         "prompt": "Hvilket kontinentalmesterskap spilles mellom landslagene i Sør-Amerika?",
         "options": [
@@ -60,7 +60,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-08-lett-4",
+        "id": "jul-2026-12-07-lett-4",
         "level": "lett",
         "prompt": "Hvilken London-klubb gikk Guro Reiten til fra LSK Kvinner i 2019?",
         "options": [
@@ -79,7 +79,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-08-lett-5",
+        "id": "jul-2026-12-07-lett-5",
         "level": "lett",
         "prompt": "Hvilket land kommer Robert Lewandowski fra?",
         "options": [
@@ -98,7 +98,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-08-middels-1",
+        "id": "jul-2026-12-07-middels-1",
         "level": "middels",
         "prompt": "Hvilken norsk klubb nådde semifinalen i Europa League sesongen 2024/25?",
         "options": [
@@ -117,7 +117,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-08-middels-2",
+        "id": "jul-2026-12-07-middels-2",
         "level": "middels",
         "prompt": "Hvem var Spanias kaptein da landet vant VM i 2010?",
         "options": [
@@ -136,7 +136,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-08-middels-3",
+        "id": "jul-2026-12-07-middels-3",
         "level": "middels",
         "prompt": "Hvilken klubb vant Champions League i 2015 etter 3–1 over Juventus i Berlin?",
         "options": [
@@ -155,7 +155,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-08-middels-4",
+        "id": "jul-2026-12-07-middels-4",
         "level": "middels",
         "prompt": "Hvem ble kåret til beste spiller (Golden Ball) i VM for kvinner 1995?",
         "options": [
@@ -174,7 +174,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-08-middels-5",
+        "id": "jul-2026-12-07-middels-5",
         "level": "middels",
         "prompt": "Hvilken klubb vant Premier League sesongen 2024/25?",
         "options": [
@@ -193,7 +193,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-08-vanskelig-1",
+        "id": "jul-2026-12-07-vanskelig-1",
         "level": "vanskelig",
         "prompt": "Hvilken engelsk klubb vant den første UEFA-cupen, i 1972, i en helengelsk finale?",
         "options": [
@@ -212,7 +212,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-08-vanskelig-2",
+        "id": "jul-2026-12-07-vanskelig-2",
         "level": "vanskelig",
         "prompt": "Hvilket land vant EM for menn både i 1972 og 1980?",
         "options": [
@@ -231,7 +231,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-08-vanskelig-3",
+        "id": "jul-2026-12-07-vanskelig-3",
         "level": "vanskelig",
         "prompt": "Hvilket land vant VM for kvinner i 2019 i Frankrike?",
         "options": [
@@ -250,7 +250,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-08-vanskelig-4",
+        "id": "jul-2026-12-07-vanskelig-4",
         "level": "vanskelig",
         "prompt": "Hvilket land ble nummer tre i VM 2026 etter 6–4 over Frankrike i bronsefinalen?",
         "options": [
@@ -269,7 +269,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-08-vanskelig-5",
+        "id": "jul-2026-12-07-vanskelig-5",
         "level": "vanskelig",
         "prompt": "Hvem ble toppscorer i EM for kvinner 1987 med tre mål, da Norge vant på hjemmebane?",
         "options": [
@@ -290,10 +290,10 @@
     ]
   },
   {
-    "date": "2026-12-09",
+    "date": "2026-12-08",
     "questions": [
       {
-        "id": "jul-2026-12-09-lett-1",
+        "id": "jul-2026-12-08-lett-1",
         "level": "lett",
         "prompt": "Hvilket lands landslag har kallenavnet «Oranje»?",
         "options": [
@@ -312,7 +312,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-09-lett-2",
+        "id": "jul-2026-12-08-lett-2",
         "level": "lett",
         "prompt": "Hvilken spiller er kjent som «CR7»?",
         "options": [
@@ -331,7 +331,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-09-lett-3",
+        "id": "jul-2026-12-08-lett-3",
         "level": "lett",
         "prompt": "Hvilken klubb spiller hjemmekampene på Santiago Bernabéu?",
         "options": [
@@ -350,7 +350,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-09-lett-4",
+        "id": "jul-2026-12-08-lett-4",
         "level": "lett",
         "prompt": "Hvilken norsk spiller vant Champions League for kvinner med Barcelona i 2021?",
         "options": [
@@ -369,7 +369,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-09-lett-5",
+        "id": "jul-2026-12-08-lett-5",
         "level": "lett",
         "prompt": "Hvilken engelsk klubb har kallenavnet «Spurs»?",
         "options": [
@@ -388,7 +388,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-09-middels-1",
+        "id": "jul-2026-12-08-middels-1",
         "level": "middels",
         "prompt": "Hvilket land vant EM for menn i 2004, som store outsidere?",
         "options": [
@@ -407,7 +407,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-09-middels-2",
+        "id": "jul-2026-12-08-middels-2",
         "level": "middels",
         "prompt": "Hvilket land tapte 1–2 for Norge i 1981 i kampen kjent for Lilleliens «Your boys took a hell of a beating»?",
         "options": [
@@ -426,7 +426,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-09-middels-3",
+        "id": "jul-2026-12-08-middels-3",
         "level": "middels",
         "prompt": "Hvilket land vant VM for kvinner både i 2003 og 2007?",
         "options": [
@@ -445,7 +445,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-09-middels-4",
+        "id": "jul-2026-12-08-middels-4",
         "level": "middels",
         "prompt": "Hvilket land vant Norge 1–0 over i EM-finalen for kvinner i 1993?",
         "options": [
@@ -464,7 +464,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-09-middels-5",
+        "id": "jul-2026-12-08-middels-5",
         "level": "middels",
         "prompt": "Hvilke to land arrangerte EM for menn i 2008?",
         "options": [
@@ -483,7 +483,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-09-vanskelig-1",
+        "id": "jul-2026-12-08-vanskelig-1",
         "level": "vanskelig",
         "prompt": "Hvilken norsk keeper reddet straffe fra Bruno Guimarães da Norge slo Brasil i åttedelsfinalen i VM 2026?",
         "options": [
@@ -502,7 +502,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-09-vanskelig-2",
+        "id": "jul-2026-12-08-vanskelig-2",
         "level": "vanskelig",
         "prompt": "Hvilket land vant U20-VM i 2019, turneringen der Erling Haaland scoret ni mål mot Honduras?",
         "options": [
@@ -521,7 +521,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-09-vanskelig-3",
+        "id": "jul-2026-12-08-vanskelig-3",
         "level": "vanskelig",
         "prompt": "Hvilken spansk klubb fra Galicia har tilnavnet «Os Celestes» – de himmelblå?",
         "options": [
@@ -540,7 +540,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-09-vanskelig-4",
+        "id": "jul-2026-12-08-vanskelig-4",
         "level": "vanskelig",
         "prompt": "Hvilket land vant EM 1984 på hjemmebane, med Michel Platini som toppscorer med ni mål?",
         "options": [
@@ -559,7 +559,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-09-vanskelig-5",
+        "id": "jul-2026-12-08-vanskelig-5",
         "level": "vanskelig",
         "prompt": "Hvilket land vant OL-gull i fotball for kvinner i Paris 2024?",
         "options": [
@@ -580,10 +580,10 @@
     ]
   },
   {
-    "date": "2026-12-10",
+    "date": "2026-12-09",
     "questions": [
       {
-        "id": "jul-2026-12-10-lett-1",
+        "id": "jul-2026-12-09-lett-1",
         "level": "lett",
         "prompt": "I hvilket land ligger klubben Lyon, der Ada Hegerberg har spilt?",
         "options": [
@@ -602,7 +602,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-10-lett-2",
+        "id": "jul-2026-12-09-lett-2",
         "level": "lett",
         "prompt": "Hvilken keeper ble kåret til VM 2022s beste keeper etter redningen i finalens siste minutt?",
         "options": [
@@ -621,7 +621,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-10-lett-3",
+        "id": "jul-2026-12-09-lett-3",
         "level": "lett",
         "prompt": "Hvilken klubb vant Champions League i 2025 med 5–0 i finalen mot Inter?",
         "options": [
@@ -640,7 +640,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-10-lett-4",
+        "id": "jul-2026-12-09-lett-4",
         "level": "lett",
         "prompt": "Hvilken farge har kortet en spiller får som advarsel?",
         "options": [
@@ -659,7 +659,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-10-lett-5",
+        "id": "jul-2026-12-09-lett-5",
         "level": "lett",
         "prompt": "Hva heter det berømte stadionet i Rio de Janeiro der VM-finalene i 1950 og 2014 ble spilt?",
         "options": [
@@ -678,7 +678,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-10-middels-1",
+        "id": "jul-2026-12-09-middels-1",
         "level": "middels",
         "prompt": "Hvilken spansk tenåring ble kåret til beste unge spiller i EM 2024?",
         "options": [
@@ -697,7 +697,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-10-middels-2",
+        "id": "jul-2026-12-09-middels-2",
         "level": "middels",
         "prompt": "Hvilken klubb vant Champions League i 2012 etter straffer mot Bayern München på Allianz Arena?",
         "options": [
@@ -716,7 +716,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-10-middels-3",
+        "id": "jul-2026-12-09-middels-3",
         "level": "middels",
         "prompt": "Hvilket land slo Norge 1–0 i EM-finalen for kvinner i 2013?",
         "options": [
@@ -735,7 +735,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-10-middels-4",
+        "id": "jul-2026-12-09-middels-4",
         "level": "middels",
         "prompt": "I hvilket VM for menn ble videodommer (VAR) brukt for første gang?",
         "options": [
@@ -754,7 +754,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-10-middels-5",
+        "id": "jul-2026-12-09-middels-5",
         "level": "middels",
         "prompt": "Hvilken klubb vant La Liga sesongen 2024/25?",
         "options": [
@@ -773,7 +773,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-10-vanskelig-1",
+        "id": "jul-2026-12-09-vanskelig-1",
         "level": "vanskelig",
         "prompt": "På hvilket stadion ble VM-finalen 2026 spilt?",
         "options": [
@@ -792,7 +792,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-10-vanskelig-2",
+        "id": "jul-2026-12-09-vanskelig-2",
         "level": "vanskelig",
         "prompt": "Hvilken nederlandsk klubb ble første fra landet til å vinne serievinnercupen, i 1970?",
         "options": [
@@ -811,7 +811,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-10-vanskelig-3",
+        "id": "jul-2026-12-09-vanskelig-3",
         "level": "vanskelig",
         "prompt": "Hvilket år ble Ullevaal Stadion åpnet?",
         "options": [
@@ -830,7 +830,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-10-vanskelig-4",
+        "id": "jul-2026-12-09-vanskelig-4",
         "level": "vanskelig",
         "prompt": "Hvilken klubb vant den siste Cupvinnercupen, i 1999?",
         "options": [
@@ -849,7 +849,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-10-vanskelig-5",
+        "id": "jul-2026-12-09-vanskelig-5",
         "level": "vanskelig",
         "prompt": "Hvem scoret kampens eneste mål i Champions League-finalen 2022 mellom Liverpool og Real Madrid?",
         "options": [
@@ -870,10 +870,10 @@
     ]
   },
   {
-    "date": "2026-12-11",
+    "date": "2026-12-10",
     "questions": [
       {
-        "id": "jul-2026-12-11-lett-1",
+        "id": "jul-2026-12-10-lett-1",
         "level": "lett",
         "prompt": "Hvilken klubb vant Premier League sesongen 2025/26, sin første ligatittel siden 2004?",
         "options": [
@@ -892,7 +892,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-11-lett-2",
+        "id": "jul-2026-12-10-lett-2",
         "level": "lett",
         "prompt": "Hvilket land kommer Kylian Mbappé fra?",
         "options": [
@@ -911,7 +911,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-11-lett-3",
+        "id": "jul-2026-12-10-lett-3",
         "level": "lett",
         "prompt": "Hvilket land spilte Didier Drogba landskamper for?",
         "options": [
@@ -930,7 +930,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-11-lett-4",
+        "id": "jul-2026-12-10-lett-4",
         "level": "lett",
         "prompt": "Hvilken legendarisk norsk spiss scoret mot Brasil og spilte for Chelsea på slutten av 1990-tallet?",
         "options": [
@@ -949,7 +949,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-11-lett-5",
+        "id": "jul-2026-12-10-lett-5",
         "level": "lett",
         "prompt": "Hvilken svensk spiss scoret for Manchester United, PSG, Barcelona og begge Milano-klubbene?",
         "options": [
@@ -968,7 +968,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-11-middels-1",
+        "id": "jul-2026-12-10-middels-1",
         "level": "middels",
         "prompt": "Hvilket land ble nummer tre i VM 2022 i Qatar?",
         "options": [
@@ -987,7 +987,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-11-middels-2",
+        "id": "jul-2026-12-10-middels-2",
         "level": "middels",
         "prompt": "Hvilket land vant VM for kvinner i 2015 etter hattrick av Carli Lloyd i finalen?",
         "options": [
@@ -1006,7 +1006,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-11-middels-3",
+        "id": "jul-2026-12-10-middels-3",
         "level": "middels",
         "prompt": "Hvilket år ble Norges Fotballforbund stiftet?",
         "options": [
@@ -1025,7 +1025,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-11-middels-4",
+        "id": "jul-2026-12-10-middels-4",
         "level": "middels",
         "prompt": "Hvilket land vant EM i 1992 etter å ha kommet inn som erstatter for Jugoslavia?",
         "options": [
@@ -1044,7 +1044,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-11-middels-5",
+        "id": "jul-2026-12-10-middels-5",
         "level": "middels",
         "prompt": "Hvilket land tapte VM-finalen for menn i 2026?",
         "options": [
@@ -1063,7 +1063,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-11-vanskelig-1",
+        "id": "jul-2026-12-10-vanskelig-1",
         "level": "vanskelig",
         "prompt": "Hvilken engelsk klubb vant serievinnercupen i 1982 med 1–0 over Bayern München i Rotterdam?",
         "options": [
@@ -1082,7 +1082,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-11-vanskelig-2",
+        "id": "jul-2026-12-10-vanskelig-2",
         "level": "vanskelig",
         "prompt": "Hvem scoret det første golden goal-målet i en stor finale, i EM-finalen 1996?",
         "options": [
@@ -1101,7 +1101,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-11-vanskelig-3",
+        "id": "jul-2026-12-10-vanskelig-3",
         "level": "vanskelig",
         "prompt": "Hvem scoret Norges mål i kvartfinalen mot England i VM 2026?",
         "options": [
@@ -1120,7 +1120,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-11-vanskelig-4",
+        "id": "jul-2026-12-10-vanskelig-4",
         "level": "vanskelig",
         "prompt": "Hvilken klubb vant den første Bundesliga-sesongen, i 1963/64?",
         "options": [
@@ -1139,7 +1139,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-11-vanskelig-5",
+        "id": "jul-2026-12-10-vanskelig-5",
         "level": "vanskelig",
         "prompt": "Hvilken klubb vant tre strake Champions League-titler fra 2016 til 2018?",
         "options": [
@@ -1160,10 +1160,10 @@
     ]
   },
   {
-    "date": "2026-12-12",
+    "date": "2026-12-11",
     "questions": [
       {
-        "id": "jul-2026-12-12-lett-1",
+        "id": "jul-2026-12-11-lett-1",
         "level": "lett",
         "prompt": "Fra hvilken klubb kom Caroline Graham Hansen til Barcelona i 2019?",
         "options": [
@@ -1182,7 +1182,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-12-lett-2",
+        "id": "jul-2026-12-11-lett-2",
         "level": "lett",
         "prompt": "Hvilken spiller har vunnet Gullballen (Ballon d'Or) flest ganger?",
         "options": [
@@ -1201,7 +1201,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-12-lett-3",
+        "id": "jul-2026-12-11-lett-3",
         "level": "lett",
         "prompt": "Hvilken klubb har Old Trafford som hjemmebane?",
         "options": [
@@ -1220,7 +1220,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-12-lett-4",
+        "id": "jul-2026-12-11-lett-4",
         "level": "lett",
         "prompt": "Hvilken klubb spiller hjemmekampene på Signal Iduna Park?",
         "options": [
@@ -1239,7 +1239,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-12-lett-5",
+        "id": "jul-2026-12-11-lett-5",
         "level": "lett",
         "prompt": "Hvilken klubb har vunnet Champions League/Europacupen for seriemestere flest ganger?",
         "options": [
@@ -1258,7 +1258,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-12-middels-1",
+        "id": "jul-2026-12-11-middels-1",
         "level": "middels",
         "prompt": "Hvilken Brann-spiller har gitt navn til Kniksenprisen?",
         "options": [
@@ -1277,7 +1277,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-12-middels-2",
+        "id": "jul-2026-12-11-middels-2",
         "level": "middels",
         "prompt": "Hvilken klubb vant Serie A 2022/23, sin første ligatittel siden Diego Maradonas tid?",
         "options": [
@@ -1296,7 +1296,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-12-middels-3",
+        "id": "jul-2026-12-11-middels-3",
         "level": "middels",
         "prompt": "Hvilken klubb vant Champions League i 2026 etter straffer mot Arsenal?",
         "options": [
@@ -1315,7 +1315,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-12-middels-4",
+        "id": "jul-2026-12-11-middels-4",
         "level": "middels",
         "prompt": "Hvilken argentinsk klubb har kallenavnet «Los Millonarios»?",
         "options": [
@@ -1334,7 +1334,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-12-middels-5",
+        "id": "jul-2026-12-11-middels-5",
         "level": "middels",
         "prompt": "Hvilken italiensk spiss scoret hattrick mot Brasil i VM 1982 og ble turneringens toppscorer?",
         "options": [
@@ -1353,7 +1353,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-12-vanskelig-1",
+        "id": "jul-2026-12-11-vanskelig-1",
         "level": "vanskelig",
         "prompt": "Hvilken klubb vant UEFA-cupfinalen i 2001 med 5–4 etter golden goal mot Alavés?",
         "options": [
@@ -1372,7 +1372,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-12-vanskelig-2",
+        "id": "jul-2026-12-11-vanskelig-2",
         "level": "vanskelig",
         "prompt": "Hvilket land slo Italia ut av VM 2002 på golden goal av Ahn Jung-hwan?",
         "options": [
@@ -1391,7 +1391,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-12-vanskelig-3",
+        "id": "jul-2026-12-11-vanskelig-3",
         "level": "vanskelig",
         "prompt": "Hvilket land vant OL-gull i fotball for menn i Paris 2024?",
         "options": [
@@ -1410,7 +1410,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-12-vanskelig-4",
+        "id": "jul-2026-12-11-vanskelig-4",
         "level": "vanskelig",
         "prompt": "Hvem scoret begge Norges mål da Norge slo vertsnasjonen Tyskland 2–0 i OL 1936?",
         "options": [
@@ -1429,7 +1429,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-12-vanskelig-5",
+        "id": "jul-2026-12-11-vanskelig-5",
         "level": "vanskelig",
         "prompt": "Hvilken nederlandsk klubb vant serievinnercupen i 1988?",
         "options": [
@@ -1450,10 +1450,10 @@
     ]
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-12",
     "questions": [
       {
-        "id": "jul-2026-12-13-lett-1",
+        "id": "jul-2026-12-12-lett-1",
         "level": "lett",
         "prompt": "Hvilket lands landslag har kallenavnet «Les Bleus»?",
         "options": [
@@ -1472,7 +1472,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-13-lett-2",
+        "id": "jul-2026-12-12-lett-2",
         "level": "lett",
         "prompt": "Fra hvilket land kommer Mohamed Salah?",
         "options": [
@@ -1491,7 +1491,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-13-lett-3",
+        "id": "jul-2026-12-12-lett-3",
         "level": "lett",
         "prompt": "Hvilken klubb deler San Siro med AC Milan?",
         "options": [
@@ -1510,7 +1510,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-13-lett-4",
+        "id": "jul-2026-12-12-lett-4",
         "level": "lett",
         "prompt": "Hvilket land vant VM for menn i 1986, med Diego Maradona som kaptein?",
         "options": [
@@ -1529,7 +1529,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-13-lett-5",
+        "id": "jul-2026-12-12-lett-5",
         "level": "lett",
         "prompt": "Hvilket land spiller Erling Haaland landskamper for?",
         "options": [
@@ -1548,7 +1548,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-13-middels-1",
+        "id": "jul-2026-12-12-middels-1",
         "level": "middels",
         "prompt": "Hvilken klubb vant FA-cupen i 2025 og tok sitt første store trofé?",
         "options": [
@@ -1567,7 +1567,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-13-middels-2",
+        "id": "jul-2026-12-12-middels-2",
         "level": "middels",
         "prompt": "Hvem scoret Spanias vinnermål i EM-finalen 2024?",
         "options": [
@@ -1586,7 +1586,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-13-middels-3",
+        "id": "jul-2026-12-12-middels-3",
         "level": "middels",
         "prompt": "Hvilken klubb vant Bundesliga sesongen 2024/25, med Harry Kane på laget?",
         "options": [
@@ -1605,7 +1605,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-13-middels-4",
+        "id": "jul-2026-12-12-middels-4",
         "level": "middels",
         "prompt": "Hvilken London-klubb spilte landslagskeeper Erik Thorstvedt for på 1990-tallet?",
         "options": [
@@ -1624,7 +1624,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-13-middels-5",
+        "id": "jul-2026-12-12-middels-5",
         "level": "middels",
         "prompt": "Hvilken spansk klubb hentet Alexander Sørloth fra Villarreal i 2024?",
         "options": [
@@ -1643,7 +1643,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-13-vanskelig-1",
+        "id": "jul-2026-12-12-vanskelig-1",
         "level": "vanskelig",
         "prompt": "Hvilket lag scoret Ada Hegerberg hattrick mot i Champions League-finalen 2019, som den første i en kvinnefinale?",
         "options": [
@@ -1662,7 +1662,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-13-vanskelig-2",
+        "id": "jul-2026-12-12-vanskelig-2",
         "level": "vanskelig",
         "prompt": "Hvem er den yngste målscoreren i en VM-finale for menn?",
         "options": [
@@ -1681,7 +1681,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-13-vanskelig-3",
+        "id": "jul-2026-12-12-vanskelig-3",
         "level": "vanskelig",
         "prompt": "Hvilken russisk spiss scoret fem mål i én VM-kamp, mot Kamerun i 1994?",
         "options": [
@@ -1700,7 +1700,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-13-vanskelig-4",
+        "id": "jul-2026-12-12-vanskelig-4",
         "level": "vanskelig",
         "prompt": "Hvem vant Ballon d'Or i 2022?",
         "options": [
@@ -1719,7 +1719,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-13-vanskelig-5",
+        "id": "jul-2026-12-12-vanskelig-5",
         "level": "vanskelig",
         "prompt": "Hvilket land arrangerte VM for menn i 1990?",
         "options": [
@@ -1740,10 +1740,10 @@
     ]
   },
   {
-    "date": "2026-12-14",
+    "date": "2026-12-13",
     "questions": [
       {
-        "id": "jul-2026-12-14-lett-1",
+        "id": "jul-2026-12-13-lett-1",
         "level": "lett",
         "prompt": "Hvilken klubb spiller i byen Liverpool og har Goodison Park som historisk hjemmebane?",
         "options": [
@@ -1762,7 +1762,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-14-lett-2",
+        "id": "jul-2026-12-13-lett-2",
         "level": "lett",
         "prompt": "Hva står forkortelsen NFF for i norsk fotball?",
         "options": [
@@ -1781,7 +1781,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-14-lett-3",
+        "id": "jul-2026-12-13-lett-3",
         "level": "lett",
         "prompt": "Fra hvilket land kommer Luka Modrić?",
         "options": [
@@ -1800,7 +1800,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-14-lett-4",
+        "id": "jul-2026-12-13-lett-4",
         "level": "lett",
         "prompt": "Hvilket land vant VM for menn i 2014 i Brasil?",
         "options": [
@@ -1819,7 +1819,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-14-lett-5",
+        "id": "jul-2026-12-13-lett-5",
         "level": "lett",
         "prompt": "Hvilken klubb har kallenavnet «Los Blancos» – de hvite?",
         "options": [
@@ -1838,7 +1838,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-14-middels-1",
+        "id": "jul-2026-12-13-middels-1",
         "level": "middels",
         "prompt": "Hvem er Arsenals bestescorer gjennom tidene?",
         "options": [
@@ -1857,7 +1857,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-14-middels-2",
+        "id": "jul-2026-12-13-middels-2",
         "level": "middels",
         "prompt": "Hvilken spiller ble utvist i VM-finalen 2006 etter å ha skallet Marco Materazzi?",
         "options": [
@@ -1876,7 +1876,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-14-middels-3",
+        "id": "jul-2026-12-13-middels-3",
         "level": "middels",
         "prompt": "Hvilken klubb vant Conference League i 2023 mot Fiorentina i Praha?",
         "options": [
@@ -1895,7 +1895,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-14-middels-4",
+        "id": "jul-2026-12-13-middels-4",
         "level": "middels",
         "prompt": "Hvilket land vant VM i 1950 etter den avgjørende kampen kjent som «Maracanazo»?",
         "options": [
@@ -1914,7 +1914,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-14-middels-5",
+        "id": "jul-2026-12-13-middels-5",
         "level": "middels",
         "prompt": "Hvilket år spilte Norges herrer sitt første VM-sluttspill?",
         "options": [
@@ -1933,7 +1933,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-14-vanskelig-1",
+        "id": "jul-2026-12-13-vanskelig-1",
         "level": "vanskelig",
         "prompt": "Hvilket land vant Copa América både i 2015 og 2016, begge gangene etter finaleseier mot Argentina?",
         "options": [
@@ -1952,7 +1952,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-14-vanskelig-2",
+        "id": "jul-2026-12-13-vanskelig-2",
         "level": "vanskelig",
         "prompt": "Hvem scoret golden goal-målet som avgjorde EM-finalen 2000 mellom Frankrike og Italia?",
         "options": [
@@ -1971,7 +1971,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-14-vanskelig-3",
+        "id": "jul-2026-12-13-vanskelig-3",
         "level": "vanskelig",
         "prompt": "Hvem scoret hattrick i VM-finalen 1966?",
         "options": [
@@ -1990,7 +1990,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-14-vanskelig-4",
+        "id": "jul-2026-12-13-vanskelig-4",
         "level": "vanskelig",
         "prompt": "Hvilket resultat endte Norges første landskamp, mot Sverige i Göteborg i 1908?",
         "options": [
@@ -2009,7 +2009,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-14-vanskelig-5",
+        "id": "jul-2026-12-13-vanskelig-5",
         "level": "vanskelig",
         "prompt": "Hvilket land vant Asiacupen som ble spilt i 2024?",
         "options": [
@@ -2030,10 +2030,10 @@
     ]
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-14",
     "questions": [
       {
-        "id": "jul-2026-12-15-lett-1",
+        "id": "jul-2026-12-14-lett-1",
         "level": "lett",
         "prompt": "Hvilken amerikansk klubb gikk Lionel Messi til i 2023?",
         "options": [
@@ -2052,7 +2052,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-15-lett-2",
+        "id": "jul-2026-12-14-lett-2",
         "level": "lett",
         "prompt": "Hva kalles det når én spiller scorer tre mål i samme kamp?",
         "options": [
@@ -2071,7 +2071,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-15-lett-3",
+        "id": "jul-2026-12-14-lett-3",
         "level": "lett",
         "prompt": "Hva heter den øverste divisjonen for kvinner i norsk fotball?",
         "options": [
@@ -2090,7 +2090,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-15-lett-4",
+        "id": "jul-2026-12-14-lett-4",
         "level": "lett",
         "prompt": "Hvilken klubb gikk Kylian Mbappé til fra Paris Saint-Germain i 2024?",
         "options": [
@@ -2109,7 +2109,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-15-lett-5",
+        "id": "jul-2026-12-14-lett-5",
         "level": "lett",
         "prompt": "Hvilket land vant EM for kvinner i 2025 i Sveits?",
         "options": [
@@ -2128,7 +2128,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-15-middels-1",
+        "id": "jul-2026-12-14-middels-1",
         "level": "middels",
         "prompt": "Hvilken klubb i Saudi-Arabia gikk Cristiano Ronaldo til i januar 2023?",
         "options": [
@@ -2147,7 +2147,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-15-middels-2",
+        "id": "jul-2026-12-14-middels-2",
         "level": "middels",
         "prompt": "Hvem hadde rekorden for flest mål for Norges herrelandslag i over 80 år, før Erling Haaland tok den i 2024?",
         "options": [
@@ -2166,7 +2166,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-15-middels-3",
+        "id": "jul-2026-12-14-middels-3",
         "level": "middels",
         "prompt": "Hvilken klubb vant Serie A sesongen 2024/25?",
         "options": [
@@ -2185,7 +2185,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-15-middels-4",
+        "id": "jul-2026-12-14-middels-4",
         "level": "middels",
         "prompt": "Hvilket land vant det første EM for menn, i 1960?",
         "options": [
@@ -2204,7 +2204,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-15-middels-5",
+        "id": "jul-2026-12-14-middels-5",
         "level": "middels",
         "prompt": "Hvilke to land arrangerte EM for menn i 2012?",
         "options": [
@@ -2223,7 +2223,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-15-vanskelig-1",
+        "id": "jul-2026-12-14-vanskelig-1",
         "level": "vanskelig",
         "prompt": "Hvilket land vant det første Nations League-sluttspillet for menn, i 2019?",
         "options": [
@@ -2242,7 +2242,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-15-vanskelig-2",
+        "id": "jul-2026-12-14-vanskelig-2",
         "level": "vanskelig",
         "prompt": "Hvilket land tapte bronsefinalen mot Norge i OL 1936?",
         "options": [
@@ -2261,7 +2261,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-15-vanskelig-3",
+        "id": "jul-2026-12-14-vanskelig-3",
         "level": "vanskelig",
         "prompt": "Hvilken Chelsea-kaptein skled og skjøt i stolpen på en avgjørende straffe i Champions League-finalen 2008?",
         "options": [
@@ -2280,7 +2280,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-15-vanskelig-4",
+        "id": "jul-2026-12-14-vanskelig-4",
         "level": "vanskelig",
         "prompt": "Hvilken engelskmann vant Ballon d'Or i 2001?",
         "options": [
@@ -2299,7 +2299,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-15-vanskelig-5",
+        "id": "jul-2026-12-14-vanskelig-5",
         "level": "vanskelig",
         "prompt": "Hvilken fransk spiller vant Ballon d'Or tre år på rad, fra 1983 til 1985?",
         "options": [
@@ -2320,10 +2320,10 @@
     ]
   },
   {
-    "date": "2026-12-16",
+    "date": "2026-12-15",
     "questions": [
       {
-        "id": "jul-2026-12-16-lett-1",
+        "id": "jul-2026-12-15-lett-1",
         "level": "lett",
         "prompt": "Hvilken klubb kalles «Die Roten» og har vunnet Bundesliga flest ganger?",
         "options": [
@@ -2342,7 +2342,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-16-lett-2",
+        "id": "jul-2026-12-15-lett-2",
         "level": "lett",
         "prompt": "Hvilken farge er det på Bodø/Glimts hjemmedrakt?",
         "options": [
@@ -2361,7 +2361,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-16-lett-3",
+        "id": "jul-2026-12-15-lett-3",
         "level": "lett",
         "prompt": "Hva heter det europeiske fotballforbundet?",
         "options": [
@@ -2380,7 +2380,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-16-lett-4",
+        "id": "jul-2026-12-15-lett-4",
         "level": "lett",
         "prompt": "Hvilket land vant VM for menn i 2010, det første som ble spilt i Afrika?",
         "options": [
@@ -2399,7 +2399,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-16-lett-5",
+        "id": "jul-2026-12-15-lett-5",
         "level": "lett",
         "prompt": "Hvilken klubb har kallenavnet «Blaugrana»?",
         "options": [
@@ -2418,7 +2418,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-16-middels-1",
+        "id": "jul-2026-12-15-middels-1",
         "level": "middels",
         "prompt": "Hvilken klubb vant Europa League i 2026 med 3–0 over Freiburg?",
         "options": [
@@ -2437,7 +2437,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-16-middels-2",
+        "id": "jul-2026-12-15-middels-2",
         "level": "middels",
         "prompt": "Hvilken klubb vant det første klubb-VM med 32 lag, i USA i 2025?",
         "options": [
@@ -2456,7 +2456,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-16-middels-3",
+        "id": "jul-2026-12-15-middels-3",
         "level": "middels",
         "prompt": "Hvilken klubb vant den første Premier League-sesongen, 1992/93?",
         "options": [
@@ -2475,7 +2475,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-16-middels-4",
+        "id": "jul-2026-12-15-middels-4",
         "level": "middels",
         "prompt": "Hvem ble toppscorer i VM 2026 med ti mål?",
         "options": [
@@ -2494,7 +2494,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-16-middels-5",
+        "id": "jul-2026-12-15-middels-5",
         "level": "middels",
         "prompt": "Hvilket afrikansk land vant OL-gull i fotball for menn i Atlanta 1996?",
         "options": [
@@ -2517,7 +2517,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-16-vanskelig-1",
+        "id": "jul-2026-12-15-vanskelig-1",
         "level": "vanskelig",
         "prompt": "Hvilken skotsk klubb spilte Roald «Kniksen» Jensen for?",
         "options": [
@@ -2536,7 +2536,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-16-vanskelig-2",
+        "id": "jul-2026-12-15-vanskelig-2",
         "level": "vanskelig",
         "prompt": "Hvem scoret det aller første målet i VM-historien, i 1930?",
         "options": [
@@ -2555,7 +2555,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-16-vanskelig-3",
+        "id": "jul-2026-12-15-vanskelig-3",
         "level": "vanskelig",
         "prompt": "Hvem ble kåret til beste spiller (Golden Ball) i VM for kvinner 2019?",
         "options": [
@@ -2574,7 +2574,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-16-vanskelig-4",
+        "id": "jul-2026-12-15-vanskelig-4",
         "level": "vanskelig",
         "prompt": "Hvilken klubb vant den første engelske ligaen i 1888/89 uten å tape en kamp?",
         "options": [
@@ -2593,7 +2593,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-16-vanskelig-5",
+        "id": "jul-2026-12-15-vanskelig-5",
         "level": "vanskelig",
         "prompt": "Hvilket land vant OL-gull i fotball for menn i Beijing 2008, med Lionel Messi på laget?",
         "options": [
@@ -2614,10 +2614,10 @@
     ]
   },
   {
-    "date": "2026-12-17",
+    "date": "2026-12-16",
     "questions": [
       {
-        "id": "jul-2026-12-17-lett-1",
+        "id": "jul-2026-12-16-lett-1",
         "level": "lett",
         "prompt": "Hvor lang er en ordinær fotballkamp for voksne, uten tilleggstid?",
         "options": [
@@ -2636,7 +2636,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-17-lett-2",
+        "id": "jul-2026-12-16-lett-2",
         "level": "lett",
         "prompt": "Hvilket land kommer Kevin De Bruyne fra?",
         "options": [
@@ -2655,7 +2655,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-17-lett-3",
+        "id": "jul-2026-12-16-lett-3",
         "level": "lett",
         "prompt": "Hvilket lands landslag har kallenavnet «The Three Lions»?",
         "options": [
@@ -2674,7 +2674,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-17-lett-4",
+        "id": "jul-2026-12-16-lett-4",
         "level": "lett",
         "prompt": "Hvilket nummer har Erling Haaland på ryggen i Manchester City?",
         "options": [
@@ -2693,7 +2693,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-17-lett-5",
+        "id": "jul-2026-12-16-lett-5",
         "level": "lett",
         "prompt": "Hvilket lands landslag har kallenavnet «Azzurri»?",
         "options": [
@@ -2712,7 +2712,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-17-middels-1",
+        "id": "jul-2026-12-16-middels-1",
         "level": "middels",
         "prompt": "Hvem vant toppscorerprisen (Golden Boot) i VM 2022 med åtte mål?",
         "options": [
@@ -2731,7 +2731,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-17-middels-2",
+        "id": "jul-2026-12-16-middels-2",
         "level": "middels",
         "prompt": "Hvem vant Gullballen (Ballon d'Or) for menn i 2024?",
         "options": [
@@ -2750,7 +2750,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-17-middels-3",
+        "id": "jul-2026-12-16-middels-3",
         "level": "middels",
         "prompt": "Hvem scoret Tysklands vinnermål i VM-finalen 2014?",
         "options": [
@@ -2769,7 +2769,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-17-middels-4",
+        "id": "jul-2026-12-16-middels-4",
         "level": "middels",
         "prompt": "Hvilket land slo Norge 2–1 i den første VM-finalen for kvinner, i 1991?",
         "options": [
@@ -2788,7 +2788,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-17-middels-5",
+        "id": "jul-2026-12-16-middels-5",
         "level": "middels",
         "prompt": "Hvilken spansk spiller vant Gullballen for kvinner i 2023, 2024 og 2025?",
         "options": [
@@ -2807,7 +2807,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-17-vanskelig-1",
+        "id": "jul-2026-12-16-vanskelig-1",
         "level": "vanskelig",
         "prompt": "Hvilket land vant VM for kvinner i 2011 etter straffer mot USA i finalen?",
         "options": [
@@ -2826,7 +2826,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-17-vanskelig-2",
+        "id": "jul-2026-12-16-vanskelig-2",
         "level": "vanskelig",
         "prompt": "Hvilket lag tapte 2–8 for Bayern München i kvartfinalen i Champions League 2020?",
         "options": [
@@ -2845,7 +2845,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-17-vanskelig-3",
+        "id": "jul-2026-12-16-vanskelig-3",
         "level": "vanskelig",
         "prompt": "Hvilken spiller scoret 91 mål i kalenderåret 2012, ny rekord?",
         "options": [
@@ -2864,7 +2864,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-17-vanskelig-4",
+        "id": "jul-2026-12-16-vanskelig-4",
         "level": "vanskelig",
         "prompt": "Hvem ble toppscorer i VM for kvinner 1995 med seks mål?",
         "options": [
@@ -2883,7 +2883,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-17-vanskelig-5",
+        "id": "jul-2026-12-16-vanskelig-5",
         "level": "vanskelig",
         "prompt": "Hvem har scoret flest mål i VM for kvinner gjennom tidene, med 17 mål?",
         "options": [
@@ -2904,10 +2904,10 @@
     ]
   },
   {
-    "date": "2026-12-18",
+    "date": "2026-12-17",
     "questions": [
       {
-        "id": "jul-2026-12-18-lett-1",
+        "id": "jul-2026-12-17-lett-1",
         "level": "lett",
         "prompt": "Hvilken klubb vant Champions League i 2023, Pep Guardiolas første med klubben?",
         "options": [
@@ -2926,7 +2926,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-18-lett-2",
+        "id": "jul-2026-12-17-lett-2",
         "level": "lett",
         "prompt": "Hvilket land vant VM for menn i 2026?",
         "options": [
@@ -2945,7 +2945,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-18-lett-3",
+        "id": "jul-2026-12-17-lett-3",
         "level": "lett",
         "prompt": "Hvilken spiller bar nummer 10 og ledet Argentina til VM-gull i 2022?",
         "options": [
@@ -2964,7 +2964,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-18-lett-4",
+        "id": "jul-2026-12-17-lett-4",
         "level": "lett",
         "prompt": "I hvilken by holder Rosenborg til?",
         "options": [
@@ -2983,7 +2983,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-18-lett-5",
+        "id": "jul-2026-12-17-lett-5",
         "level": "lett",
         "prompt": "Hvilket land arrangerte VM for menn i 2014?",
         "options": [
@@ -3002,7 +3002,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-18-middels-1",
+        "id": "jul-2026-12-17-middels-1",
         "level": "middels",
         "prompt": "Hvilken klubb vant Europa League i 2025 etter 1–0 over Manchester United i Bilbao?",
         "options": [
@@ -3021,7 +3021,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-18-middels-2",
+        "id": "jul-2026-12-17-middels-2",
         "level": "middels",
         "prompt": "Hvilken klubb vant Champions League for kvinner i 2025 med 1–0 over Barcelona i Lisboa?",
         "options": [
@@ -3040,7 +3040,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-18-middels-3",
+        "id": "jul-2026-12-17-middels-3",
         "level": "middels",
         "prompt": "Hvor gammel var Martin Ødegaard da han debuterte for Norges A-landslag i 2014?",
         "options": [
@@ -3059,7 +3059,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-18-middels-4",
+        "id": "jul-2026-12-17-middels-4",
         "level": "middels",
         "prompt": "I hvilken by skjedde flyulykken i februar 1958 som tok livet av åtte Manchester United-spillere?",
         "options": [
@@ -3078,7 +3078,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-18-middels-5",
+        "id": "jul-2026-12-17-middels-5",
         "level": "middels",
         "prompt": "Hvilken plass var Norges herrer på FIFA-rankingen i 1993 og 1995, den beste noensinne?",
         "options": [
@@ -3097,7 +3097,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-18-vanskelig-1",
+        "id": "jul-2026-12-17-vanskelig-1",
         "level": "vanskelig",
         "prompt": "Hvem scoret Norges første mål i et VM-sluttspill, i 1–2-tapet mot Italia i 1938?",
         "options": [
@@ -3116,7 +3116,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-18-vanskelig-2",
+        "id": "jul-2026-12-17-vanskelig-2",
         "level": "vanskelig",
         "prompt": "Hvilket år ble verdens første offisielle landskamp spilt, mellom Skottland og England?",
         "options": [
@@ -3135,7 +3135,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-18-vanskelig-3",
+        "id": "jul-2026-12-17-vanskelig-3",
         "level": "vanskelig",
         "prompt": "Hvilket land vant Africa Cup of Nations på hjemmebane i 2024?",
         "options": [
@@ -3154,7 +3154,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-18-vanskelig-4",
+        "id": "jul-2026-12-17-vanskelig-4",
         "level": "vanskelig",
         "prompt": "Hvem scoret Englands vinnermål i EM-finalen for kvinner 2022?",
         "options": [
@@ -3173,7 +3173,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-18-vanskelig-5",
+        "id": "jul-2026-12-17-vanskelig-5",
         "level": "vanskelig",
         "prompt": "Hvilken klubb vant Conference League i 2026 etter 1–0 over Rayo Vallecano?",
         "options": [
@@ -3194,10 +3194,10 @@
     ]
   },
   {
-    "date": "2026-12-19",
+    "date": "2026-12-18",
     "questions": [
       {
-        "id": "jul-2026-12-19-lett-1",
+        "id": "jul-2026-12-18-lett-1",
         "level": "lett",
         "prompt": "Hvem scoret «Guds hånd»-målet mot England i VM 1986?",
         "options": [
@@ -3216,7 +3216,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-19-lett-2",
+        "id": "jul-2026-12-18-lett-2",
         "level": "lett",
         "prompt": "Hvilket land vant det første VM i fotball for menn, i 1930?",
         "options": [
@@ -3235,7 +3235,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-19-lett-3",
+        "id": "jul-2026-12-18-lett-3",
         "level": "lett",
         "prompt": "Hvilken klubb i Nederland spilte Martin Ødegaard for på lån fra 2017 til 2018?",
         "options": [
@@ -3254,7 +3254,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-19-lett-4",
+        "id": "jul-2026-12-18-lett-4",
         "level": "lett",
         "prompt": "Hvilken klubb har Anfield som hjemmebane?",
         "options": [
@@ -3273,7 +3273,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-19-lett-5",
+        "id": "jul-2026-12-18-lett-5",
         "level": "lett",
         "prompt": "Hvor mange spillere har hvert lag på banen ved kampstart i fotball?",
         "options": [
@@ -3292,7 +3292,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-19-middels-1",
+        "id": "jul-2026-12-18-middels-1",
         "level": "middels",
         "prompt": "Hvilken klubb vant Champions League i 2013 i en helt tysk finale på Wembley?",
         "options": [
@@ -3311,7 +3311,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-19-middels-2",
+        "id": "jul-2026-12-18-middels-2",
         "level": "middels",
         "prompt": "Hvilket land slo Argentina 2–1 i åpningskampen i VM 2022, en av VM-historiens største overraskelser?",
         "options": [
@@ -3330,7 +3330,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-19-middels-3",
+        "id": "jul-2026-12-18-middels-3",
         "level": "middels",
         "prompt": "Hvilket år vant Norges kvinnelandslag EM for første gang?",
         "options": [
@@ -3349,7 +3349,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-19-middels-4",
+        "id": "jul-2026-12-18-middels-4",
         "level": "middels",
         "prompt": "Hvilken klubb vant den første finalen under navnet Champions League, i 1993?",
         "options": [
@@ -3368,7 +3368,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-19-middels-5",
+        "id": "jul-2026-12-18-middels-5",
         "level": "middels",
         "prompt": "Hvilken norsk midtbanespiller, far til en verdensstjerne, spilte for Nottingham Forest, Leeds og Manchester City?",
         "options": [
@@ -3387,7 +3387,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-19-vanskelig-1",
+        "id": "jul-2026-12-18-vanskelig-1",
         "level": "vanskelig",
         "prompt": "Hvilket land tapte Norge 1–4 mot i den siste gruppekampen i VM 2026?",
         "options": [
@@ -3406,7 +3406,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-19-vanskelig-2",
+        "id": "jul-2026-12-18-vanskelig-2",
         "level": "vanskelig",
         "prompt": "På hvilket stadion ble Real Madrids 7–3-finale mot Eintracht Frankfurt i 1960 spilt?",
         "options": [
@@ -3425,7 +3425,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-19-vanskelig-3",
+        "id": "jul-2026-12-18-vanskelig-3",
         "level": "vanskelig",
         "prompt": "Hvilken spiller scoret seiersmålet for Vest-Tyskland i VM-finalen 1990?",
         "options": [
@@ -3444,7 +3444,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-19-vanskelig-4",
+        "id": "jul-2026-12-18-vanskelig-4",
         "level": "vanskelig",
         "prompt": "Hvilken engelsk storklubb ble slått ut av Viking i UEFA-cupen 2002/03?",
         "options": [
@@ -3463,7 +3463,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-19-vanskelig-5",
+        "id": "jul-2026-12-18-vanskelig-5",
         "level": "vanskelig",
         "prompt": "Hvilken rumensk klubb vant serievinnercupen i 1986 etter at keeperen reddet fire straffer?",
         "options": [
@@ -3484,10 +3484,10 @@
     ]
   },
   {
-    "date": "2026-12-20",
+    "date": "2026-12-19",
     "questions": [
       {
-        "id": "jul-2026-12-20-lett-1",
+        "id": "jul-2026-12-19-lett-1",
         "level": "lett",
         "prompt": "Hvilken klubb spiller hjemmekampene på Allianz Arena i München?",
         "options": [
@@ -3506,7 +3506,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-20-lett-2",
+        "id": "jul-2026-12-19-lett-2",
         "level": "lett",
         "prompt": "Hvilken klubb gikk Cristiano Ronaldo til fra Sporting i 2003?",
         "options": [
@@ -3525,7 +3525,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-20-lett-3",
+        "id": "jul-2026-12-19-lett-3",
         "level": "lett",
         "prompt": "Hvilken hovedfarge har Norges herrelandslag på hjemmedrakten?",
         "options": [
@@ -3544,7 +3544,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-20-lett-4",
+        "id": "jul-2026-12-19-lett-4",
         "level": "lett",
         "prompt": "Hvilket land vant VM for menn i 1998 på hjemmebane?",
         "options": [
@@ -3563,7 +3563,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-20-lett-5",
+        "id": "jul-2026-12-19-lett-5",
         "level": "lett",
         "prompt": "Hvilket land vant både EM 2008, VM 2010 og EM 2012?",
         "options": [
@@ -3582,7 +3582,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-20-middels-1",
+        "id": "jul-2026-12-19-middels-1",
         "level": "middels",
         "prompt": "Hvilken klubb solgte Virgil van Dijk til Liverpool i januar 2018?",
         "options": [
@@ -3601,7 +3601,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-20-middels-2",
+        "id": "jul-2026-12-19-middels-2",
         "level": "middels",
         "prompt": "Fra hvilken belgisk klubb kjøpte RB Leipzig Antonio Nusa i 2024?",
         "options": [
@@ -3620,7 +3620,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-20-middels-3",
+        "id": "jul-2026-12-19-middels-3",
         "level": "middels",
         "prompt": "Hvilken italiensk klubb vant Serie A i 1987 og 1990 med Diego Maradona?",
         "options": [
@@ -3639,7 +3639,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-20-middels-4",
+        "id": "jul-2026-12-19-middels-4",
         "level": "middels",
         "prompt": "Hvilken tysk kaptein, kalt «Der Kaiser», løftet VM-pokalen i 1974?",
         "options": [
@@ -3658,7 +3658,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-20-middels-5",
+        "id": "jul-2026-12-19-middels-5",
         "level": "middels",
         "prompt": "Hvilken spiller vant Gullballen i 2018 og brøt Messi og Ronaldos tiår lange dominans?",
         "options": [
@@ -3677,7 +3677,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-20-vanskelig-1",
+        "id": "jul-2026-12-19-vanskelig-1",
         "level": "vanskelig",
         "prompt": "Hvem sto i mål for Norge da laget vant OL-gull for kvinner i 2000?",
         "options": [
@@ -3696,7 +3696,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-20-vanskelig-2",
+        "id": "jul-2026-12-19-vanskelig-2",
         "level": "vanskelig",
         "prompt": "Hvilken keeper reddet tre straffer da AC Milan slo Juventus i Champions League-finalen 2003?",
         "options": [
@@ -3715,7 +3715,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-20-vanskelig-3",
+        "id": "jul-2026-12-19-vanskelig-3",
         "level": "vanskelig",
         "prompt": "Hvilket land vant OL-gull i fotball for kvinner i Tokyo-lekene 2020, spilt i 2021?",
         "options": [
@@ -3734,7 +3734,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-20-vanskelig-4",
+        "id": "jul-2026-12-19-vanskelig-4",
         "level": "vanskelig",
         "prompt": "Hvilken klubb satte Premier League-rekord med 100 poeng sesongen 2017/18?",
         "options": [
@@ -3753,7 +3753,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-20-vanskelig-5",
+        "id": "jul-2026-12-19-vanskelig-5",
         "level": "vanskelig",
         "prompt": "Hvilken klubb har vunnet Copa Libertadores flest ganger?",
         "options": [
@@ -3774,10 +3774,10 @@
     ]
   },
   {
-    "date": "2026-12-21",
+    "date": "2026-12-20",
     "questions": [
       {
-        "id": "jul-2026-12-21-lett-1",
+        "id": "jul-2026-12-20-lett-1",
         "level": "lett",
         "prompt": "I hvilken by ligger Wembley Stadium?",
         "options": [
@@ -3796,7 +3796,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-21-lett-2",
+        "id": "jul-2026-12-20-lett-2",
         "level": "lett",
         "prompt": "Hvilket land arrangerte VM for menn i 2026 sammen med Canada og Mexico?",
         "options": [
@@ -3815,7 +3815,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-21-lett-3",
+        "id": "jul-2026-12-20-lett-3",
         "level": "lett",
         "prompt": "Hvilket land scoret Kylian Mbappé hattrick mot i VM-finalen 2022?",
         "options": [
@@ -3834,7 +3834,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-21-lett-4",
+        "id": "jul-2026-12-20-lett-4",
         "level": "lett",
         "prompt": "Hvilket land arrangerte EM for menn i 2024?",
         "options": [
@@ -3853,7 +3853,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-21-lett-5",
+        "id": "jul-2026-12-20-lett-5",
         "level": "lett",
         "prompt": "Hvilken norsk keeper spilte for Hertha Berlin fra 2014 til 2023?",
         "options": [
@@ -3872,7 +3872,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-21-middels-1",
+        "id": "jul-2026-12-20-middels-1",
         "level": "middels",
         "prompt": "Hvilken Premier League-klubb spilte Brede Hangeland for fra 2008 til 2014?",
         "options": [
@@ -3891,7 +3891,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-21-middels-2",
+        "id": "jul-2026-12-20-middels-2",
         "level": "middels",
         "prompt": "Hvilket land vant VM i 1970 og fikk beholde Jules Rimet-pokalen for godt?",
         "options": [
@@ -3910,7 +3910,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-21-middels-3",
+        "id": "jul-2026-12-20-middels-3",
         "level": "middels",
         "prompt": "Hvem er den eneste spilleren som har vunnet VM for menn tre ganger?",
         "options": [
@@ -3929,7 +3929,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-21-middels-4",
+        "id": "jul-2026-12-20-middels-4",
         "level": "middels",
         "prompt": "Hvilken klubb vant Champions League i 2006 etter 2–1 over Arsenal i Paris?",
         "options": [
@@ -3948,7 +3948,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-21-middels-5",
+        "id": "jul-2026-12-20-middels-5",
         "level": "middels",
         "prompt": "Hvem vant Gullballen (Ballon d'Or) for menn i 2025?",
         "options": [
@@ -3967,7 +3967,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-21-vanskelig-1",
+        "id": "jul-2026-12-20-vanskelig-1",
         "level": "vanskelig",
         "prompt": "Hvilken jugoslavisk klubb vant serievinnercupen i 1991 etter straffer mot Marseille?",
         "options": [
@@ -3986,7 +3986,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-21-vanskelig-2",
+        "id": "jul-2026-12-20-vanskelig-2",
         "level": "vanskelig",
         "prompt": "Hvem scoret den berømte volleyen i EM-finalen 1988?",
         "options": [
@@ -4005,7 +4005,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-21-vanskelig-3",
+        "id": "jul-2026-12-20-vanskelig-3",
         "level": "vanskelig",
         "prompt": "Hvem scoret det første hattricket i VM-historien, i 1930?",
         "options": [
@@ -4024,7 +4024,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-21-vanskelig-4",
+        "id": "jul-2026-12-20-vanskelig-4",
         "level": "vanskelig",
         "prompt": "Hvem scoret det avgjørende golden goal-målet da Norge vant OL-gull for kvinner i 2000?",
         "options": [
@@ -4043,7 +4043,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-21-vanskelig-5",
+        "id": "jul-2026-12-20-vanskelig-5",
         "level": "vanskelig",
         "prompt": "Hvem scoret Spanias vinnermål i VM-finalen 2026?",
         "options": [
@@ -4064,10 +4064,10 @@
     ]
   },
   {
-    "date": "2026-12-22",
+    "date": "2026-12-21",
     "questions": [
       {
-        "id": "jul-2026-12-22-lett-1",
+        "id": "jul-2026-12-21-lett-1",
         "level": "lett",
         "prompt": "Hvilket land vant EM for kvinner i 2022?",
         "options": [
@@ -4086,7 +4086,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-22-lett-2",
+        "id": "jul-2026-12-21-lett-2",
         "level": "lett",
         "prompt": "Hvilket land vant VM for menn i 2006?",
         "options": [
@@ -4105,7 +4105,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-22-lett-3",
+        "id": "jul-2026-12-21-lett-3",
         "level": "lett",
         "prompt": "Hvilken engelsk klubb har kallenavnet «The Gunners»?",
         "options": [
@@ -4124,7 +4124,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-22-lett-4",
+        "id": "jul-2026-12-21-lett-4",
         "level": "lett",
         "prompt": "Hvilken klubb spiller hjemmekampene på Stamford Bridge?",
         "options": [
@@ -4143,7 +4143,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-22-lett-5",
+        "id": "jul-2026-12-21-lett-5",
         "level": "lett",
         "prompt": "Hvilken by kommer Martin Ødegaard fra?",
         "options": [
@@ -4162,7 +4162,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-22-middels-1",
+        "id": "jul-2026-12-21-middels-1",
         "level": "middels",
         "prompt": "Hvilken portugisisk klubb vant Champions League i 2004 med José Mourinho som trener?",
         "options": [
@@ -4181,7 +4181,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-22-middels-2",
+        "id": "jul-2026-12-21-middels-2",
         "level": "middels",
         "prompt": "Hvem ble VM-historiens toppscorer da han scoret sitt 16. VM-mål i 2014?",
         "options": [
@@ -4200,7 +4200,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-22-middels-3",
+        "id": "jul-2026-12-21-middels-3",
         "level": "middels",
         "prompt": "Hvilket land vant Copa América i 2024 i USA?",
         "options": [
@@ -4219,7 +4219,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-22-middels-4",
+        "id": "jul-2026-12-21-middels-4",
         "level": "middels",
         "prompt": "Hvilken portugisisk klubb kjøpte Andreas Schjelderup fra Nordsjælland i 2023?",
         "options": [
@@ -4238,7 +4238,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-22-middels-5",
+        "id": "jul-2026-12-21-middels-5",
         "level": "middels",
         "prompt": "Hvilken italiensk stjerne skjøt over på den avgjørende straffen i VM-finalen 1994?",
         "options": [
@@ -4257,7 +4257,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-22-vanskelig-1",
+        "id": "jul-2026-12-21-vanskelig-1",
         "level": "vanskelig",
         "prompt": "Hvem ble toppscorer i VM 2018 med seks mål?",
         "options": [
@@ -4276,7 +4276,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-22-vanskelig-2",
+        "id": "jul-2026-12-21-vanskelig-2",
         "level": "vanskelig",
         "prompt": "Hvem scoret Premier League-historiens raskeste hattrick, på 2 minutter og 56 sekunder i 2015?",
         "options": [
@@ -4295,7 +4295,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-22-vanskelig-3",
+        "id": "jul-2026-12-21-vanskelig-3",
         "level": "vanskelig",
         "prompt": "Hvem scoret det aller første målet i Premier League, i august 1992?",
         "options": [
@@ -4314,7 +4314,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-22-vanskelig-4",
+        "id": "jul-2026-12-21-vanskelig-4",
         "level": "vanskelig",
         "prompt": "Hvem var den første norske herrespilleren med over 100 landskamper?",
         "options": [
@@ -4333,7 +4333,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-22-vanskelig-5",
+        "id": "jul-2026-12-21-vanskelig-5",
         "level": "vanskelig",
         "prompt": "Hvilket land vant EM 1976 da Antonín Panenka chippet inn den avgjørende straffen?",
         "options": [
@@ -4354,10 +4354,10 @@
     ]
   },
   {
-    "date": "2026-12-23",
+    "date": "2026-12-22",
     "questions": [
       {
-        "id": "jul-2026-12-23-lett-1",
+        "id": "jul-2026-12-22-lett-1",
         "level": "lett",
         "prompt": "Hva heter verdensfotballforbundet?",
         "options": [
@@ -4376,7 +4376,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-23-lett-2",
+        "id": "jul-2026-12-22-lett-2",
         "level": "lett",
         "prompt": "Hvilken klubb utnevnte Martin Ødegaard til kaptein i 2022?",
         "options": [
@@ -4395,7 +4395,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-23-lett-3",
+        "id": "jul-2026-12-22-lett-3",
         "level": "lett",
         "prompt": "Hvilken klubb kalles «Gamle Dame» (La Vecchia Signora)?",
         "options": [
@@ -4414,7 +4414,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-23-lett-4",
+        "id": "jul-2026-12-22-lett-4",
         "level": "lett",
         "prompt": "Hvilket land arrangerte VM for menn i 2010?",
         "options": [
@@ -4433,7 +4433,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-23-lett-5",
+        "id": "jul-2026-12-22-lett-5",
         "level": "lett",
         "prompt": "Hvilket land vant EM for menn i 2024?",
         "options": [
@@ -4452,7 +4452,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-23-middels-1",
+        "id": "jul-2026-12-22-middels-1",
         "level": "middels",
         "prompt": "Hvilken klubb vant Champions League i 2010 med José Mourinho som trener?",
         "options": [
@@ -4471,7 +4471,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-23-middels-2",
+        "id": "jul-2026-12-22-middels-2",
         "level": "middels",
         "prompt": "Hvilken klubb spilte Eusébio for i 15 sesonger og vant serievinnercupen med i 1962?",
         "options": [
@@ -4490,7 +4490,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-23-middels-3",
+        "id": "jul-2026-12-22-middels-3",
         "level": "middels",
         "prompt": "Hvilket land tapte VM-finalen for kvinner i 1995 mot Norge?",
         "options": [
@@ -4509,7 +4509,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-23-middels-4",
+        "id": "jul-2026-12-22-middels-4",
         "level": "middels",
         "prompt": "Hvilket lag tapte Champions League-finalen 2024 på Wembley mot Real Madrid?",
         "options": [
@@ -4528,7 +4528,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-23-middels-5",
+        "id": "jul-2026-12-22-middels-5",
         "level": "middels",
         "prompt": "I hvilke to land ble EM for menn i 2000 spilt?",
         "options": [
@@ -4547,7 +4547,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-23-vanskelig-1",
+        "id": "jul-2026-12-22-vanskelig-1",
         "level": "vanskelig",
         "prompt": "Hvilket land vant EM for kvinner på hjemmebane i 2017?",
         "options": [
@@ -4566,7 +4566,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-23-vanskelig-2",
+        "id": "jul-2026-12-22-vanskelig-2",
         "level": "vanskelig",
         "prompt": "Hvilken klubb vant FA-cupen i 2013, men rykket ned fra Premier League samme sesong?",
         "options": [
@@ -4585,7 +4585,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-23-vanskelig-3",
+        "id": "jul-2026-12-22-vanskelig-3",
         "level": "vanskelig",
         "prompt": "Hvilket land slo England 6–3 på Wembley i 1953, Englands første hjemmetap mot et land utenfor De britiske øyer?",
         "options": [
@@ -4604,7 +4604,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-23-vanskelig-4",
+        "id": "jul-2026-12-22-vanskelig-4",
         "level": "vanskelig",
         "prompt": "Hvem scoret Norges mål i 1–2-tapet mot USA i VM-finalen for kvinner 1991?",
         "options": [
@@ -4623,7 +4623,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-23-vanskelig-5",
+        "id": "jul-2026-12-22-vanskelig-5",
         "level": "vanskelig",
         "prompt": "Hvilken tysk klubb vant den første finalen i UEFA Women's Champions League under det navnet, i 2010?",
         "options": [
@@ -4644,10 +4644,10 @@
     ]
   },
   {
-    "date": "2026-12-24",
+    "date": "2026-12-23",
     "questions": [
       {
-        "id": "jul-2026-12-24-lett-1",
+        "id": "jul-2026-12-23-lett-1",
         "level": "lett",
         "prompt": "Hvilken klubb vant Premier League sesongen 2019/20 og avsluttet en 30 år lang ventetid på ligatittel?",
         "options": [
@@ -4666,7 +4666,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-24-lett-2",
+        "id": "jul-2026-12-23-lett-2",
         "level": "lett",
         "prompt": "Hvilken klubb spiller hjemmekampene på Etihad Stadium i Manchester?",
         "options": [
@@ -4685,7 +4685,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-24-lett-3",
+        "id": "jul-2026-12-23-lett-3",
         "level": "lett",
         "prompt": "Hvilken spiller scoret det avgjørende straffesparket da Argentina vant VM-finalen 2022?",
         "options": [
@@ -4704,7 +4704,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-24-lett-4",
+        "id": "jul-2026-12-23-lett-4",
         "level": "lett",
         "prompt": "Hvilken klubb i Danmark ble Norges landslagssjef Ståle Solbakken kjent som trener for?",
         "options": [
@@ -4723,7 +4723,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-24-lett-5",
+        "id": "jul-2026-12-23-lett-5",
         "level": "lett",
         "prompt": "Hvilket land ble nummer tre i VM 2018 i Russland – sin beste plassering noensinne?",
         "options": [
@@ -4742,7 +4742,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-24-middels-1",
+        "id": "jul-2026-12-23-middels-1",
         "level": "middels",
         "prompt": "Hvem vant Ballon d'Or for menn i 2026?",
         "options": [
@@ -4761,7 +4761,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-24-middels-2",
+        "id": "jul-2026-12-23-middels-2",
         "level": "middels",
         "prompt": "Hvor mange mål scoret Erling Haaland mot Honduras i U20-VM 2019?",
         "options": [
@@ -4780,7 +4780,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-24-middels-3",
+        "id": "jul-2026-12-23-middels-3",
         "level": "middels",
         "prompt": "Hvem har scoret flest mål i Premier League gjennom tidene?",
         "options": [
@@ -4799,7 +4799,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-24-middels-4",
+        "id": "jul-2026-12-23-middels-4",
         "level": "middels",
         "prompt": "Hvilken klubb vant Europa League i 2019 etter 4–1 over Arsenal i Baku?",
         "options": [
@@ -4818,7 +4818,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-24-middels-5",
+        "id": "jul-2026-12-23-middels-5",
         "level": "middels",
         "prompt": "Hvilken norsk klubb spilte i gruppespillet i Champions League for første gang i 1995/96?",
         "options": [
@@ -4837,7 +4837,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-24-vanskelig-1",
+        "id": "jul-2026-12-23-vanskelig-1",
         "level": "vanskelig",
         "prompt": "Hvilken klubb vant det første norske seriemesterskapet, Norgesserien 1937/38?",
         "options": [
@@ -4856,7 +4856,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-24-vanskelig-2",
+        "id": "jul-2026-12-23-vanskelig-2",
         "level": "vanskelig",
         "prompt": "Hvilken klubb vant den første finalen under navnet Europa League, i 2010?",
         "options": [
@@ -4875,7 +4875,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-24-vanskelig-3",
+        "id": "jul-2026-12-23-vanskelig-3",
         "level": "vanskelig",
         "prompt": "Hvem scoret Bayern Münchens vinnermål i Champions League-finalen 2020 mot Paris Saint-Germain?",
         "options": [
@@ -4894,7 +4894,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-24-vanskelig-4",
+        "id": "jul-2026-12-23-vanskelig-4",
         "level": "vanskelig",
         "prompt": "Hvem scoret fem mål på ni minutter for Bayern München mot Wolfsburg i 2015?",
         "options": [
@@ -4913,7 +4913,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-24-vanskelig-5",
+        "id": "jul-2026-12-23-vanskelig-5",
         "level": "vanskelig",
         "prompt": "Hvem scoret Spanias mål i EM-finalen 2008 mot Tyskland?",
         "options": [
@@ -4934,10 +4934,10 @@
     ]
   },
   {
-    "date": "2026-12-25",
+    "date": "2026-12-24",
     "questions": [
       {
-        "id": "jul-2026-12-25-lett-1",
+        "id": "jul-2026-12-24-lett-1",
         "level": "lett",
         "prompt": "Hvor mange lag spiller i Eliteserien for menn?",
         "options": [
@@ -4956,7 +4956,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-25-lett-2",
+        "id": "jul-2026-12-24-lett-2",
         "level": "lett",
         "prompt": "Hva kalles en kamp der et lag ikke slipper inn mål, på engelsk fotballspråk?",
         "options": [
@@ -4975,7 +4975,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-25-lett-3",
+        "id": "jul-2026-12-24-lett-3",
         "level": "lett",
         "prompt": "Hvilket land vant VM for kvinner i 2023?",
         "options": [
@@ -4994,7 +4994,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-25-lett-4",
+        "id": "jul-2026-12-24-lett-4",
         "level": "lett",
         "prompt": "Hvilken klubb kjøpte Neymar fra Barcelona for rekordsummen 222 millioner euro i 2017?",
         "options": [
@@ -5013,7 +5013,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-25-lett-5",
+        "id": "jul-2026-12-24-lett-5",
         "level": "lett",
         "prompt": "Hvilket land vant EM for menn som ble spilt sommeren 2021 (EM 2020)?",
         "options": [
@@ -5032,7 +5032,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-25-middels-1",
+        "id": "jul-2026-12-24-middels-1",
         "level": "middels",
         "prompt": "Hvilken klubb slo Bodø/Glimt ut i semifinalen i Europa League 2024/25?",
         "options": [
@@ -5051,7 +5051,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-25-middels-2",
+        "id": "jul-2026-12-24-middels-2",
         "level": "middels",
         "prompt": "Hvilket år vant Manchester United serievinnercupen for første gang?",
         "options": [
@@ -5070,7 +5070,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-25-middels-3",
+        "id": "jul-2026-12-24-middels-3",
         "level": "middels",
         "prompt": "Hvilken Manchester United-spiller ble utvist etter en beryktet takling på Alf-Inge Haaland i 2001?",
         "options": [
@@ -5089,7 +5089,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-25-middels-4",
+        "id": "jul-2026-12-24-middels-4",
         "level": "middels",
         "prompt": "Hvilket land vant VM for menn i 1974 på hjemmebane?",
         "options": [
@@ -5108,7 +5108,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-25-middels-5",
+        "id": "jul-2026-12-24-middels-5",
         "level": "middels",
         "prompt": "Hvilken klubb vant fire strake Premier League-titler fra 2020/21 til 2023/24?",
         "options": [
@@ -5127,7 +5127,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-25-vanskelig-1",
+        "id": "jul-2026-12-24-vanskelig-1",
         "level": "vanskelig",
         "prompt": "Hvilken brasiliansk klubb vant Copa Libertadores for første gang i 2023?",
         "options": [
@@ -5146,7 +5146,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-25-vanskelig-2",
+        "id": "jul-2026-12-24-vanskelig-2",
         "level": "vanskelig",
         "prompt": "Hvem ble toppscorer i VM 2010 med fem mål og flest målgivende?",
         "options": [
@@ -5165,7 +5165,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-25-vanskelig-3",
+        "id": "jul-2026-12-24-vanskelig-3",
         "level": "vanskelig",
         "prompt": "Hva er Norges største seier i en A-landskamp for herrer?",
         "options": [
@@ -5184,7 +5184,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-25-vanskelig-4",
+        "id": "jul-2026-12-24-vanskelig-4",
         "level": "vanskelig",
         "prompt": "Hvem har flest A-landskamper for Norges herrelandslag?",
         "options": [
@@ -5203,7 +5203,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-25-vanskelig-5",
+        "id": "jul-2026-12-24-vanskelig-5",
         "level": "vanskelig",
         "prompt": "Hvilken klubb vant serievinnercupen både i 1989 og 1990, siste med to strake titler før Real Madrid i 2017?",
         "options": [
@@ -5224,10 +5224,10 @@
     ]
   },
   {
-    "date": "2026-12-26",
+    "date": "2026-12-25",
     "questions": [
       {
-        "id": "jul-2026-12-26-lett-1",
+        "id": "jul-2026-12-25-lett-1",
         "level": "lett",
         "prompt": "Hvilket land vant VM for menn i 1966 på hjemmebane?",
         "options": [
@@ -5246,7 +5246,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-26-lett-2",
+        "id": "jul-2026-12-25-lett-2",
         "level": "lett",
         "prompt": "Hvilket land vant VM for menn i 2002 i Sør-Korea og Japan?",
         "options": [
@@ -5265,7 +5265,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-26-lett-3",
+        "id": "jul-2026-12-25-lett-3",
         "level": "lett",
         "prompt": "Hvilket land arrangerte VM for kvinner i 1995, der Norge ble verdensmester?",
         "options": [
@@ -5284,7 +5284,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-26-lett-4",
+        "id": "jul-2026-12-25-lett-4",
         "level": "lett",
         "prompt": "På hvilken dato spilles den tradisjonelle Boxing Day-runden i engelsk fotball?",
         "options": [
@@ -5303,7 +5303,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-26-lett-5",
+        "id": "jul-2026-12-25-lett-5",
         "level": "lett",
         "prompt": "Hvilken klubb vant sensasjonelt Premier League sesongen 2015/16?",
         "options": [
@@ -5322,7 +5322,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-26-middels-1",
+        "id": "jul-2026-12-25-middels-1",
         "level": "middels",
         "prompt": "Hvilket land ble i 2022 det første fra Afrika som nådde semifinalen i et VM for menn?",
         "options": [
@@ -5341,7 +5341,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-26-middels-2",
+        "id": "jul-2026-12-25-middels-2",
         "level": "middels",
         "prompt": "Hvilket land har tapt tre VM-finaler for menn – i 1974, 1978 og 2010 – uten å ha vunnet noen?",
         "options": [
@@ -5360,7 +5360,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-26-middels-3",
+        "id": "jul-2026-12-25-middels-3",
         "level": "middels",
         "prompt": "Hvilket år vant Norges herrelandslag OL-bronse i fotball?",
         "options": [
@@ -5379,7 +5379,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-26-middels-4",
+        "id": "jul-2026-12-25-middels-4",
         "level": "middels",
         "prompt": "Hvilken tysk kaptein løftet VM-pokalen i 1990?",
         "options": [
@@ -5398,7 +5398,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-26-middels-5",
+        "id": "jul-2026-12-25-middels-5",
         "level": "middels",
         "prompt": "Hvilken spiller har scoret flest mål i Champions League gjennom tidene?",
         "options": [
@@ -5417,7 +5417,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-26-vanskelig-1",
+        "id": "jul-2026-12-25-vanskelig-1",
         "level": "vanskelig",
         "prompt": "Hvilken gresk klubb vant Conference League i 2024, Hellas' første europacuptittel for klubblag?",
         "options": [
@@ -5436,7 +5436,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-26-vanskelig-2",
+        "id": "jul-2026-12-25-vanskelig-2",
         "level": "vanskelig",
         "prompt": "Hvilket tyrkisk lag ble slått ut av Rosenborg i CL-kvalifiseringen 1995/96?",
         "options": [
@@ -5455,7 +5455,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-26-vanskelig-3",
+        "id": "jul-2026-12-25-vanskelig-3",
         "level": "vanskelig",
         "prompt": "Hvilken klubb slo Chelsea 1–0 i FA-cupfinalen 2026?",
         "options": [
@@ -5474,7 +5474,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-26-vanskelig-4",
+        "id": "jul-2026-12-25-vanskelig-4",
         "level": "vanskelig",
         "prompt": "Hvilken klubb fikk bare 11 poeng i Premier League-sesongen 2007/08?",
         "options": [
@@ -5493,7 +5493,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-26-vanskelig-5",
+        "id": "jul-2026-12-25-vanskelig-5",
         "level": "vanskelig",
         "prompt": "Hvem ble i 1995 den første ikke-europeeren som vant Ballon d'Or?",
         "options": [
@@ -5514,10 +5514,10 @@
     ]
   },
   {
-    "date": "2026-12-27",
+    "date": "2026-12-26",
     "questions": [
       {
-        "id": "jul-2026-12-27-lett-1",
+        "id": "jul-2026-12-26-lett-1",
         "level": "lett",
         "prompt": "Hvilken klubb har kallenavnet «The Red Devils»?",
         "options": [
@@ -5536,7 +5536,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-27-lett-2",
+        "id": "jul-2026-12-26-lett-2",
         "level": "lett",
         "prompt": "Hvilken klubb spilte Lionel Messi for fra 2004 til 2021?",
         "options": [
@@ -5555,7 +5555,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-27-lett-3",
+        "id": "jul-2026-12-26-lett-3",
         "level": "lett",
         "prompt": "Fra hvilken klubb kjøpte Manchester City Erling Haaland sommeren 2022?",
         "options": [
@@ -5574,7 +5574,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-27-lett-4",
+        "id": "jul-2026-12-26-lett-4",
         "level": "lett",
         "prompt": "Hvilken engelsk klubb gikk en hel ligasesong uten tap i 2003/04 og fikk tilnavnet «The Invincibles»?",
         "options": [
@@ -5593,7 +5593,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-27-lett-5",
+        "id": "jul-2026-12-26-lett-5",
         "level": "lett",
         "prompt": "Hvilket år ble Premier League startet?",
         "options": [
@@ -5612,7 +5612,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-27-middels-1",
+        "id": "jul-2026-12-26-middels-1",
         "level": "middels",
         "prompt": "Hva heter hjemmebanen til Boca Juniors i Buenos Aires?",
         "options": [
@@ -5631,7 +5631,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-27-middels-2",
+        "id": "jul-2026-12-26-middels-2",
         "level": "middels",
         "prompt": "Hvem var Italias kaptein da landet vant VM i 2006, og vant også Ballon d'Or samme år?",
         "options": [
@@ -5650,7 +5650,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-27-middels-3",
+        "id": "jul-2026-12-26-middels-3",
         "level": "middels",
         "prompt": "Hvilken klubb vant Bundesliga 2023/24 uten å tape en eneste ligakamp?",
         "options": [
@@ -5669,7 +5669,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-27-middels-4",
+        "id": "jul-2026-12-26-middels-4",
         "level": "middels",
         "prompt": "Hvilken spansk klubb spilte Martin Ødegaard for på lån fra Real Madrid sesongen 2019/20?",
         "options": [
@@ -5688,7 +5688,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-27-middels-5",
+        "id": "jul-2026-12-26-middels-5",
         "level": "middels",
         "prompt": "Hvilken skotsk klubb ble den første britiske vinneren av serievinnercupen, i 1967?",
         "options": [
@@ -5707,7 +5707,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-27-vanskelig-1",
+        "id": "jul-2026-12-26-vanskelig-1",
         "level": "vanskelig",
         "prompt": "Hvilket land vant den første OL-turneringen i fotball for kvinner, i 1996?",
         "options": [
@@ -5726,7 +5726,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-27-vanskelig-2",
+        "id": "jul-2026-12-26-vanskelig-2",
         "level": "vanskelig",
         "prompt": "Hvilken spiller ble toppscorer i VM 2006 med fem mål?",
         "options": [
@@ -5745,7 +5745,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-27-vanskelig-3",
+        "id": "jul-2026-12-26-vanskelig-3",
         "level": "vanskelig",
         "prompt": "Hvem ble toppscorer i VM 1958 med rekordhøye 13 mål i én turnering?",
         "options": [
@@ -5764,7 +5764,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-27-vanskelig-4",
+        "id": "jul-2026-12-26-vanskelig-4",
         "level": "vanskelig",
         "prompt": "Hvem scoret kampens eneste mål da Norge slo USA i semifinalen i VM for kvinner 1995?",
         "options": [
@@ -5783,7 +5783,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-27-vanskelig-5",
+        "id": "jul-2026-12-26-vanskelig-5",
         "level": "vanskelig",
         "prompt": "Hvilken italiensk klubb vant den første europacupen for cupvinnere, i 1961?",
         "options": [
@@ -5804,10 +5804,10 @@
     ]
   },
   {
-    "date": "2026-12-28",
+    "date": "2026-12-27",
     "questions": [
       {
-        "id": "jul-2026-12-28-lett-1",
+        "id": "jul-2026-12-27-lett-1",
         "level": "lett",
         "prompt": "Hvilket land kommer Harry Kane fra?",
         "options": [
@@ -5826,7 +5826,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-28-lett-2",
+        "id": "jul-2026-12-27-lett-2",
         "level": "lett",
         "prompt": "Hvilken klubb vant Champions League i 2005 etter å ha ligget under 0–3 til pause mot AC Milan?",
         "options": [
@@ -5845,7 +5845,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-28-lett-3",
+        "id": "jul-2026-12-27-lett-3",
         "level": "lett",
         "prompt": "Hvilket land vant VM for menn i 2022?",
         "options": [
@@ -5864,7 +5864,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-28-lett-4",
+        "id": "jul-2026-12-27-lett-4",
         "level": "lett",
         "prompt": "I hvilken by ligger klubbene Celtic og Rangers?",
         "options": [
@@ -5883,7 +5883,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-28-lett-5",
+        "id": "jul-2026-12-27-lett-5",
         "level": "lett",
         "prompt": "I hvilken by holder Viking til?",
         "options": [
@@ -5902,7 +5902,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-28-middels-1",
+        "id": "jul-2026-12-27-middels-1",
         "level": "middels",
         "prompt": "I hvilket VM viste Johan Cruyff fram den berømte «Cruyff-vendingen» for første gang?",
         "options": [
@@ -5921,7 +5921,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-28-middels-2",
+        "id": "jul-2026-12-27-middels-2",
         "level": "middels",
         "prompt": "Hvilket landslag spilte Eusébio for?",
         "options": [
@@ -5940,7 +5940,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-28-middels-3",
+        "id": "jul-2026-12-27-middels-3",
         "level": "middels",
         "prompt": "Hvilket land slo Brasil 7–1 i VM-semifinalen i 2014?",
         "options": [
@@ -5959,7 +5959,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-28-middels-4",
+        "id": "jul-2026-12-27-middels-4",
         "level": "middels",
         "prompt": "Hvilken norsk midtstopper startet Champions League-finalen 1999 for Manchester United?",
         "options": [
@@ -5978,7 +5978,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-28-middels-5",
+        "id": "jul-2026-12-27-middels-5",
         "level": "middels",
         "prompt": "Hvilken klubb vant sin tiende europacuptittel, «La Décima», i 2014?",
         "options": [
@@ -5997,7 +5997,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-28-vanskelig-1",
+        "id": "jul-2026-12-27-vanskelig-1",
         "level": "vanskelig",
         "prompt": "Hvilken klubb spilte Lev Jasjin for gjennom hele karrieren?",
         "options": [
@@ -6016,7 +6016,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-28-vanskelig-2",
+        "id": "jul-2026-12-27-vanskelig-2",
         "level": "vanskelig",
         "prompt": "Hvilken kamerunsk spiller ble i 1994, 42 år gammel, den eldste målscoreren i VM-historien?",
         "options": [
@@ -6035,7 +6035,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-28-vanskelig-3",
+        "id": "jul-2026-12-27-vanskelig-3",
         "level": "vanskelig",
         "prompt": "Hvilket land vant Norge 3–2 over i den andre gruppekampen i VM 2026?",
         "options": [
@@ -6054,7 +6054,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-28-vanskelig-4",
+        "id": "jul-2026-12-27-vanskelig-4",
         "level": "vanskelig",
         "prompt": "Hvor mange lag deltok i det første VM, i 1930?",
         "options": [
@@ -6073,7 +6073,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-28-vanskelig-5",
+        "id": "jul-2026-12-27-vanskelig-5",
         "level": "vanskelig",
         "prompt": "Hvem ble toppscorer i VM 2014 med seks mål?",
         "options": [
@@ -6094,10 +6094,10 @@
     ]
   },
   {
-    "date": "2026-12-29",
+    "date": "2026-12-28",
     "questions": [
       {
-        "id": "jul-2026-12-29-lett-1",
+        "id": "jul-2026-12-28-lett-1",
         "level": "lett",
         "prompt": "Hvilket land kommer Virgil van Dijk fra?",
         "options": [
@@ -6116,7 +6116,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-29-lett-2",
+        "id": "jul-2026-12-28-lett-2",
         "level": "lett",
         "prompt": "Hvilken engelsk klubb er kjent som «The Toffees»?",
         "options": [
@@ -6135,7 +6135,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-29-lett-3",
+        "id": "jul-2026-12-28-lett-3",
         "level": "lett",
         "prompt": "Hvilket land arrangerte VM for menn i 2022?",
         "options": [
@@ -6154,7 +6154,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-29-lett-4",
+        "id": "jul-2026-12-28-lett-4",
         "level": "lett",
         "prompt": "Hvilken klubb vant Erling Haaland «trippelen» med i 2023 – Premier League, FA-cupen og Champions League?",
         "options": [
@@ -6173,7 +6173,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-29-lett-5",
+        "id": "jul-2026-12-28-lett-5",
         "level": "lett",
         "prompt": "Hvilket land har Zinedine Zidane spilt landskamper for?",
         "options": [
@@ -6192,7 +6192,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-29-middels-1",
+        "id": "jul-2026-12-28-middels-1",
         "level": "middels",
         "prompt": "Hvilken skotsk klubb betalte Chelsea rundt 12 millioner pund for Tore André Flo i 2000?",
         "options": [
@@ -6211,7 +6211,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-29-middels-2",
+        "id": "jul-2026-12-28-middels-2",
         "level": "middels",
         "prompt": "Hvilken engelsk klubb vant serievinnercupen både i 1979 og 1980, med Brian Clough som manager?",
         "options": [
@@ -6230,7 +6230,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-29-middels-3",
+        "id": "jul-2026-12-28-middels-3",
         "level": "middels",
         "prompt": "Hvilket land arrangerte det første VM for kvinner, i 1991?",
         "options": [
@@ -6249,7 +6249,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-29-middels-4",
+        "id": "jul-2026-12-28-middels-4",
         "level": "middels",
         "prompt": "Fra hvilken klubb kjøpte Real Madrid Jude Bellingham i 2023?",
         "options": [
@@ -6268,7 +6268,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-29-middels-5",
+        "id": "jul-2026-12-28-middels-5",
         "level": "middels",
         "prompt": "Hvilket land vant VM for menn i 1934 på hjemmebane?",
         "options": [
@@ -6287,7 +6287,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-29-vanskelig-1",
+        "id": "jul-2026-12-28-vanskelig-1",
         "level": "vanskelig",
         "prompt": "Hvilken keeper er den eneste som har vunnet Ballon d'Or?",
         "options": [
@@ -6306,7 +6306,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-29-vanskelig-2",
+        "id": "jul-2026-12-28-vanskelig-2",
         "level": "vanskelig",
         "prompt": "Hvilket land vant OL-gull i fotball for menn i Rio 2016 etter straffer mot Tyskland?",
         "options": [
@@ -6325,7 +6325,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-29-vanskelig-3",
+        "id": "jul-2026-12-28-vanskelig-3",
         "level": "vanskelig",
         "prompt": "Hvilket tyrkisk lag spilte Alexander Sørloth for på lån da han ble toppscorer i Süper Lig 2019/20?",
         "options": [
@@ -6344,7 +6344,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-29-vanskelig-4",
+        "id": "jul-2026-12-28-vanskelig-4",
         "level": "vanskelig",
         "prompt": "Hvilket lag scoret Diego Maradona «Århundrets mål» mot i VM 1986?",
         "options": [
@@ -6363,7 +6363,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-29-vanskelig-5",
+        "id": "jul-2026-12-28-vanskelig-5",
         "level": "vanskelig",
         "prompt": "Hvilket land slo Ungarn i VM-finalen 1954, kjent som «Miraklet i Bern»?",
         "options": [
@@ -6384,10 +6384,10 @@
     ]
   },
   {
-    "date": "2026-12-30",
+    "date": "2026-12-29",
     "questions": [
       {
-        "id": "jul-2026-12-30-lett-1",
+        "id": "jul-2026-12-29-lett-1",
         "level": "lett",
         "prompt": "Hvilken klubb spiller hjemmekampene på Camp Nou?",
         "options": [
@@ -6406,7 +6406,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-30-lett-2",
+        "id": "jul-2026-12-29-lett-2",
         "level": "lett",
         "prompt": "Hvilken spiller fikk kallenavnet «Il Fenomeno» – fenomenet?",
         "options": [
@@ -6425,7 +6425,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-30-lett-3",
+        "id": "jul-2026-12-29-lett-3",
         "level": "lett",
         "prompt": "Hvilket land arrangerte VM for menn i 2018?",
         "options": [
@@ -6444,7 +6444,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-30-lett-4",
+        "id": "jul-2026-12-29-lett-4",
         "level": "lett",
         "prompt": "Hvilket land vant Norge 4–1 over i sin første kamp i VM 2026?",
         "options": [
@@ -6463,7 +6463,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-30-lett-5",
+        "id": "jul-2026-12-29-lett-5",
         "level": "lett",
         "prompt": "Hvilket land vant EM for menn i 2016 i Frankrike?",
         "options": [
@@ -6482,7 +6482,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-30-middels-1",
+        "id": "jul-2026-12-29-middels-1",
         "level": "middels",
         "prompt": "Hvem scoret Spanias vinnermål i VM-finalen 2010?",
         "options": [
@@ -6501,7 +6501,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-30-middels-2",
+        "id": "jul-2026-12-29-middels-2",
         "level": "middels",
         "prompt": "Hvilken spiller scoret Englands mål i EM-finalen 2024 mot Spania?",
         "options": [
@@ -6520,7 +6520,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-30-middels-3",
+        "id": "jul-2026-12-29-middels-3",
         "level": "middels",
         "prompt": "Hvilken klubb vant Champions League i 2021 etter 1–0 mot Manchester City i Porto?",
         "options": [
@@ -6539,7 +6539,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-30-middels-4",
+        "id": "jul-2026-12-29-middels-4",
         "level": "middels",
         "prompt": "Fra hvilken klubb kom Thierry Henry til Arsenal i 1999?",
         "options": [
@@ -6558,7 +6558,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-30-middels-5",
+        "id": "jul-2026-12-29-middels-5",
         "level": "middels",
         "prompt": "Hvilken engelsk klubb spilte Morten Gamst Pedersen for fra 2004 til 2013?",
         "options": [
@@ -6577,7 +6577,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-30-vanskelig-1",
+        "id": "jul-2026-12-29-vanskelig-1",
         "level": "vanskelig",
         "prompt": "Hvilken klubb har vunnet UEFA-cupen/Europa League flest ganger?",
         "options": [
@@ -6596,7 +6596,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-30-vanskelig-2",
+        "id": "jul-2026-12-29-vanskelig-2",
         "level": "vanskelig",
         "prompt": "I hvilken by ble Champions League-finalen 2026 spilt?",
         "options": [
@@ -6615,7 +6615,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-30-vanskelig-3",
+        "id": "jul-2026-12-29-vanskelig-3",
         "level": "vanskelig",
         "prompt": "Hvilket land vant EM 1968 etter omkamp i finalen mot Jugoslavia?",
         "options": [
@@ -6634,7 +6634,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-30-vanskelig-4",
+        "id": "jul-2026-12-29-vanskelig-4",
         "level": "vanskelig",
         "prompt": "Hvilken klubb vant den aller første cupfinalen i norsk fotball, i 1902?",
         "options": [
@@ -6653,7 +6653,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-30-vanskelig-5",
+        "id": "jul-2026-12-29-vanskelig-5",
         "level": "vanskelig",
         "prompt": "Hvilket land arrangerte VM for menn i 1978 og vant det?",
         "options": [
@@ -6674,10 +6674,10 @@
     ]
   },
   {
-    "date": "2026-12-31",
+    "date": "2026-12-30",
     "questions": [
       {
-        "id": "jul-2026-12-31-lett-1",
+        "id": "jul-2026-12-30-lett-1",
         "level": "lett",
         "prompt": "Hvilken farge er kortet en dommer viser for å utvise en spiller?",
         "options": [
@@ -6696,7 +6696,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-31-lett-2",
+        "id": "jul-2026-12-30-lett-2",
         "level": "lett",
         "prompt": "Under julevåpenhvilen i 1914 spilte soldater fotball i ingenmannsland. Soldater fra hvilke to land møttes?",
         "options": [
@@ -6715,7 +6715,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-31-lett-3",
+        "id": "jul-2026-12-30-lett-3",
         "level": "lett",
         "prompt": "I hvilken by holder Brann til?",
         "options": [
@@ -6734,7 +6734,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-31-lett-4",
+        "id": "jul-2026-12-30-lett-4",
         "level": "lett",
         "prompt": "Hvilket land vant Copa América i 2021, Lionel Messis første store landslagstittel?",
         "options": [
@@ -6753,7 +6753,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-31-lett-5",
+        "id": "jul-2026-12-30-lett-5",
         "level": "lett",
         "prompt": "Hvilket land vant VM for menn i 2018?",
         "options": [
@@ -6772,7 +6772,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-31-middels-1",
+        "id": "jul-2026-12-30-middels-1",
         "level": "middels",
         "prompt": "Hvilken amerikansk klubb spilte Pelé for på 1970-tallet?",
         "options": [
@@ -6791,7 +6791,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-31-middels-2",
+        "id": "jul-2026-12-30-middels-2",
         "level": "middels",
         "prompt": "Hvilken klubb kjøpte Cristiano Ronaldo fra Manchester United i 2009 for daværende verdensrekordsum?",
         "options": [
@@ -6810,7 +6810,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-31-middels-3",
+        "id": "jul-2026-12-30-middels-3",
         "level": "middels",
         "prompt": "Hvilken klubb vant den første finalen i UEFA Conference League, i 2022?",
         "options": [
@@ -6829,7 +6829,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-31-middels-4",
+        "id": "jul-2026-12-30-middels-4",
         "level": "middels",
         "prompt": "Hvilken klubb vant Champions League-finalen 2019 mot Tottenham i Madrid?",
         "options": [
@@ -6848,7 +6848,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-31-middels-5",
+        "id": "jul-2026-12-30-middels-5",
         "level": "middels",
         "prompt": "Hvilken italiensk klubb kjøpte Jens Petter Hauge fra Bodø/Glimt i 2020, etter at han imponerte mot dem i Europa League-kvaliken?",
         "options": [
@@ -6867,7 +6867,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-31-vanskelig-1",
+        "id": "jul-2026-12-30-vanskelig-1",
         "level": "vanskelig",
         "prompt": "Hvilken klubb vant Europa League i 2024 og påførte Bayer Leverkusen sesongens eneste tap?",
         "options": [
@@ -6886,7 +6886,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-31-vanskelig-2",
+        "id": "jul-2026-12-30-vanskelig-2",
         "level": "vanskelig",
         "prompt": "Hvem scoret Norges vinnermål da Norge slo England 2–1 i VM-kvalifiseringen i 1981?",
         "options": [
@@ -6905,7 +6905,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-31-vanskelig-3",
+        "id": "jul-2026-12-30-vanskelig-3",
         "level": "vanskelig",
         "prompt": "Hvilken spiller har scoret flest landslagsmål i fotball – menn og kvinner samlet – med 190 mål?",
         "options": [
@@ -6924,7 +6924,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-31-vanskelig-4",
+        "id": "jul-2026-12-30-vanskelig-4",
         "level": "vanskelig",
         "prompt": "Hvilken klubb vant den første FA-cupfinalen, i 1872?",
         "options": [
@@ -6943,7 +6943,7 @@
         ]
       },
       {
-        "id": "jul-2026-12-31-vanskelig-5",
+        "id": "jul-2026-12-30-vanskelig-5",
         "level": "vanskelig",
         "prompt": "Hvilken brasiliansk klubb vant det første klubb-VM, i 2000?",
         "options": [

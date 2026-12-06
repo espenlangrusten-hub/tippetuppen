@@ -2,11 +2,12 @@
 /** Shared Julespesial rules. Payloads stay on the server; publicState is an allowlist. */
 import { daysBetween, isValidDateKey } from "./dates.ts";
 
-export const JULE_START = "2026-12-08";
-export const JULE_END = "2026-12-31";
+export const JULE_START = "2026-12-07";
+export const JULE_END = "2026-12-30";
 export const JULE_YEAR = 2026;
-/** Snow and seasonal decor start one day before the first quiz round and end with the event. */
-export const JULE_SEASON_START = "2026-12-07";
+/** Snow and seasonal decor can start before the first quiz round and last through New Year's Eve. */
+export const JULE_SEASON_START = "2026-12-06";
+export const JULE_SEASON_END = "2026-12-31";
 export const QUESTIONS_PER_LEVEL = 5;
 export const LEVELS = ["lett", "middels", "vanskelig"] as const;
 export type JuleLevel = (typeof LEVELS)[number];
@@ -73,12 +74,12 @@ export function isJuleOpen(dateKey: string): boolean {
   return isValidDateKey(dateKey) && dateKey >= JULE_START && dateKey <= JULE_END;
 }
 
-/** Seasonal decor window (7–31 December). Nothing seasonal renders from 1 January. */
+/** Seasonal decor window (6–31 December). Nothing seasonal renders from 1 January. */
 export function isJuleSeason(dateKey: string): boolean {
-  return isValidDateKey(dateKey) && dateKey >= JULE_SEASON_START && dateKey <= JULE_END;
+  return isValidDateKey(dateKey) && dateKey >= JULE_SEASON_START && dateKey <= JULE_SEASON_END;
 }
 
-/** 1 on 8 December, 24 on 31 December; null outside the window. */
+/** 1 on 7 December, 24 on 30 December; null outside the window. */
 export function juleRoundNumber(dateKey: string): number | null {
   if (!isJuleOpen(dateKey)) return null;
   return daysBetween(JULE_START, dateKey) + 1;

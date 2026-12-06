@@ -29,11 +29,11 @@ describe("Julespesial question bank", () => {
   const bank = loadJuleBank();
   const expected = juleDates();
 
-  it("covers each day from 8 to 31 December 2026 with 15 questions, five per level", () => {
+  it("covers each day from 7 to 30 December 2026 with 15 questions, five per level", () => {
     expect(bank.map((d) => d.date)).toEqual(expected);
     expect(expected).toHaveLength(24);
-    expect(expected[0]).toBe("2026-12-08");
-    expect(expected.at(-1)).toBe("2026-12-31");
+    expect(expected[0]).toBe("2026-12-07");
+    expect(expected.at(-1)).toBe("2026-12-30");
     for (const day of bank) {
       expect(day.questions).toHaveLength(LEVELS.length * QUESTIONS_PER_LEVEL);
       for (const level of LEVELS) {

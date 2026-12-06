@@ -90,6 +90,6 @@ for (const game of ["mangler-xi", "maalloes", "finn-spilleren", "trener-genius",
   console.log(`${game}: +${r.added} scheduled from ${from}${r.exhaustedAt ? ` (exhausted at ${r.exhaustedAt})` : ""}; runway ${runway.remainingDays} days (${runway.eligiblePuzzles} eligible, ${runway.belowPolicy} below policy).`);
 }
 const juleSchedule = await scheduleJuleSpecial(db);
-console.log(`julespesial: ${juleSchedule.upserted} puzzles pinned to 8.–31.12.2026 (${juleSchedule.scheduled} schedule rows).`);
+console.log(`julespesial: ${juleSchedule.upserted} puzzles pinned to 7.–30.12.2026 (${juleSchedule.scheduled} schedule rows).`);
 void sql;
 await handle.close();

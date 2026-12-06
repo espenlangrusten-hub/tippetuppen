@@ -26,7 +26,7 @@ function hub() {
     ok: true,
     attemptId: "e2e-jul-1",
     date: "2026-12-15",
-    number: 8,
+    number: 9,
     ranked: false,
     userId: null,
     open: true,
@@ -81,13 +81,23 @@ async function freezeAndMock(page: Page, mode: "hub" | "quiz") {
 
 test.describe("Julespesial visuals", () => {
   test("home hides the entrance outside the period", async ({ page }, info) => {
-    await page.clock.install({ time: new Date("2026-12-06T12:00:00+01:00") });
+    await page.clock.install({ time: new Date("2026-12-05T12:00:00+01:00") });
     await page.goto("/");
     await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
     await expect(page.getByRole("link", { name: /Julespesial/ })).toHaveCount(0);
     await expect(page.locator("html")).not.toHaveClass(/xmas-season/);
     await expect(page.getByText("Juletid")).toHaveCount(0);
     await page.screenshot({ path: shot("home-outside", info.project.name), fullPage: true });
+  });
+
+  test("home shows seasonal design on 6 December, but not the quiz entrance", async ({ page }, info) => {
+    await page.clock.install({ time: new Date("2026-12-06T12:00:00+01:00") });
+    await page.goto("/");
+    await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+    await expect(page.getByRole("link", { name: /Julespesial/ })).toHaveCount(0);
+    await expect(page.locator("html")).toHaveClass(/xmas-season/);
+    await expect(page.getByText("Juletid").first()).toBeVisible();
+    await page.screenshot({ path: shot("home-season-before-open", info.project.name), fullPage: true });
   });
 
   test("home shows the Julespesial entrance in period, then level select and a quiz page", async ({ page }, info) => {
