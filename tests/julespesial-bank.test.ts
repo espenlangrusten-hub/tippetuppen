@@ -83,6 +83,39 @@ describe("Julespesial question bank", () => {
     }
   });
 
+  it("does not invert the winner in «slo X» questions", () => {
+    // Cause: "Hvilket land/lag slo X" treats X as the object (the loser).
+    // Several items were written as if X were the subject ("who did X beat"),
+    // so the fact correctly said X won while no option was right.
+    const start = /^(Hvilket|Hvilken)\s+.+\s+slo(?:\s+ut)?\s+/u;
+    const forbidden = [
+      "Hvilket land slo Norge 2–1 i 1981",
+      "Hvilket land slo Norge i bronsefinalen i OL 1936",
+      "Hvilket vertsland slo Norge 2–0 i OL-kvartfinalen 1936",
+      "Hvilket land slo Norge 2–0 i VM-finalen for kvinner i 1995",
+      "Hvilket lag slo Real Madrid i Champions League-finalen 2024",
+      "Hvilket tyrkisk lag slo Rosenborg ut",
+    ];
+    for (const day of bank) {
+      for (const q of day.questions) {
+        for (const bad of forbidden) {
+          expect(q.prompt.startsWith(bad), `${q.id} still has inverted prompt`).toBe(false);
+        }
+        const m = q.prompt.match(start);
+        if (!m) continue;
+        const rest = q.prompt.slice(m[0].length);
+        const obj = rest.split(/\s+\d|[?,]|\s+i\s/)[0]?.trim();
+        if (!obj) continue;
+        const escaped = obj.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+        const factSaysObjectWon = new RegExp(`^${escaped}\\s+(vant|slo)\\b`, "u").test(q.fact);
+        expect(
+          factSaysObjectWon,
+          `inverted subject ${q.id}: prompt treats «${obj}» as loser, but fact says they won. Q: ${q.prompt} F: ${q.fact}`,
+        ).toBe(false);
+      }
+    }
+  });
+
   it("keeps the share of items where the correct option is uniquely longest around 25%", () => {
     let unique = 0;
     let amongLongest = 0;

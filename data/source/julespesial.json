@@ -51,7 +51,7 @@
           "Gold Cup"
         ],
         "answer": "Copa América",
-        "fact": "Copa América er verdens eldste turnering for landslag, først spilt i 1916.",
+        "fact": "Copa América er verdens eldste kontinentale mesterskap for landslag og ble første gang spilt i 1916.",
         "sources": [
           {
             "title": "Wikipedia (engelsk): Copa América",
@@ -409,7 +409,7 @@
       {
         "id": "jul-2026-12-09-middels-2",
         "level": "middels",
-        "prompt": "Hvilket land slo Norge 2–1 i 1981 i kampen kjent for Bjørge Lilleliens «Your boys took a hell of a beating»?",
+        "prompt": "Hvilket land tapte 1–2 for Norge i 1981 i kampen kjent for Lilleliens «Your boys took a hell of a beating»?",
         "options": [
           "Wales",
           "Skottland",
@@ -493,7 +493,7 @@
           "Mathias Dyngeland"
         ],
         "answer": "Ørjan Nyland",
-        "fact": "Nyland reddet straffen i det 15. minutt, og Haaland scoret begge målene i 2–1-seieren.",
+        "fact": "Nyland reddet straffen, og Haaland scoret begge målene i 2–1-seieren.",
         "sources": [
           {
             "title": "Wikipedia (engelsk): 2026 FIFA World Cup knockout stage",
@@ -2244,7 +2244,7 @@
       {
         "id": "jul-2026-12-15-vanskelig-2",
         "level": "vanskelig",
-        "prompt": "Hvilket land slo Norge i bronsefinalen i OL 1936?",
+        "prompt": "Hvilket land tapte bronsefinalen mot Norge i OL 1936?",
         "options": [
           "Storbritannia",
           "Østerrike",
@@ -2496,19 +2496,23 @@
       {
         "id": "jul-2026-12-16-middels-5",
         "level": "middels",
-        "prompt": "Hvilket vertsland slo Norge 2–0 i OL-kvartfinalen 1936, foran Adolf Hitler på tribunen?",
+        "prompt": "Hvilket afrikansk land vant OL-gull i fotball for menn i Atlanta 1996?",
         "options": [
-          "Polen",
-          "Tyskland",
-          "Østerrike",
-          "Italia"
+          "Kamerun",
+          "Nigeria",
+          "Ghana",
+          "Senegal"
         ],
-        "answer": "Tyskland",
-        "fact": "Magnar Isaksen scoret begge målene i den berømte seieren i Berlin.",
+        "answer": "Nigeria",
+        "fact": "Nigeria slo Argentina 3–2 i finalen.",
         "sources": [
           {
-            "title": "Wikipedia (engelsk): Football at the 1936 Summer Olympics",
-            "url": "https://en.wikipedia.org/wiki/Football_at_the_1936_Summer_Olympics"
+            "title": "Wikipedia (engelsk): Football at the 1996 Summer Olympics – Men's tournament",
+            "url": "https://en.wikipedia.org/wiki/Football_at_the_1996_Summer_Olympics_%E2%80%93_Men%27s_tournament"
+          },
+          {
+            "title": "FIFA: Nigeria the first African champion",
+            "url": "https://www.fifa.com/en/tournaments/olympicgames/paris2024/articles/nigeria-triumph-atlanta-1996"
           }
         ]
       },
@@ -3851,7 +3855,7 @@
       {
         "id": "jul-2026-12-21-lett-5",
         "level": "lett",
-        "prompt": "Hvilken norsk keeper spilte for Hertha Berlin i over ti år?",
+        "prompt": "Hvilken norsk keeper spilte for Hertha Berlin fra 2014 til 2023?",
         "options": [
           "Frode Grodås",
           "Ørjan Nyland",
@@ -4488,7 +4492,7 @@
       {
         "id": "jul-2026-12-23-middels-3",
         "level": "middels",
-        "prompt": "Hvilket land slo Norge 2–0 i VM-finalen for kvinner i 1995?",
+        "prompt": "Hvilket land tapte VM-finalen for kvinner i 1995 mot Norge?",
         "options": [
           "Tyskland",
           "Sverige",
@@ -4507,7 +4511,7 @@
       {
         "id": "jul-2026-12-23-middels-4",
         "level": "middels",
-        "prompt": "Hvilket lag slo Real Madrid i Champions League-finalen 2024 på Wembley?",
+        "prompt": "Hvilket lag tapte Champions League-finalen 2024 på Wembley mot Real Madrid?",
         "options": [
           "Liverpool",
           "Inter",
@@ -5434,7 +5438,7 @@
       {
         "id": "jul-2026-12-26-vanskelig-2",
         "level": "vanskelig",
-        "prompt": "Hvilket tyrkisk lag slo Rosenborg ut i kvalifiseringen for å nå Champions League-gruppespillet 1995/96?",
+        "prompt": "Hvilket tyrkisk lag ble slått ut av Rosenborg i CL-kvalifiseringen 1995/96?",
         "options": [
           "Galatasaray",
           "Fenerbahçe",
@@ -6393,7 +6397,7 @@
           "Valencia"
         ],
         "answer": "Barcelona",
-        "fact": "Camp Nou åpnet i 1957 og er Europas største fotballstadion.",
+        "fact": "Camp Nou åpnet i 1957 og ble gjenåpnet etter ombygging i 2026.",
         "sources": [
           {
             "title": "Wikipedia (engelsk): Camp Nou",
