@@ -2,7 +2,7 @@ import { test, expect } from "@playwright/test";
 
 test("daily Straffespark plays exactly five questions and restarts the same daily round", async ({ page }) => {
   await page.goto("/straffespark/");
-  await expect(page.getByText("Dagens runde", { exact: true })).toBeVisible();
+  await expect(page.getByText(/^(Dagens runde|Julerunde)$/)).toBeVisible();
   await expect(page.getByText(/Samme spørsmål kommer ikke tilbake før det har gått minst 100 dager/)).toBeVisible();
 
   const prompts: string[] = [];
