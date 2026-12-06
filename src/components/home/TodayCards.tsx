@@ -10,13 +10,16 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { apiGet } from "@/lib/api";
 import { BASE_PATH, type GameSlug } from "@/lib/site";
+import { formatDateNo, osloDateKey } from "@/lib/dates";
+import { isJuleOpen } from "@/lib/julespesial";
+import { SeasonEyebrow, SeasonHeroDecor, useJuleSesong } from "@/components/layout/JuleSesong";
 import { loadRecords } from "@/lib/storage";
 import { computeStreak } from "@/lib/streaks";
 import { TopPlayers } from "./TopPlayers";
 import { AccountNudge } from "./AccountNudge";
 import s from "./StadiumHome.module.css";
 
-type DailySlug = GameSlug | "trener-genius";
+type DailySlug = GameSlug | "trener-genius" | "julespesial";
 type HomeGame = {
   slug: string;
   recordSlug?: DailySlug;
@@ -42,13 +45,17 @@ const games = KJAPPEN_ENABLED ? allGames : allGames.filter((g) => g.slug !== "kj
 export function TodayCards() {
   const [done, setDone] = useState<Partial<Record<DailySlug, boolean>>>({});
   const [streak, setStreak] = useState<number | null>(null);
+  const [special, setSpecial] = useState<{ open: boolean; today: string } | null>(null);
+  const xmas = useJuleSesong();
 
   useEffect(() => {
     let active = true;
+    const today = osloDateKey();
+    setSpecial({ open: isJuleOpen(today), today });
     apiGet<{ ok: boolean; today?: string }>("/today?game=mangler-xi")
       .then((response) => {
         if (!active || !response.today) return;
-        const tracked: DailySlug[] = ["mangler-xi", "maalloes", "finn-spilleren", "gullordet", "trener-genius"];
+        const tracked: DailySlug[] = ["mangler-xi", "maalloes", "finn-spilleren", "gullordet", "trener-genius", "julespesial"];
         setStreak(computeStreak(tracked.flatMap((slug) => loadRecords(slug)), response.today).current);
         setDone(Object.fromEntries(tracked.map((slug) => [slug, loadRecords(slug).some((record) => record.date === response.today && !record.archive)])));
       })
@@ -58,9 +65,10 @@ export function TodayCards() {
 
   return (
     <div className={s.page}>
-      <section className={s.hero}>
+      <section className={`${s.hero} season-surface`}>
+        <SeasonHeroDecor />
         <div className={s.heroCopy}>
-          <p className={s.eyebrow}>Fotballkunnskap <span>•</span> Hver dag <span>•</span> For alle</p>
+          <SeasonEyebrow className={s.eyebrow} tail="For alle" />
           <h1>Dagens fotballspill — nye oppgaver hver dag<span className="sr-only"> Hvor godt kjenner du norsk fotball?</span></h1>
           <p className={s.lead}>Tippetuppen er stedet for deg som elsker fotball og gode hodebry. Seks daglige spill, nye utfordringer og en liga med venner og andre fotballnerder.</p>
           <div className={s.heroActions}>
@@ -87,6 +95,23 @@ export function TodayCards() {
           </div>
           <Link href="/arkiv/">Se alle spill <span aria-hidden="true">→</span></Link>
         </div>
+
+        {special?.open && (
+          <Link
+            href="/julespesial/"
+            className={s.xmasBanner}
+            aria-label={done.julespesial ? "Se resultat for Julespesialen" : "Spill Julespesialen"}
+          >
+            <div className={s.xmasCopy}>
+              <p className={s.xmasKicker}>Julespesial · {formatDateNo(special.today)}</p>
+              <h2>Jule<span>spesial</span></h2>
+              <p>Fem lette, fem middels og fem vanskelige spørsmål. Poengene teller i ligaen — helt til 31. desember.</p>
+            </div>
+            <span className={s.xmasCta}>
+              {done.julespesial ? "Se resultat" : "Spill Julespesialen"} <span aria-hidden="true">→</span>
+            </span>
+          </Link>
+        )}
 
         <div className={s.gameGrid}>
           {games.map((game) => {
@@ -121,7 +146,7 @@ export function TodayCards() {
                     <p>{game.description}</p>
                   </div>
                   <span className={s.gameArrow} aria-hidden="true">→</span>
-                  <small>{completed ? "✓ Fullført" : game.slug === "kjappen" ? "Spill Kjappen →" : "NYE OPPGAVER HVER DAG"}</small>
+                  <small>{completed ? "✓ Fullført" : game.slug === "kjappen" ? "Spill Kjappen →" : xmas ? "I JULETIDEN" : "NYE OPPGAVER HVER DAG"}</small>
                 </div>
               </Link>
             );

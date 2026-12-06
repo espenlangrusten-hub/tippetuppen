@@ -8,6 +8,7 @@ import { GullordetGame } from "@/components/gullordet/GullordetGame";
 import type { GullordetPublic } from "@/lib/gameTypes";
 import { formatDateNo } from "@/lib/dates";
 import s from "@/components/gullordet/Gullordet.module.css";
+import { SeasonEyebrow, SeasonHeroDecor } from "@/components/layout/JuleSesong";
 
 export function GullordetScreen() {
   const params = useSearchParams();
@@ -17,8 +18,9 @@ export function GullordetScreen() {
 
   return (
     <div className={s.page}>
-      <div className={s.heading}>
-        <p className={s.eyebrow}>Fotballkunnskap <span>•</span> Hver dag <span>•</span> Gullordet</p>
+      <div className={`${s.heading} season-surface`}>
+        <SeasonHeroDecor />
+      <SeasonEyebrow className={s.eyebrow} tail="Gullordet" />
         <h1 className={s.title}><Image src={BASE_PATH + "/gullordet/logo.webp"} alt="Gullordet" width={1000} height={500} className={s.logo} preload /></h1>
         <p className={s.subtitle}>Fem bokstaver. Seks forsøk. Dagens fasit er fotballrelatert – vanlige norske ord er også gyldige gjetninger.</p>
         {state.status === "ready" && (

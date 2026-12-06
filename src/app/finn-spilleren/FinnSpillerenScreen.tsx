@@ -7,6 +7,7 @@ import { formatDateNo } from "@/lib/dates";
 import { BASE_PATH } from "@/lib/site";
 import type { CSSProperties } from "react";
 import design from "@/components/finn-spilleren/FinnSpilleren.module.css";
+import { SeasonEyebrow, SeasonHeroDecor } from "@/components/layout/JuleSesong";
 
 export function FinnSpillerenScreen() {
   const params = useSearchParams();
@@ -20,8 +21,9 @@ export function FinnSpillerenScreen() {
       "--game-art": `url("${BASE_PATH}/design/mystery.webp")`,
     } as CSSProperties}
   >
-    <div className={design.heading}>
-      <p className={design.eyebrow}>Fotballkunnskap <span>•</span> Hver dag <span>•</span> Finn spilleren</p>
+    <div className={`${design.heading} season-surface`}>
+      <SeasonHeroDecor />
+      <SeasonEyebrow className={design.eyebrow} tail="Finn spilleren" />
       <h1 className={design.title}>Finn spilleren</h1>
       <p className={design.subtitle}>Fem hint fra vanskelig til enkelt. Hvor tidlig klarer du å finne riktig spiller?</p>
       {state.status === "ready" && <p className={design.date}>{state.isArchive ? `Arkiv · ${formatDateNo(state.puzzle.date)}` : formatDateNo(state.puzzle.date)}</p>}
