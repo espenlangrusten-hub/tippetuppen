@@ -746,7 +746,7 @@ transition:none
 }
 :global(html.xmas-season) .primary {
   background: #145743;
-  box-shadow: inset 0 0 0 1px #c4a15a;
+  box-shadow: inset 0 0 0 2px #c4a15a;
 }
 :global(html.xmas-season) .primary:hover {
   background: #0b694e;
@@ -777,7 +777,7 @@ transition:none
   }
 }
 :global(html.xmas-season) .xmasCta {
-  box-shadow: inset 0 0 0 1px #c4a15a;
+  box-shadow: inset 0 0 0 2px #c4a15a;
 }
 :global(html.xmas-season) .xmasKicker {
   color: #5a3a32;
@@ -806,16 +806,17 @@ transition:none
   content: "";
   position: absolute;
   inset: 0 0 auto;
-  height: 4px;
-  z-index: 2;
+  height: 16px;
+  z-index: 3;
   pointer-events: none;
-  background: repeating-linear-gradient(
-    90deg,
-    #145743 0 10px,
-    #145743 10px 12px,
-    #9d3b34 12px 22px,
-    #9d3b34 22px 24px
-  );
+  background:
+    radial-gradient(circle at 10% 0, #fff 7px, transparent 8px),
+    radial-gradient(circle at 28% 1px, #fff 6px, transparent 7px),
+    radial-gradient(circle at 50% 0, #fff 8px, transparent 9px),
+    radial-gradient(circle at 72% 1px, #fff 6px, transparent 7px),
+    radial-gradient(circle at 90% 0, #fff 7px, transparent 8px),
+    linear-gradient(#fff, #fff) top / 100% 5px no-repeat,
+    repeating-linear-gradient(90deg, #145743 0 10px, #c4a15a 10px 14px, #9d3b34 14px 24px) bottom / 100% 3px no-repeat;
 }
 :global(html.xmas-season) .gameCard::after {
   content: "";
@@ -824,13 +825,12 @@ transition:none
   z-index: 1;
   pointer-events: none;
   background-image:
-    radial-gradient(circle, #fff 1px, transparent 1.15px),
-    radial-gradient(circle, #efeae0 1.1px, transparent 1.2px);
-  background-size: 58px 58px, 92px 92px;
+    radial-gradient(circle, #fff 1.2px, transparent 1.35px),
+    radial-gradient(circle, #fff 1px, transparent 1.15px);
+  background-size: 48px 48px, 78px 78px;
   background-position: 8px 14px, 30px 40px;
-  opacity: 0.35;
-  mix-blend-mode: multiply;
-  animation: xmasCardFlakes 28s linear infinite;
+  opacity: 0.55;
+  animation: xmasCardFlakes 22s linear infinite;
 }
 :global(html.xmas-season) .gameCopy,
 :global(html.xmas-season) .gameArt {
@@ -849,6 +849,51 @@ transition:none
   from { background-position: 8px 14px, 30px 40px; }
   to { background-position: 8px 72px, 30px 132px; }
 }
+
+:global(html.xmas-season) .xmasGreeting {
+  margin: 0 0 10px;
+  color: #9d3b34;
+  font: italic 700 18px/1.3 Georgia, serif;
+  letter-spacing: -0.02em;
+}
+:global(html.xmas-season) .xmasGreeting::before {
+  content: "★ ";
+  color: #c4a15a;
+  font-style: normal;
+}
+:global(html.xmas-season) .friendCard,
+:global(html.xmas-season) .factCard {
+  position: relative;
+  isolation: isolate;
+  border: 1px solid #e4d8c6;
+}
+:global(html.xmas-season) .friendCard::before,
+:global(html.xmas-season) .factCard::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 14px;
+  z-index: 3;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 12% 0, #fff 7px, transparent 8px),
+    radial-gradient(circle at 40% 1px, #fff 6px, transparent 7px),
+    radial-gradient(circle at 68% 0, #fff 8px, transparent 9px),
+    radial-gradient(circle at 90% 1px, #fff 6px, transparent 7px),
+    linear-gradient(#fff, #fff) top / 100% 5px no-repeat;
+}
+:global(html.xmas-season) .friendCopy,
+:global(html.xmas-season) .factCard p,
+:global(html.xmas-season) .factKicker {
+  position: relative;
+  z-index: 2;
+}
+@media (max-width: 760px) {
+  :global(html.xmas-season) .xmasGreeting {
+    font-size: 16px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   :global(html.xmas-season) .gameCard::after {
     animation: none;

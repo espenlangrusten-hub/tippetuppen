@@ -69,6 +69,7 @@ export function TodayCards() {
         <SeasonHeroDecor />
         <div className={s.heroCopy}>
           <SeasonEyebrow className={s.eyebrow} tail="For alle" />
+          {xmas ? <p className={s.xmasGreeting}>God jul fra Tippetuppen</p> : null}
           <h1>Dagens fotballspill — nye oppgaver hver dag<span className="sr-only"> Hvor godt kjenner du norsk fotball?</span></h1>
           <p className={s.lead}>Tippetuppen er stedet for deg som elsker fotball og gode hodebry. Seks daglige spill, nye utfordringer og en liga med venner og andre fotballnerder.</p>
           <div className={s.heroActions}>
