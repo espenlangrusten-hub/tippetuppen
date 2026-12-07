@@ -7,6 +7,7 @@ import { ReferenceArt } from "./ReferenceArt";
 import { apiGet } from "@/lib/api";
 import { storedUser, type SessionUser } from "@/lib/auth";
 import { ProfileAvatar } from "@/components/profile/ProfileAvatar";
+import { SeasonHeaderDecor } from "@/components/layout/JuleSesong";
 
 type HeaderProfile = {
   avatarId: number | null;
@@ -48,6 +49,7 @@ export function Header() {
 
   return (
     <header className="stadium-header">
+      <SeasonHeaderDecor />
       <div className="stadium-header-inner">
         <Link href="/" className="stadium-brand tt-wordmark" aria-label="Tippetuppen – forsiden">
           <span className="tt-reference-logo"><ReferenceArt name="logo" /></span>

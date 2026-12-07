@@ -36,7 +36,7 @@ html.xmas-season .stadium-header::after {
     radial-gradient(circle, #efeae0 1.15px, transparent 1.25px);
   background-size: 72px 72px, 50px 50px, 100px 100px;
   background-position: 10px 8px, 34px 22px, 18px 36px;
-  opacity: 0.5;
+  opacity: 0.7;
   animation: xmas-flake-drift 24s linear infinite;
 }
 
@@ -92,7 +92,7 @@ html.xmas-season .stadium-header .tt-wordmark::after {
     radial-gradient(circle, #efeae0 1.15px, transparent 1.25px);
   background-size: 86px 86px, 54px 54px, 120px 120px;
   background-position: 8px 12px, 40px 28px, 18px 70px;
-  opacity: 0.4;
+  opacity: 0.62;
   animation: xmas-flake-drift 26s linear infinite;
 }
 
@@ -108,7 +108,7 @@ html.xmas-season .stadium-header .tt-wordmark::after {
       radial-gradient(circle, #fff 1px, transparent 1.15px),
       radial-gradient(circle, #efeae0 1.1px, transparent 1.2px);
     background-size: 64px 64px, 96px 96px;
-    opacity: 0.34;
+    opacity: 0.5;
     animation-duration: 32s;
   }
   html.xmas-season .stadium-header .tt-wordmark::after {
@@ -122,5 +122,326 @@ html.xmas-season .stadium-header .tt-wordmark::after {
   html.xmas-season .stadium-header::after,
   .xmas-flakes {
     animation: none;
+  }
+}
+
+/* Footer: same ribbon and quiet snow as the header, slightly warmer paper. */
+html.xmas-season .tt-footer {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #f7f3eb;
+}
+html.xmas-season .tt-footer::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 5px;
+  z-index: 2;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    90deg,
+    #145743 0 14px,
+    #145743 14px 16px,
+    #9d3b34 16px 30px,
+    #9d3b34 30px 32px
+  );
+}
+html.xmas-season .tt-footer::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle, #fff 1.1px, transparent 1.2px),
+    radial-gradient(circle, #efeae0 1.15px, transparent 1.25px);
+  background-size: 80px 80px, 110px 110px;
+  background-position: 16px 12px, 48px 40px;
+  opacity: 0.6;
+  animation: xmas-flake-drift 28s linear infinite;
+}
+html.xmas-season .tt-footer-inner,
+html.xmas-season .tt-footer-note {
+  position: relative;
+  z-index: 1;
+}
+html.xmas-season .tt-footer-tagline b {
+  color: #9d3b34;
+}
+
+/* A thin gold edge on the primary membership button in the header. */
+html.xmas-season .stadium-join {
+  box-shadow: inset 0 0 0 1px #c4a15a;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.xmas-season .tt-footer::after {
+    animation: none;
+  }
+}
+
+/* —— Stronger season (v2): visible snowfall, lights, baubles, sprigs, greeting —— */
+
+.xmas-snowfall {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  pointer-events: none;
+  overflow: hidden;
+}
+.xmas-fall {
+  position: absolute;
+  top: -8%;
+  left: 0;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 0.9);
+  animation: xmas-fall-down 16s linear infinite;
+}
+.xmas-fall-1 {
+  animation-duration: 14s;
+  box-shadow:
+    926px 573px 0 1px rgb(255 255 255 / 0.7),
+    1040px 601px 0 0 rgb(255 255 255 / 0.85),
+    1048px 487px 0 2px rgb(255 255 255 / 0.85),
+    192px 457px 0 1px rgb(255 255 255 / 0.85),
+    185px 551px 0 0 rgb(255 255 255 / 0.7),
+    927px 669px 0 2px rgb(255 255 255 / 0.85),
+    1276px 15px 0 2px rgb(255 255 255 / 0.75),
+    121px 36px 0 0 rgb(255 255 255 / 0.85),
+    1228px 30px 0 1px rgb(255 255 255 / 0.95),
+    902px 605px 0 0 rgb(255 255 255 / 0.85),
+    1311px 301px 0 1px rgb(255 255 255 / 0.75),
+    1356px 87px 0 1px rgb(255 255 255 / 0.95),
+    833px 564px 0 0 rgb(255 255 255 / 0.95),
+    645px 235px 0 2px rgb(255 255 255 / 0.95),
+    60px 71px 0 2px rgb(255 255 255 / 0.75),
+    820px 110px 0 1px rgb(255 255 255 / 0.7),
+    136px 17px 0 0 rgb(255 255 255 / 0.85),
+    429px 53px 0 1px rgb(255 255 255 / 0.7),
+    1451px 406px 0 1px rgb(255 255 255 / 0.75),
+    1159px 644px 0 0 rgb(255 255 255 / 0.95),
+    689px 89px 0 1px rgb(255 255 255 / 0.95),
+    31px 419px 0 0 rgb(255 255 255 / 0.85),
+    504px 103px 0 0 rgb(255 255 255 / 0.75),
+    952px 498px 0 0 rgb(255 255 255 / 0.85),
+    916px 521px 0 0 rgb(255 255 255 / 0.85),
+    858px 659px 0 1px rgb(255 255 255 / 0.75),
+    808px 430px 0 0 rgb(255 255 255 / 0.75),
+    552px 606px 0 1px rgb(255 255 255 / 0.75);
+}
+.xmas-fall-2 {
+  animation-duration: 19s;
+  animation-delay: -7s;
+  opacity: 0.85;
+  box-shadow:
+    287px 248px 0 0 rgb(255 255 255 / 0.7),
+    377px 718px 0 0 rgb(255 255 255 / 0.95),
+    163px 237px 0 0 rgb(255 255 255 / 0.75),
+    654px 615px 0 0 rgb(255 255 255 / 0.7),
+    1450px 49px 0 1px rgb(255 255 255 / 0.75),
+    1207px 270px 0 0 rgb(255 255 255 / 0.7),
+    389px 184px 0 0 rgb(255 255 255 / 0.75),
+    1430px 334px 0 1px rgb(255 255 255 / 0.95),
+    529px 188px 0 0 rgb(255 255 255 / 0.95),
+    1332px 527px 0 0 rgb(255 255 255 / 0.95),
+    554px 683px 0 1px rgb(255 255 255 / 0.85),
+    884px 50px 0 0 rgb(255 255 255 / 0.75),
+    858px 257px 0 1px rgb(255 255 255 / 0.95),
+    1059px 419px 0 0 rgb(255 255 255 / 0.85),
+    629px 576px 0 0 rgb(255 255 255 / 0.7),
+    1193px 25px 0 0 rgb(255 255 255 / 0.7),
+    1378px 540px 0 0 rgb(255 255 255 / 0.75),
+    185px 454px 0 0 rgb(255 255 255 / 0.75),
+    884px 799px 0 0 rgb(255 255 255 / 0.75),
+    403px 524px 0 0 rgb(255 255 255 / 0.7),
+    13px 98px 0 0 rgb(255 255 255 / 0.85),
+    351px 30px 0 1px rgb(255 255 255 / 0.7);
+}
+.xmas-fall-3 {
+  animation-duration: 24s;
+  animation-delay: -11s;
+  width: 3px;
+  height: 3px;
+  opacity: 0.75;
+  box-shadow:
+    1168px 171px 0 0 rgb(255 255 255 / 0.95),
+    980px 667px 0 0 rgb(255 255 255 / 0.95),
+    1407px 540px 0 1px rgb(255 255 255 / 0.7),
+    577px 689px 0 0 rgb(255 255 255 / 0.95),
+    847px 316px 0 1px rgb(255 255 255 / 0.75),
+    1244px 880px 0 1px rgb(255 255 255 / 0.95),
+    654px 568px 0 0 rgb(255 255 255 / 0.75),
+    114px 326px 0 1px rgb(255 255 255 / 0.85),
+    135px 767px 0 1px rgb(255 255 255 / 0.75),
+    1338px 329px 0 0 rgb(255 255 255 / 0.95),
+    655px 6px 0 1px rgb(255 255 255 / 0.95),
+    1136px 403px 0 1px rgb(255 255 255 / 0.85),
+    1407px 112px 0 0 rgb(255 255 255 / 0.95),
+    1284px 765px 0 0 rgb(255 255 255 / 0.75),
+    305px 95px 0 0 rgb(255 255 255 / 0.95),
+    6px 58px 0 1px rgb(255 255 255 / 0.95),
+    713px 207px 0 0 rgb(255 255 255 / 0.7),
+    937px 612px 0 1px rgb(255 255 255 / 0.95);
+}
+@keyframes xmas-fall-down {
+  from { transform: translateY(-10vh); }
+  to { transform: translateY(115vh); }
+}
+
+/* String of gold / berry / green lights along the header. */
+.xmas-header-decor {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  pointer-events: none;
+  overflow: visible;
+}
+.xmas-lights,
+.xmas-hero-lights {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 12px;
+  z-index: 4;
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle at 8px 6px, #f6e7a2 1.6px, #c4a15a 2.6px, transparent 3.4px),
+    radial-gradient(circle at 28px 7px, #f0a09a 1.6px, #9d3b34 2.6px, transparent 3.4px),
+    radial-gradient(circle at 48px 6px, #8fd0b4 1.6px, #145743 2.6px, transparent 3.4px);
+  background-size: 60px 12px;
+  background-repeat: repeat-x;
+  filter: drop-shadow(0 0 3px rgb(196 161 90 / 0.55));
+  animation: xmas-twinkle 1.8s ease-in-out infinite alternate;
+}
+.xmas-hero-lights {
+  top: 4px;
+}
+@keyframes xmas-twinkle {
+  from { filter: drop-shadow(0 0 2px rgb(196 161 90 / 0.35)); opacity: 0.88; }
+  to { filter: drop-shadow(0 0 5px rgb(196 161 90 / 0.8)); opacity: 1; }
+}
+
+/* Baubles hang from the header bar, clear of the logo, nav and buttons. */
+.xmas-bauble {
+  position: absolute;
+  top: 4px;
+  width: 12px;
+  height: 26px;
+}
+.xmas-bauble::before {
+  content: "";
+  position: absolute;
+  left: 5px;
+  top: 0;
+  width: 1px;
+  height: 11px;
+  background: #c4a15a;
+}
+.xmas-bauble::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  box-shadow: inset -2px -2px 0 rgb(0 0 0 / 0.12), inset 2px 2px 0 rgb(255 255 255 / 0.28);
+}
+.xmas-bauble-a { left: 1.6%; }
+.xmas-bauble-a::after { background: radial-gradient(circle at 35% 30%, #f0c9c6, #9d3b34 58%, #6e2420); }
+.xmas-bauble-b { display: none; }
+.xmas-bauble-b::after { background: radial-gradient(circle at 35% 30%, #f6e7a2, #c4a15a 58%, #8a6d2e); }
+.xmas-bauble-c { left: auto; right: 1.8%; }
+.xmas-bauble-c::after { background: radial-gradient(circle at 35% 30%, #b7e0cc, #145743 58%, #0c3a2d); }
+
+html.xmas-season .stadium-header nav a[aria-current="page"] {
+  color: #145743;
+}
+html.xmas-season .stadium-header nav a[aria-current="page"]::after {
+  background: #c4a15a;
+}
+html.xmas-season .xmas-word {
+  color: #9d3b34;
+  font-weight: 800;
+}
+
+/* Pine sprigs in the hero corners, star on the illustration frame. */
+.xmas-sprig {
+  position: absolute;
+  z-index: 3;
+  pointer-events: none;
+  line-height: 0;
+}
+.xmas-sprig-left {
+  display: none;
+}
+.xmas-sprig-right {
+  right: 12px;
+  bottom: 8px;
+  transform: scaleX(-1);
+}
+.xmas-star {
+  position: absolute;
+  right: 18px;
+  top: 16px;
+  z-index: 3;
+  pointer-events: none;
+  line-height: 0;
+  filter: drop-shadow(0 0 3px rgb(196 161 90 / 0.7));
+}
+
+/* Snow along the bottom inside edge of the header. */
+html.xmas-season .stadium-header {
+  background-image:
+    radial-gradient(circle at 8% 100%, #fff 6px, transparent 7px),
+    radial-gradient(circle at 22% 100%, #fff 5px, transparent 6px),
+    radial-gradient(circle at 38% 100%, #fff 7px, transparent 8px),
+    radial-gradient(circle at 55% 100%, #fff 5px, transparent 6px),
+    radial-gradient(circle at 72% 100%, #fff 7px, transparent 8px),
+    radial-gradient(circle at 88% 100%, #fff 6px, transparent 7px);
+  background-repeat: no-repeat;
+}
+
+.xmas-footer-greeting {
+  grid-column: 1 / -1;
+  margin: 0 0 10px;
+  color: #9d3b34;
+  font: italic 700 14px/1.3 Georgia, serif;
+  letter-spacing: -0.02em;
+  text-align: center;
+}
+.xmas-footer-greeting::before {
+  content: "★ ";
+  color: #c4a15a;
+  font-style: normal;
+}
+
+@media (max-width: 760px) {
+  .xmas-bauble-a { left: 8px; }
+  .xmas-bauble-c { right: 8px; }
+  .xmas-sprig-right { display: none; }
+  .xmas-sprig-left { display: block; left: 6px; bottom: 8px; }
+  .xmas-sprig svg { width: 72px; height: 28px; }
+  /* Sit on the hero illustration, not over the headline. */
+  .xmas-star { top: auto; bottom: 28px; right: 12px; }
+  .xmas-star svg { width: 18px; height: 18px; }
+  .xmas-footer-greeting { text-align: left; padding: 0 14px; }
+  .xmas-fall-3 { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .xmas-fall,
+  .xmas-lights,
+  .xmas-hero-lights {
+    animation: none;
+  }
+  .xmas-fall {
+    /* Keep a still dusting of snow; do not let flakes sit over a mid-page heading. */
+    transform: translateY(8vh);
+    opacity: 0.55;
   }
 }

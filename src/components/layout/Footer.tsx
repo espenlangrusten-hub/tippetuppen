@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ReferenceArt } from "./ReferenceArt";
+import { SeasonFooterGreeting } from "@/components/layout/JuleSesong";
 
 export function Footer() {
   return (
@@ -15,6 +16,7 @@ export function Footer() {
           <Link href="/kontakt/">Kontakt</Link>
         </nav>
         <p className="tt-footer-tagline">Fotballkunnskap gjør alt litt bedre <b>♥</b></p>
+        <SeasonFooterGreeting />
       </div>
       {/* Said on every page: "tippe" also means to bet, and web filters judge by the name. */}
       <p className="tt-footer-note">Gratis fotballquiz. Ingen pengespill, ingen innsats og ingen pengepremier.</p>
