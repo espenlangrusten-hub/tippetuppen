@@ -3232,5 +3232,733 @@
     "verify": {
       "subject": "Bob Houghton"
     }
+  },
+  {
+    "id": "erling-moe",
+    "name": "Erling Moe",
+    "nicknames": [],
+    "nationality": "NOR",
+    "spells": [
+      {
+        "club": "Træff",
+        "from": 1999,
+        "to": 2002
+      },
+      {
+        "club": "Kristiansund",
+        "from": 2011,
+        "to": 2011
+      },
+      {
+        "club": "Molde",
+        "from": 2015,
+        "to": 2015
+      },
+      {
+        "club": "Molde",
+        "from": 2018,
+        "to": 2024
+      },
+      {
+        "club": "Kayserispor",
+        "from": 2026,
+        "to": 2026
+      }
+    ],
+    "honours": [
+      "Seriegull med Molde 2019 og 2022",
+      "Cupgull med Molde 2021/22"
+    ],
+    "episodes": [
+      "Overtok midlertidig etter Tor Ole Skullerud i 2015 og etter Ole Gunnar Solskjær i 2018"
+    ],
+    "status": "recall",
+    "leads": [
+      "https://no.wikipedia.org/wiki/Erling_Moe_(fotballtrener)"
+    ],
+    "verify": {
+      "subject": "Erling Moe (fotballtrener)"
+    }
+  },
+  {
+    "id": "geir-bakke",
+    "name": "Geir Bakke",
+    "nicknames": [],
+    "nationality": "NOR",
+    "spells": [
+      {
+        "club": "Skjetten",
+        "from": 1998,
+        "to": 1999
+      },
+      {
+        "club": "Moss",
+        "from": 2006,
+        "to": 2008
+      },
+      {
+        "club": "Kristiansund",
+        "from": 2012,
+        "to": 2013
+      },
+      {
+        "club": "Sarpsborg 08",
+        "from": 2015,
+        "to": 2019
+      },
+      {
+        "club": "Lillestrøm",
+        "from": 2020,
+        "to": 2023
+      },
+      {
+        "club": "Vålerenga",
+        "from": 2023,
+        "to": 2026
+      },
+      {
+        "club": "Moss",
+        "from": 2026,
+        "to": null
+      }
+    ],
+    "honours": [
+      "Årets trener på herresiden i norsk fotball 2017",
+      "Seriebronse med Sarpsborg 08 2017",
+      "Gruppespill i Europa League med Sarpsborg 08 2018"
+    ],
+    "episodes": [
+      "Spilte 1–1 mot Juventus på Ullevaal med Kongsvinger i UEFA-cupen 1993"
+    ],
+    "status": "recall",
+    "leads": [
+      "https://no.wikipedia.org/wiki/Geir_Bakke"
+    ],
+    "verify": {
+      "subject": "Geir Bakke"
+    }
+  },
+  {
+    "id": "lars-bohinen",
+    "name": "Lars Bohinen",
+    "nicknames": [],
+    "nationality": "NOR",
+    "spells": [
+      {
+        "club": "Asker",
+        "from": 2012,
+        "to": 2013
+      },
+      {
+        "club": "Sandefjord",
+        "from": 2014,
+        "to": 2017
+      },
+      {
+        "club": "Aalesund",
+        "from": 2018,
+        "to": 2020
+      },
+      {
+        "club": "Sarpsborg 08",
+        "from": 2021,
+        "to": 2021
+      },
+      {
+        "club": "Stabæk",
+        "from": 2022,
+        "to": 2023
+      },
+      {
+        "club": "Jerv",
+        "from": 2023,
+        "to": 2025
+      }
+    ],
+    "honours": [
+      "49 A-landskamper og 10 mål for Norge"
+    ],
+    "episodes": [
+      "Nektet å spille mot Frankrike i protest mot franske atomprøvesprengninger i Stillehavet",
+      "Spilte Premier League for Nottingham Forest, Blackburn Rovers og Derby County"
+    ],
+    "status": "recall",
+    "leads": [
+      "https://en.wikipedia.org/wiki/Lars_Bohinen"
+    ],
+    "verify": {
+      "subject": "Lars Bohinen"
+    }
+  },
+  {
+    "id": "vegard-hansen",
+    "name": "Vegard Hansen",
+    "nicknames": [],
+    "nationality": "NOR",
+    "spells": [
+      {
+        "club": "Stord/Moster",
+        "from": 2004,
+        "to": 2005
+      },
+      {
+        "club": "Mjøndalen",
+        "from": 2006,
+        "to": 2022
+      },
+      {
+        "club": "Arendal",
+        "from": 2024,
+        "to": 2026
+      },
+      {
+        "club": "Mjøndalen",
+        "from": 2026,
+        "to": null
+      }
+    ],
+    "honours": [
+      "Opprykk til Eliteserien med Mjøndalen i 2014 og 2018"
+    ],
+    "episodes": [
+      "Hovedtrener for Mjøndalen i nesten 17 år fra 2006 til august 2022"
+    ],
+    "status": "recall",
+    "leads": [
+      "https://no.wikipedia.org/wiki/Vegard_Hansen"
+    ],
+    "verify": {
+      "subject": "Vegard Hansen"
+    }
+  },
+  {
+    "id": "christian-michelsen",
+    "name": "Christian Michelsen",
+    "nicknames": [],
+    "nationality": "NOR",
+    "spells": [
+      {
+        "club": "Kristiansund",
+        "from": 2014,
+        "to": 2023
+      },
+      {
+        "club": "Sarpsborg 08",
+        "from": 2024,
+        "to": 2025
+      }
+    ],
+    "honours": [
+      "Toppscorer for Stabæk i Eliteserien 2000 med 11 mål"
+    ],
+    "episodes": [
+      "Hovedtrener i Kristiansund BK fra 2014 til august 2023"
+    ],
+    "status": "recall",
+    "leads": [
+      "https://no.wikipedia.org/wiki/Christian_Michelsen_(fotballspiller)"
+    ],
+    "verify": {
+      "subject": "Christian Michelsen (fotballspiller)"
+    }
+  },
+  {
+    "id": "thomas-frank",
+    "name": "Thomas Frank",
+    "nicknames": [],
+    "nationality": "DEN",
+    "spells": [
+      {
+        "club": "Danmark U17",
+        "from": 2008,
+        "to": 2012
+      },
+      {
+        "club": "Danmark U19",
+        "from": 2012,
+        "to": 2013
+      },
+      {
+        "club": "Brøndby",
+        "from": 2013,
+        "to": 2016
+      },
+      {
+        "club": "Brentford",
+        "from": 2018,
+        "to": 2025
+      },
+      {
+        "club": "Tottenham Hotspur",
+        "from": 2025,
+        "to": 2026
+      },
+      {
+        "club": "Crystal Palace",
+        "from": 2026,
+        "to": null
+      }
+    ],
+    "honours": [
+      "Opprykk til Premier League med Brentford i 2020/21"
+    ],
+    "episodes": [
+      "Første seniorjobb som hovedtrener i Brøndby i 2013"
+    ],
+    "status": "recall",
+    "leads": [
+      "https://en.wikipedia.org/wiki/Thomas_Frank_(football_manager)"
+    ],
+    "verify": {
+      "subject": "Thomas Frank (football manager)"
+    }
+  },
+  {
+    "id": "pia-sundhage",
+    "name": "Pia Sundhage",
+    "nicknames": [],
+    "nationality": "SWE",
+    "spells": [
+      {
+        "club": "USA (kvinner)",
+        "from": 2008,
+        "to": 2012
+      },
+      {
+        "club": "Sverige (kvinner)",
+        "from": 2012,
+        "to": 2017
+      },
+      {
+        "club": "Brasil (kvinner)",
+        "from": 2019,
+        "to": 2023
+      },
+      {
+        "club": "Sveits (kvinner)",
+        "from": 2024,
+        "to": 2025
+      }
+    ],
+    "honours": [
+      "To OL-gull med USA (2008 og 2012)",
+      "FIFA World Coach of the Year 2012",
+      "OL-sølv med Sverige 2016"
+    ],
+    "episodes": [
+      "Scoret det første målet i en kvinnekamp på Wembley Stadium i 1989"
+    ],
+    "status": "recall",
+    "leads": [
+      "https://en.wikipedia.org/wiki/Pia_Sundhage"
+    ],
+    "verify": {
+      "subject": "Pia Sundhage"
+    }
+  },
+  {
+    "id": "martin-sjogren",
+    "name": "Martin Sjögren",
+    "nicknames": [],
+    "nationality": "SWE",
+    "spells": [
+      {
+        "club": "Östers IF Dam",
+        "from": 2004,
+        "to": 2005
+      },
+      {
+        "club": "LdB FC Malmö",
+        "from": 2006,
+        "to": 2011
+      },
+      {
+        "club": "Linköpings FC",
+        "from": 2012,
+        "to": 2016
+      },
+      {
+        "club": "Norge (kvinner)",
+        "from": 2016,
+        "to": 2022
+      }
+    ],
+    "honours": [
+      "SM-gull i Damallsvenskan med LdB FC Malmö 2010 og 2011",
+      "SM-gull i Damallsvenskan med Linköpings FC 2016"
+    ],
+    "episodes": [
+      "Ledet Norges kvinnelandslag til kvartfinale i VM 2019"
+    ],
+    "status": "recall",
+    "leads": [
+      "https://no.wikipedia.org/wiki/Martin_Sj%C3%B6gren"
+    ],
+    "verify": {
+      "subject": "Martin Sjögren"
+    }
+  },
+  {
+    "id": "sami-hyypia",
+    "name": "Sami Hyypiä",
+    "nicknames": [],
+    "nationality": "FIN",
+    "spells": [
+      {
+        "club": "Bayer Leverkusen",
+        "from": 2012,
+        "to": 2014
+      },
+      {
+        "club": "Brighton & Hove Albion",
+        "from": 2014,
+        "to": 2014
+      },
+      {
+        "club": "FC Zürich",
+        "from": 2015,
+        "to": 2016
+      }
+    ],
+    "honours": [
+      "Champions League-vinner med Liverpool 2005 som spiller",
+      "105 A-landskamper for Finland"
+    ],
+    "episodes": [
+      "Innlemmet i Finlands sports Hall of Fame i 2024"
+    ],
+    "status": "recall",
+    "leads": [
+      "https://en.wikipedia.org/wiki/Sami_Hyypi%C3%A4"
+    ],
+    "verify": {
+      "subject": "Sami Hyypiä"
+    }
+  },
+  {
+    "id": "rikard-norling",
+    "name": "Rikard Norling",
+    "nicknames": [],
+    "nationality": "SWE",
+    "spells": [
+      {
+        "club": "GIF Sundsvall",
+        "from": 2004,
+        "to": 2004
+      },
+      {
+        "club": "AIK",
+        "from": 2005,
+        "to": 2008
+      },
+      {
+        "club": "Assyriska FF",
+        "from": 2010,
+        "to": 2011
+      },
+      {
+        "club": "Malmö FF",
+        "from": 2011,
+        "to": 2013
+      },
+      {
+        "club": "Brann",
+        "from": 2014,
+        "to": 2015
+      },
+      {
+        "club": "AIK",
+        "from": 2016,
+        "to": 2020
+      }
+    ],
+    "honours": [
+      "SM-gull i Allsvenskan med Malmö FF 2013"
+    ],
+    "episodes": [
+      "Ledet AIK mot Arsenal på Wembley i Champions League 1999 da Stuart Baxter var utestengt"
+    ],
+    "status": "recall",
+    "leads": [
+      "https://en.wikipedia.org/wiki/Rikard_Norling"
+    ],
+    "verify": {
+      "subject": "Rikard Norling"
+    }
+  },
+  {
+    "id": "stuart-baxter",
+    "name": "Stuart Baxter",
+    "nicknames": [],
+    "nationality": "SCO",
+    "spells": [
+      {
+        "club": "IF Skarp",
+        "from": 1986,
+        "to": 1986
+      },
+      {
+        "club": "Vitória de Setúbal",
+        "from": 1987,
+        "to": 1987
+      },
+      {
+        "club": "Halmstads BK",
+        "from": 1988,
+        "to": 1991
+      },
+      {
+        "club": "Sanfrecce Hiroshima",
+        "from": 1992,
+        "to": 1994
+      },
+      {
+        "club": "AIK",
+        "from": 1998,
+        "to": 2000
+      },
+      {
+        "club": "Lyn",
+        "from": 2001,
+        "to": 2001
+      },
+      {
+        "club": "Sør-Afrika",
+        "from": 2004,
+        "to": 2005
+      },
+      {
+        "club": "Helsingborgs IF",
+        "from": 2006,
+        "to": 2007
+      },
+      {
+        "club": "Finland",
+        "from": 2008,
+        "to": 2010
+      }
+    ],
+    "honours": [
+      "SM-gull i Allsvenskan med AIK 1998"
+    ],
+    "episodes": [
+      "Første seniorjobb som hovedtrener i IF Skarp i 1986"
+    ],
+    "status": "recall",
+    "leads": [
+      "https://en.wikipedia.org/wiki/Stuart_Baxter"
+    ],
+    "verify": {
+      "subject": "Stuart Baxter"
+    }
+  },
+  {
+    "id": "roland-nilsson",
+    "name": "Roland Nilsson",
+    "nicknames": [],
+    "nationality": "SWE",
+    "spells": [
+      {
+        "club": "Malmö FF",
+        "from": 2008,
+        "to": 2011
+      },
+      {
+        "club": "FC København",
+        "from": 2011,
+        "to": 2012
+      },
+      {
+        "club": "IFK Göteborg",
+        "from": 2020,
+        "to": 2021
+      }
+    ],
+    "honours": [
+      "SM-gull i Allsvenskan med Malmö FF 2010",
+      "UEFA-cupvinner med IFK Göteborg 1987 som spiller"
+    ],
+    "episodes": [
+      "Erstattet Ståle Solbakken i FC København sommeren 2011",
+      "116 A-landskamper for Sverige"
+    ],
+    "status": "recall",
+    "leads": [
+      "https://en.wikipedia.org/wiki/Roland_Nilsson"
+    ],
+    "verify": {
+      "subject": "Roland Nilsson"
+    }
+  },
+  {
+    "id": "jorgen-lennartsson",
+    "name": "Jörgen Lennartsson",
+    "nicknames": [],
+    "nationality": "SWE",
+    "spells": [
+      {
+        "club": "BK Häcken",
+        "from": 2002,
+        "to": 2004
+      },
+      {
+        "club": "Sverige U21",
+        "from": 2006,
+        "to": 2010
+      },
+      {
+        "club": "Stabæk",
+        "from": 2011,
+        "to": 2011
+      },
+      {
+        "club": "IF Elfsborg",
+        "from": 2012,
+        "to": 2013
+      },
+      {
+        "club": "IFK Göteborg",
+        "from": 2015,
+        "to": 2017
+      }
+    ],
+    "honours": [
+      "SM-gull i Allsvenskan med IF Elfsborg 2012"
+    ],
+    "episodes": [
+      "Erstattet Jan Jönsson i Stabæk fra 1. januar 2011"
+    ],
+    "status": "recall",
+    "leads": [
+      "https://en.wikipedia.org/wiki/J%C3%B6rgen_Lennartsson"
+    ],
+    "verify": {
+      "subject": "Jörgen Lennartsson"
+    }
+  },
+  {
+    "id": "henrik-rydstrom",
+    "name": "Henrik Rydström",
+    "nicknames": [],
+    "nationality": "SWE",
+    "spells": [
+      {
+        "club": "IK Sirius",
+        "from": 2019,
+        "to": 2020
+      },
+      {
+        "club": "Kalmar FF",
+        "from": 2021,
+        "to": 2022
+      },
+      {
+        "club": "Malmö FF",
+        "from": 2023,
+        "to": 2025
+      }
+    ],
+    "honours": [
+      "SM-gull i Allsvenskan med Malmö FF 2023 og 2024",
+      "Svenska Cupen med Malmö FF 2023/24"
+    ],
+    "episodes": [
+      "Klubbrekord i Kalmar FF med 802 spilte kamper som spiller"
+    ],
+    "status": "recall",
+    "leads": [
+      "https://en.wikipedia.org/wiki/Henrik_Rydstr%C3%B6m"
+    ],
+    "verify": {
+      "subject": "Henrik Rydström"
+    }
+  },
+  {
+    "id": "jess-thorup",
+    "name": "Jess Thorup",
+    "nicknames": [],
+    "nationality": "DEN",
+    "spells": [
+      {
+        "club": "Esbjerg fB",
+        "from": 2011,
+        "to": 2013
+      },
+      {
+        "club": "Danmark U21",
+        "from": 2013,
+        "to": 2015
+      },
+      {
+        "club": "FC Midtjylland",
+        "from": 2015,
+        "to": 2018
+      },
+      {
+        "club": "Gent",
+        "from": 2018,
+        "to": 2020
+      }
+    ],
+    "honours": [
+      "Dansk cupmester med Esbjerg fB 2012/13",
+      "Årets trener i Danmark 2013"
+    ],
+    "episodes": [
+      "Spilte for HamKam i Norge før han la opp i Esbjerg i 2006"
+    ],
+    "status": "recall",
+    "leads": [
+      "https://en.wikipedia.org/wiki/Jess_Thorup"
+    ],
+    "verify": {
+      "subject": "Jess Thorup"
+    }
+  },
+  {
+    "id": "bo-henriksen",
+    "name": "Bo Henriksen",
+    "nicknames": [],
+    "nationality": "DEN",
+    "spells": [
+      {
+        "club": "Brønshøj",
+        "from": 2007,
+        "to": 2014
+      },
+      {
+        "club": "Horsens",
+        "from": 2014,
+        "to": 2020
+      },
+      {
+        "club": "FC Midtjylland",
+        "from": 2021,
+        "to": 2022
+      },
+      {
+        "club": "FC Zürich",
+        "from": 2022,
+        "to": 2024
+      },
+      {
+        "club": "Mainz 05",
+        "from": 2024,
+        "to": 2025
+      }
+    ],
+    "honours": [
+      "Dansk cupmester med FC Midtjylland 2021/22"
+    ],
+    "episodes": [
+      "Reddet Mainz 05 fra nedrykk til 13.-plass våren 2024"
+    ],
+    "status": "recall",
+    "leads": [
+      "https://en.wikipedia.org/wiki/Bo_Henriksen"
+    ],
+    "verify": {
+      "subject": "Bo Henriksen"
+    }
   }
 ]

@@ -7578,5 +7578,2057 @@
         "url": "https://en.wikipedia.org/wiki/Richard_M%C3%B8ller_Nielsen"
       }
     ]
+  },
+  {
+    "sourceId": "tq-steinar-nilsen-4",
+    "expectedAnswer": "Brann",
+    "difficulty": 2,
+    "category": "Trenerruten",
+    "distractors": [
+      "Viking",
+      "Rosenborg",
+      "Start"
+    ],
+    "fact": "Han trakk seg i mai 2010 etter et 0–1-tap for Fyllingen i 2. runde av cupen.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Steinar Nilsen – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Steinar_Nilsen"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-lars-lagerback-5",
+    "expectedAnswer": "England",
+    "difficulty": 1,
+    "category": "Landslaget",
+    "distractors": [
+      "Portugal",
+      "Østerrike",
+      "Ungarn"
+    ],
+    "fact": "EM 2016 var Islands første internasjonale mesterskapssluttspill noensinne.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Lars Lagerbäck – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lars_Lagerb%C3%A4ck"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-bo-henriksen-2",
+    "expectedAnswer": "FC Midtjylland",
+    "difficulty": 2,
+    "category": "Cupgullet",
+    "distractors": [
+      "Brøndby",
+      "AGF Aarhus",
+      "AaB"
+    ],
+    "fact": "Han hadde erstattet Brian Priske i mai 2021 før han forlot klubben i juli 2022.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Bo Henriksen – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bo_Henriksen"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-per-joar-hansen-5",
+    "expectedAnswer": "Perry",
+    "difficulty": 1,
+    "category": "Kallenavnet",
+    "distractors": [
+      "Pelle",
+      "Peder",
+      "Paddy"
+    ],
+    "fact": "Han ble født i Namsos i 1965 og vokste opp på Trofors i Nordland.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Per Joar Hansen – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Per_Joar_Hansen"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-knut-torum-5",
+    "expectedAnswer": "Start",
+    "difficulty": 2,
+    "category": "Trenerruten",
+    "distractors": [
+      "Viking",
+      "Sandefjord",
+      "Odd"
+    ],
+    "fact": "Han sa opp jobben i klubben i juni 2011.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Knut Tørum – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Knut_T%C3%B8rum"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-henrik-rydstrom-2",
+    "expectedAnswer": "Kalmar FF",
+    "difficulty": 2,
+    "category": "Spillerdagene",
+    "distractors": [
+      "Östers IF",
+      "Halmstads BK",
+      "IFK Norrköping"
+    ],
+    "fact": "Han vant Allsvenskan som spiller med klubben i 2008 og den svenske cupen i 2007.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Henrik Rydström – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Henrik_Rydstr%C3%B6m"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-sami-hyypia-2",
+    "expectedAnswer": "Bayer Leverkusen",
+    "difficulty": 2,
+    "category": "Utenlandseventyret",
+    "distractors": [
+      "Borussia Dortmund",
+      "Werder Bremen",
+      "Schalke 04"
+    ],
+    "fact": "Han fikk 105 A-landskamper for Finland og ble innlemmet i Finlands sports Hall of Fame i 2024.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Sami Hyypiä – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sami_Hyypi%C3%A4"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-rikard-norling-1",
+    "expectedAnswer": "Malmö FF",
+    "difficulty": 2,
+    "category": "Gullåret",
+    "distractors": [
+      "IFK Göteborg",
+      "Djurgården",
+      "IF Elfsborg"
+    ],
+    "fact": "I mai 2016 vendte Norling tilbake som hovedtrener for barndomsklubben AIK.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Rikard Norling – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rikard_Norling"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-per-joar-hansen-7",
+    "expectedAnswer": "Aalesund",
+    "difficulty": 2,
+    "category": "Opprykket",
+    "distractors": [
+      "Hødd",
+      "Sogndal",
+      "Bryne"
+    ],
+    "fact": "Sturla Voll var assistenttrener under opprykkssesongen.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Per Joar Hansen – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Per_Joar_Hansen"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-arild-stavrum-4",
+    "expectedAnswer": "31 år på gress",
+    "difficulty": 2,
+    "category": "Utenfor banen",
+    "distractors": [
+      "Godfoten",
+      "Ballen er rund",
+      "Fotballens lover"
+    ],
+    "fact": "I 2012 fulgte han opp med kriminalromanen «Golden Boys» på samme forlag.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Arild Stavrum – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Arild_Stavrum"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-olle-nordin-6",
+    "expectedAnswer": "1978",
+    "difficulty": 2,
+    "category": "Spillerdagene",
+    "distractors": [
+      "1974",
+      "1982",
+      "1970"
+    ],
+    "fact": "Han fikk 19 A-landskamper mellom 1976 og 1979.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Olle Nordin – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olle_Nordin"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-vidar-davidsen-4",
+    "expectedAnswer": "Viasat",
+    "difficulty": 2,
+    "category": "Utenfor banen",
+    "distractors": [
+      "NRK",
+      "TV 2",
+      "Eurosport"
+    ],
+    "fact": "Som spiller fikk han 46 A-landskamper for Norge og scoret seks landslagsmål.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Vidar Davidsen – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Vidar_Davidsen"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-bo-henriksen-3",
+    "expectedAnswer": "FC Zürich",
+    "difficulty": 2,
+    "category": "Utenlandseventyret",
+    "distractors": [
+      "FC Basel",
+      "Young Boys",
+      "Servette"
+    ],
+    "fact": "Klubben var regjerende sveitsisk mester, men sto med bare fire poeng etter ti kamper da han kom.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Bo Henriksen – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bo_Henriksen"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-stuart-baxter-1",
+    "expectedAnswer": "AIK",
+    "difficulty": 2,
+    "category": "Gullåret",
+    "distractors": [
+      "Djurgården",
+      "Hammarby",
+      "IF Brommapojkarna"
+    ],
+    "fact": "I gruppespillet i Champions League møtte laget Barcelona, Arsenal og Fiorentina.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Stuart Baxter – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stuart_Baxter"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-uwe-rosler-11",
+    "expectedAnswer": "Malmö FF",
+    "difficulty": 2,
+    "category": "Utenlandseventyret",
+    "distractors": [
+      "AIK",
+      "IFK Göteborg",
+      "Djurgården"
+    ],
+    "fact": "Senere trente han også AGF i den danske Superligaen.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Uwe Rösler – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Uwe_R%C3%B6sler"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-bjarne-berntsen-6",
+    "expectedAnswer": "Tyskland",
+    "difficulty": 2,
+    "category": "Landslaget",
+    "distractors": [
+      "Sverige",
+      "Frankrike",
+      "England"
+    ],
+    "fact": "Norge hadde slått ut Sverige i semifinalen etter ekstraomganger.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Bjarne Berntsen – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Bjarne_Berntsen"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-svein-kvia-2",
+    "expectedAnswer": "Viking",
+    "difficulty": 2,
+    "category": "Spillerdagene",
+    "distractors": [
+      "Bryne",
+      "Rosenborg",
+      "Lillestrøm"
+    ],
+    "fact": "Han ble kåret til Årets spiller i norsk fotball av VG i 1976 og vant «The Double» i 1979.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Svein Kvia – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Svein_Kvia"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-sami-hyypia-3",
+    "expectedAnswer": "FC Zürich",
+    "difficulty": 3,
+    "category": "Utenlandseventyret",
+    "distractors": [
+      "FC Basel",
+      "Young Boys",
+      "Grasshopper"
+    ],
+    "fact": "Før oppholdet i Sveits hadde han trent engelske Brighton & Hove Albion i 2014.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Sami Hyypiä – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sami_Hyypi%C3%A4"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-knut-torbjorn-eggen-4",
+    "expectedAnswer": "Fredrikstad",
+    "difficulty": 1,
+    "category": "Cupgullet",
+    "distractors": [
+      "Viking",
+      "Brann",
+      "Lillestrøm"
+    ],
+    "fact": "Han hadde tidligere trent klubben opp til 1. divisjon i 2002 og til Tippeligaen i 2003.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Knut Torbjørn Eggen – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Knut_Torbj%C3%B8rn_Eggen"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-vegard-hansen-1",
+    "expectedAnswer": "Mjøndalen",
+    "difficulty": 1,
+    "category": "Mannen på benken",
+    "distractors": [
+      "Ranheim",
+      "Sogndal",
+      "Bryne"
+    ],
+    "fact": "Han tok over klubben i 3. divisjon og førte dem hele veien opp til Eliteserien.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Vegard Hansen – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Vegard_Hansen"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-stuart-baxter-2",
+    "expectedAnswer": "Finland",
+    "difficulty": 1,
+    "category": "Landslaget",
+    "distractors": [
+      "Island",
+      "Norge",
+      "Danmark"
+    ],
+    "fact": "Tidligere hadde han også vært landslagssjef for Sør-Afrika og Englands U19-landslag.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Stuart Baxter – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stuart_Baxter"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-henrik-rydstrom-1",
+    "expectedAnswer": "Malmö FF",
+    "difficulty": 1,
+    "category": "Gullåret",
+    "distractors": [
+      "AIK",
+      "Djurgården",
+      "IFK Göteborg"
+    ],
+    "fact": "I 2023/24 vant laget hans også den svenske cupen.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Henrik Rydström – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Henrik_Rydstr%C3%B6m"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-tor-ole-skullerud-4",
+    "expectedAnswer": "Per Joar Hansen",
+    "difficulty": 3,
+    "category": "Landslaget",
+    "distractors": [
+      "Per-Mathias Høgmo",
+      "Knut Tørum",
+      "Leif Gunnar Smerud"
+    ],
+    "fact": "Skullerud hadde vært assistent for Hansen, som forlot U21-jobben for å bli trener i Rosenborg.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Tor Ole Skullerud – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Tor_Ole_Skullerud"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-thomas-frank-1",
+    "expectedAnswer": "Brentford",
+    "difficulty": 1,
+    "category": "Utenlandseventyret",
+    "distractors": [
+      "Burnley",
+      "Bournemouth",
+      "Southampton"
+    ],
+    "fact": "Han ble bare den andre hovedtreneren i klubbens historie som rykket opp til øverste nivå i England.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Thomas Frank (football manager) – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Frank_(football_manager)"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-petter-myhre-3",
+    "expectedAnswer": "TV 2",
+    "difficulty": 2,
+    "category": "Utenfor banen",
+    "distractors": [
+      "NRK",
+      "Viasat",
+      "Discovery"
+    ],
+    "fact": "Mellom 2008 og 2011 kombinerte han TV-jobben med å være sidestilt hovedtrener i Strømmen IF.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Petter Myhre – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Petter_Myhre"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-vegard-hansen-2",
+    "expectedAnswer": "Brann",
+    "difficulty": 2,
+    "category": "Opprykket",
+    "distractors": [
+      "Start",
+      "Sogndal",
+      "Sandnes Ulf"
+    ],
+    "fact": "Laget rykket rett ned i 2015, men Hansen ledet dem til et nytt opprykk i 2018.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Vegard Hansen – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Vegard_Hansen"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-geir-bakke-1",
+    "expectedAnswer": "Sarpsborg 08",
+    "difficulty": 1,
+    "category": "Europacupen",
+    "distractors": [
+      "Odd",
+      "FK Haugesund",
+      "Tromsø"
+    ],
+    "fact": "I 2017 ble Bakke også kåret til årets trener på herresiden av Norsk Fotballtrenerforening.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Geir Bakke – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Geir_Bakke"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-steinar-nilsen-5",
+    "expectedAnswer": "Sigurd Rushfeldt",
+    "difficulty": 2,
+    "category": "Opprykket",
+    "distractors": [
+      "Morten Gamst Pedersen",
+      "Ole Martin Årst",
+      "Bjørn Johansen"
+    ],
+    "fact": "I desember 2013 fikk Nilsen fast hovedtrenerjobb og førte Tromsø rett opp igjen i 2014.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Steinar Nilsen – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Steinar_Nilsen"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-vidar-davidsen-3",
+    "expectedAnswer": "Vålerenga",
+    "difficulty": 1,
+    "category": "Spillerdagene",
+    "distractors": [
+      "Rosenborg",
+      "Viking",
+      "Brann"
+    ],
+    "fact": "Han vant også cupen i sin debutsesong for klubben i 1980.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Vidar Davidsen – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Vidar_Davidsen"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-lars-lagerback-6",
+    "expectedAnswer": "2009",
+    "difficulty": 2,
+    "category": "Landslaget",
+    "distractors": [
+      "2008",
+      "2010",
+      "2007"
+    ],
+    "fact": "Før avgangen hadde han ledet Sverige til fem strake mesterskapssluttspill fra 1998 til 2009.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Lars Lagerbäck – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lars_Lagerb%C3%A4ck"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-thomas-frank-3",
+    "expectedAnswer": "Tottenham Hotspur",
+    "difficulty": 3,
+    "category": "Utenlandseventyret",
+    "distractors": [
+      "Aston Villa",
+      "West Ham United",
+      "Newcastle United"
+    ],
+    "fact": "Oppholdet varte i åtte måneder før han fikk sparken i februar 2026.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Thomas Frank (football manager) – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Frank_(football_manager)"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-arne-larsen-okland-2",
+    "expectedAnswer": "Bayer Leverkusen",
+    "difficulty": 1,
+    "category": "Spillerdagene",
+    "distractors": [
+      "Werder Bremen",
+      "VfB Stuttgart",
+      "Hamburger SV"
+    ],
+    "fact": "Han scoret 43 mål på 101 seriekamper for den tyske klubben.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Arne Larsen Økland – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Arne_Larsen_%C3%98kland"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-soren-akeby-4",
+    "expectedAnswer": "Djurgården",
+    "difficulty": 2,
+    "category": "Gullåret",
+    "distractors": [
+      "AIK",
+      "Hammarby",
+      "IF Brommapojkarna"
+    ],
+    "fact": "Åkeby ble kåret til årets trener i Sverige i både 2002 og 2003.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Sören Åkeby – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/S%C3%B6ren_%C3%85keby"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-markku-kanerva-5",
+    "expectedAnswer": "2009",
+    "difficulty": 3,
+    "category": "Landslaget",
+    "distractors": [
+      "2007",
+      "2011",
+      "2013"
+    ],
+    "fact": "I desember 2016 ble han fast ansatt som landslagssjef for Finlands A-landslag.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Markku Kanerva – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Markku_Kanerva"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-stuart-baxter-3",
+    "expectedAnswer": "IF Skarp",
+    "difficulty": 3,
+    "category": "Trenerruten",
+    "distractors": [
+      "Tromsdalen",
+      "Alta",
+      "Harstad"
+    ],
+    "fact": "Året etter fikk han jobb i portugisiske Vitória de Setúbal før tre år i Halmstads BK.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Stuart Baxter – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Stuart_Baxter"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-pia-sundhage-2",
+    "expectedAnswer": "Brasil",
+    "difficulty": 1,
+    "category": "Landslaget",
+    "distractors": [
+      "Argentina",
+      "Colombia",
+      "Chile"
+    ],
+    "fact": "Før Brasil hadde hun ledet hjemlandet Sverige til OL-sølv i 2016.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Pia Sundhage – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pia_Sundhage"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-markku-kanerva-4",
+    "expectedAnswer": "HJK Helsinki",
+    "difficulty": 2,
+    "category": "Spillerdagene",
+    "distractors": [
+      "FC Inter Turku",
+      "TPS Turku",
+      "KuPS"
+    ],
+    "fact": "Kanerva spilte 59 A-landskamper for Finland og jobbet også som barneskolelærer.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Markku Kanerva – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Markku_Kanerva"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-arne-sandsto-4",
+    "expectedAnswer": "Odd",
+    "difficulty": 1,
+    "category": "Cupgullet",
+    "distractors": [
+      "Strømsgodset",
+      "Stabæk",
+      "Viking"
+    ],
+    "fact": "Han delte treneransvaret i klubben med Gaute Larsen etter at de overtok etter Tom Nordlie i 1999.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Arne Sandstø – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Arne_Sandst%C3%B8"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-bjorn-hansen-5",
+    "expectedAnswer": "Arne Dokken",
+    "difficulty": 3,
+    "category": "Trenerruten",
+    "distractors": [
+      "Nils Arne Eggen",
+      "Harald Sunde",
+      "George Curtis"
+    ],
+    "fact": "Hansen vendte tilbake til Rosenborg som assistenttrener for Nils Arne Eggen i 1988.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Bjørn Hansen (footballer) – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bj%C3%B8rn_Hansen_(footballer)"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-ola-by-rise-4",
+    "expectedAnswer": "Keeper",
+    "difficulty": 1,
+    "category": "Spillerdagene",
+    "distractors": [
+      "Midtstopper",
+      "Midtbanespiller",
+      "Spiss"
+    ],
+    "fact": "Han debuterte i toppdivisjonen i august 1977, bare 16 år gammel.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Ola By Rise – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Ola_By_Rise"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-dag-eilev-fagermo-4",
+    "expectedAnswer": "Vålerenga",
+    "difficulty": 1,
+    "category": "Trenerruten",
+    "distractors": [
+      "Lyn",
+      "Skeid",
+      "KFUM Oslo"
+    ],
+    "fact": "I sin første sesong i klubben ledet han laget til bronse i Eliteserien.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Dag-Eilev Fagermo – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Dag-Eilev_Fagermo"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-teitur-thordarson-8",
+    "expectedAnswer": "Flora Tallinn",
+    "difficulty": 2,
+    "category": "Utenlandseventyret",
+    "distractors": [
+      "Levadia Tallinn",
+      "Nõmme Kalju",
+      "Narva Trans"
+    ],
+    "fact": "I 1998 vant klubben både serien, cupen og supercupen i Estland under Thordarson.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Teitur Thordarson – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Teitur_Thordarson"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-erik-hamren-11",
+    "expectedAnswer": "AIK",
+    "difficulty": 3,
+    "category": "Cupgullet",
+    "distractors": [
+      "Djurgården",
+      "Hammarby",
+      "IF Brommapojkarna"
+    ],
+    "fact": "I 2000 vant han også den svenske cupen med Örgryte IS.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Erik Hamrén – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Erik_Hamr%C3%A9n"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-arild-stavrum-5",
+    "expectedAnswer": "Helsingborg",
+    "difficulty": 3,
+    "category": "Spillerdagene",
+    "distractors": [
+      "Malmö FF",
+      "AIK",
+      "IFK Göteborg"
+    ],
+    "fact": "I sin første sesong i Helsingborg ble han toppscorer i Allsvenskan med 18 mål.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Arild Stavrum – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Arild_Stavrum"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-erik-hamren-10",
+    "expectedAnswer": "Heimir Hallgrímsson",
+    "difficulty": 2,
+    "category": "Landslaget",
+    "distractors": [
+      "Lars Lagerbäck",
+      "Åge Hareide",
+      "Arnar Viðarsson"
+    ],
+    "fact": "Hamrén varslet sin avgang i november 2020 etter at Island misset EM-kvalifiseringen.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Erik Hamrén – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Erik_Hamr%C3%A9n"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-tommy-svensson-4",
+    "expectedAnswer": "Standard Liège",
+    "difficulty": 2,
+    "category": "Spillerdagene",
+    "distractors": [
+      "Anderlecht",
+      "Club Brugge",
+      "Genk"
+    ],
+    "fact": "Svensson vant Guldbollen i 1969 og spilte for Sverige i VM i 1970.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Tommy Svensson – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tommy_Svensson"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-dag-eilev-fagermo-6",
+    "expectedAnswer": "Notodden",
+    "difficulty": 3,
+    "category": "Trenerruten",
+    "distractors": [
+      "Kongsvinger",
+      "Hønefoss",
+      "Sandefjord"
+    ],
+    "fact": "Han hadde tidligere trent Skarphedin og Pors Grenland før han tok over Notodden.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Dag-Eilev Fagermo – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Dag-Eilev_Fagermo"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-arild-stavrum-3",
+    "expectedAnswer": "Aberdeen",
+    "difficulty": 1,
+    "category": "Spillerdagene",
+    "distractors": [
+      "Celtic",
+      "Rangers",
+      "Hearts"
+    ],
+    "fact": "Sommeren 2001 meldte han overgang fra Skottland til tyrkiske Beşiktaş.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Arild Stavrum – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Arild_Stavrum"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-sami-hyypia-1",
+    "expectedAnswer": "Liverpool",
+    "difficulty": 1,
+    "category": "Spillerdagene",
+    "distractors": [
+      "Chelsea",
+      "Arsenal",
+      "Manchester United"
+    ],
+    "fact": "Han kom til klubben fra nederlandske Willem II i 1999 for 2,6 millioner pund.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Sami Hyypiä – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sami_Hyypi%C3%A4"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-bosse-johansson-5",
+    "expectedAnswer": "Silkeborg IF",
+    "difficulty": 2,
+    "category": "Gullåret",
+    "distractors": [
+      "Brøndby",
+      "AGF Aarhus",
+      "Lyngby"
+    ],
+    "fact": "Tidligere hadde han vunnet Allsvenskan med Östers IF i 1980 og 1981.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Bo Johansson – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bo_Johansson"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-jess-thorup-1",
+    "expectedAnswer": "Esbjerg fB",
+    "difficulty": 2,
+    "category": "Cupgullet",
+    "distractors": [
+      "Brøndby",
+      "AGF Aarhus",
+      "AaB"
+    ],
+    "fact": "Esbjerg vant cupfinalen mot Randers etter å ha rykket rett opp igjen sesongen før.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Jess Thorup – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jess_Thorup"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-erling-moe-1",
+    "expectedAnswer": "Molde",
+    "difficulty": 1,
+    "category": "Gullåret",
+    "distractors": [
+      "Bodø/Glimt",
+      "Rosenborg",
+      "Viking"
+    ],
+    "fact": "Han vant også norgesmesterskapet 2021/2022 med klubben.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Erling Moe (fotballtrener) – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Erling_Moe_(fotballtrener)"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-rikard-norling-2",
+    "expectedAnswer": "Arsenal",
+    "difficulty": 3,
+    "category": "Europacupen",
+    "distractors": [
+      "Chelsea",
+      "Manchester United",
+      "Liverpool"
+    ],
+    "fact": "Baxter var utestengt etter en episode mot fjerdedommeren i kampen mot Barcelona.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Rikard Norling – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rikard_Norling"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-olle-nordin-5",
+    "expectedAnswer": "Sverige",
+    "difficulty": 1,
+    "category": "Landslaget",
+    "distractors": [
+      "Norge",
+      "Danmark",
+      "Finland"
+    ],
+    "fact": "Turneringen ble en nedtur for Sverige, som tapte alle tre gruppespillskampene 1–2.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Olle Nordin – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olle_Nordin"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-pia-sundhage-3",
+    "expectedAnswer": "Wembley Stadium",
+    "difficulty": 2,
+    "category": "Spillerdagene",
+    "distractors": [
+      "Ullevi",
+      "Råsunda",
+      "San Siro"
+    ],
+    "fact": "Sverige vant kampen 2–0 mot England i forspillet til Rous Cup.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Pia Sundhage – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pia_Sundhage"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-christian-michelsen-1",
+    "expectedAnswer": "Kristiansund",
+    "difficulty": 1,
+    "category": "Mannen på benken",
+    "distractors": [
+      "Molde",
+      "Aalesund",
+      "Hødd"
+    ],
+    "fact": "I juni 2024 tok han over som hovedtrener for Sarpsborg 08.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Christian Michelsen (fotballspiller) – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Christian_Michelsen_(fotballspiller)"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-tor-ole-skullerud-3",
+    "expectedAnswer": "Israel",
+    "difficulty": 2,
+    "category": "Landslaget",
+    "distractors": [
+      "Danmark",
+      "Tsjekkia",
+      "Polen"
+    ],
+    "fact": "I semifinalen ble Spania for sterke og vant 3–0.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Tor Ole Skullerud – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Tor_Ole_Skullerud"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-tom-prahl-2",
+    "expectedAnswer": "Roy Hodgson",
+    "difficulty": 2,
+    "category": "Trenerruten",
+    "distractors": [
+      "Benny Lennartsson",
+      "Bjarne Berntsen",
+      "Uwe Rösler"
+    ],
+    "fact": "Oppholdet i Stavanger endte med sparken i september 2006 etter sju tap på åtte seriekamper.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Tom Prahl – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tom_Prahl"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-jan-jonsson-14",
+    "expectedAnswer": "Halmstads BK",
+    "difficulty": 2,
+    "category": "Spillerdagene",
+    "distractors": [
+      "Malmö FF",
+      "IFK Göteborg",
+      "Kalmar FF"
+    ],
+    "fact": "I 2016 førte han klubben opp igjen til Allsvenskan etter 3–2 sammenlagt i kvalifiseringen mot Helsingborg.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Jan Jönsson – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jan_J%C3%B6nsson"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-jess-thorup-2",
+    "expectedAnswer": "Manchester United",
+    "difficulty": 2,
+    "category": "Europacupen",
+    "distractors": [
+      "Liverpool",
+      "Tottenham Hotspur",
+      "Arsenal"
+    ],
+    "fact": "Returoppgjøret endte imidlertid 5–1 til engelskmennene, slik at Midtjylland røk ut.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Jess Thorup – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jess_Thorup"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-bo-henriksen-1",
+    "expectedAnswer": "Mainz 05",
+    "difficulty": 1,
+    "category": "Utenlandseventyret",
+    "distractors": [
+      "FC Augsburg",
+      "VfL Bochum",
+      "1. FC Köln"
+    ],
+    "fact": "Han ledet laget fra nedrykksstriden til 13.-plass i Bundesliga den våren.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Bo Henriksen – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bo_Henriksen"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-teitur-thordarson-7",
+    "expectedAnswer": "Brann",
+    "difficulty": 2,
+    "category": "Trenerruten",
+    "distractors": [
+      "Viking",
+      "Start",
+      "Kongsvinger"
+    ],
+    "fact": "Han ledet Bergen-klubben til cupfinalen allerede i sin første sesong i 1988.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Teitur Thordarson – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Teitur_Thordarson"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-jorgen-lennartsson-1",
+    "expectedAnswer": "IF Elfsborg",
+    "difficulty": 2,
+    "category": "Gullåret",
+    "distractors": [
+      "Malmö FF",
+      "AIK",
+      "Djurgården"
+    ],
+    "fact": "Han hadde overtatt etter Magnus Haglund, som gikk til Lillestrøm.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Jörgen Lennartsson – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/J%C3%B6rgen_Lennartsson"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-martin-sjogren-1",
+    "expectedAnswer": "Norges kvinnelandslag",
+    "difficulty": 1,
+    "category": "Landslaget",
+    "distractors": [
+      "Sveriges kvinnelandslag",
+      "Danmarks kvinnelandslag",
+      "Finlands kvinnelandslag"
+    ],
+    "fact": "Under hans ledelse nådde Norge kvartfinalen i VM i Frankrike i 2019.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Martin Sjögren – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Martin_Sj%C3%B6gren"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-hallvar-thoresen-5",
+    "expectedAnswer": "FC Twente",
+    "difficulty": 3,
+    "category": "Spillerdagene",
+    "distractors": [
+      "Feyenoord",
+      "AZ Alkmaar",
+      "FC Utrecht"
+    ],
+    "fact": "Allerede i sin første sesong var han med på å vinne den nederlandske cupen våren 1977.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Hallvar Thoresen – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Hallvar_Thoresen"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-knut-torbjorn-eggen-5",
+    "expectedAnswer": "Egil Olsen",
+    "difficulty": 2,
+    "category": "Trenerruten",
+    "distractors": [
+      "Åge Hareide",
+      "Nils Johan Semb",
+      "Per-Mathias Høgmo"
+    ],
+    "fact": "Egil Olsen trakk seg av helsemessige årsaker i august 2005, og Eggen tok da over igjen.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Knut Torbjørn Eggen – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Knut_Torbj%C3%B8rn_Eggen"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-lars-bohinen-2",
+    "expectedAnswer": "Blackburn Rovers",
+    "difficulty": 2,
+    "category": "Spillerdagene",
+    "distractors": [
+      "Manchester United",
+      "Newcastle United",
+      "Leeds United"
+    ],
+    "fact": "Senere gikk han videre til Derby County i mars 1998 for 1,45 millioner pund.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Lars Bohinen – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lars_Bohinen"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-arne-larsen-okland-3",
+    "expectedAnswer": "Bayern München",
+    "difficulty": 2,
+    "category": "Spillerdagene",
+    "distractors": [
+      "Borussia Dortmund",
+      "Borussia Mönchengladbach",
+      "1. FC Köln"
+    ],
+    "fact": "Han spilte 54 A-landskamper og scoret 13 mål for Norge.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Arne Larsen Økland – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Arne_Larsen_%C3%98kland"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-pia-sundhage-1",
+    "expectedAnswer": "USA",
+    "difficulty": 1,
+    "category": "Landslaget",
+    "distractors": [
+      "Tyskland",
+      "Japan",
+      "Norge"
+    ],
+    "fact": "Suksessen gjorde at hun ble kåret til FIFA World Coach of the Year i 2012.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Pia Sundhage – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pia_Sundhage"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-lars-bohinen-3",
+    "expectedAnswer": "Sigurd Rushfeldt",
+    "difficulty": 3,
+    "category": "Utenfor banen",
+    "distractors": [
+      "Tore André Flo",
+      "Ole Gunnar Solskjær",
+      "Steffen Iversen"
+    ],
+    "fact": "Bohinen ble født i Vadsø i Finnmark og er også far til landslagsspilleren Emil Bohinen.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Lars Bohinen – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lars_Bohinen"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-roland-nilsson-1",
+    "expectedAnswer": "Ståle Solbakken",
+    "difficulty": 1,
+    "category": "Trenerruten",
+    "distractors": [
+      "Åge Hareide",
+      "Henning Berg",
+      "Kjetil Rekdal"
+    ],
+    "fact": "Nilsson kom fra seriegull med Malmö FF i 2010, men fikk sparken i FCK i januar 2012.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Roland Nilsson – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Roland_Nilsson"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-bob-houghton-4",
+    "expectedAnswer": "Roy Hodgson",
+    "difficulty": 2,
+    "category": "Trenerhistorie",
+    "distractors": [
+      "Terry Venables",
+      "Graham Taylor",
+      "Stuart Baxter"
+    ],
+    "fact": "De to ble kalt «English Roy» og «English Bob» i Sverige etter at de innførte soneforsvar.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Bob Houghton – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bob_Houghton"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-bosse-johansson-6",
+    "expectedAnswer": "Richard Møller Nielsen",
+    "difficulty": 3,
+    "category": "Landslaget",
+    "distractors": [
+      "Sepp Piontek",
+      "Morten Olsen",
+      "Åge Hareide"
+    ],
+    "fact": "Forgjengeren hadde ledet laget til EM-gullet fire år tidligere.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Bo Johansson – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bo_Johansson"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-jan-jonsson-13",
+    "expectedAnswer": "Landskrona BoIS",
+    "difficulty": 2,
+    "category": "Trenerruten",
+    "distractors": [
+      "Helsingborgs IF",
+      "Örebro SK",
+      "Trelleborgs FF"
+    ],
+    "fact": "Han ledet Stabæk til opprykk i sin første sesong og vant serien i 2008.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Jan Jönsson – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jan_J%C3%B6nsson"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-jorgen-lennartsson-2",
+    "expectedAnswer": "Jan Jönsson",
+    "difficulty": 3,
+    "category": "Trenerruten",
+    "distractors": [
+      "Erik Hamrén",
+      "Kjell Jonevret",
+      "Benny Lennartsson"
+    ],
+    "fact": "Lennartsson forlot Stabæk etter bare én sesong på grunn av klubbens store økonomiske problemer.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Jörgen Lennartsson – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/J%C3%B6rgen_Lennartsson"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-hallvar-thoresen-3",
+    "expectedAnswer": "England",
+    "difficulty": 1,
+    "category": "Spillerdagene",
+    "distractors": [
+      "Italia",
+      "Argentina",
+      "Sverige"
+    ],
+    "fact": "Thoresen spilte 50 A-landskamper og var kaptein i 38 av dem.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Hallvar Thoresen – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Hallvar_Thoresen"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-per-joar-hansen-6",
+    "expectedAnswer": "GIF Sundsvall",
+    "difficulty": 2,
+    "category": "Utenlandseventyret",
+    "distractors": [
+      "IFK Norrköping",
+      "Örebro SK",
+      "Östers IF"
+    ],
+    "fact": "Han ledet klubben fra 2001 til 2003 og vendte tilbake foran 2008-sesongen.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Per Joar Hansen – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Per_Joar_Hansen"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-ola-by-rise-5",
+    "expectedAnswer": "Ranheim",
+    "difficulty": 2,
+    "category": "Trenerruten",
+    "distractors": [
+      "Strindheim",
+      "Byåsen",
+      "Levanger"
+    ],
+    "fact": "Tidligere hadde han vært assistenttrener på det norske herrelandslaget i sju år.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Ola By Rise – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Ola_By_Rise"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-jostein-grindhaug-3",
+    "expectedAnswer": "Mark Dempsey",
+    "difficulty": 2,
+    "category": "Trenerruten",
+    "distractors": [
+      "Ian Burchnall",
+      "Bob Bradley",
+      "Graham Potter"
+    ],
+    "fact": "Grindhaug gikk samtidig over i rollen som sportsdirektør i klubben.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Jostein Grindhaug – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Jostein_Grindhaug"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-petter-myhre-2",
+    "expectedAnswer": "Kjetil Rekdal",
+    "difficulty": 1,
+    "category": "Trenerruten",
+    "distractors": [
+      "Tom Nordlie",
+      "Martin Andresen",
+      "Vidar Davidsen"
+    ],
+    "fact": "Under Myhres ledelse klatret Vålerenga fra syvendeplass til bronse i 2006-sesongen.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Petter Myhre – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Petter_Myhre"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-bosse-johansson-4",
+    "expectedAnswer": "Danmark",
+    "difficulty": 1,
+    "category": "Landslaget",
+    "distractors": [
+      "Sverige",
+      "Norge",
+      "Finland"
+    ],
+    "fact": "I åttedelsfinalen tapte Nigeria 1–4 for Danmark, før Brasil vant 3–2 i kvartfinalen.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Bo Johansson – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bo_Johansson"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-bjarne-berntsen-7",
+    "expectedAnswer": "Viking",
+    "difficulty": 3,
+    "category": "Utenfor banen",
+    "distractors": [
+      "Lillestrøm",
+      "Brann",
+      "Sandnes Ulf"
+    ],
+    "fact": "Som spiller spilte han for Viking fra 1977 til 1982.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Bjarne Berntsen – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Bjarne_Berntsen"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-soren-akeby-5",
+    "expectedAnswer": "Aalesund",
+    "difficulty": 3,
+    "category": "Trenerruten",
+    "distractors": [
+      "Molde",
+      "Brann",
+      "Viking"
+    ],
+    "fact": "Allerede 2. oktober samme år ble han presentert som ny trener for GIF Sundsvall.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Sören Åkeby – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/S%C3%B6ren_%C3%85keby"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-bjarne-berntsen-5",
+    "expectedAnswer": "Bryne",
+    "difficulty": 1,
+    "category": "Cupgullet",
+    "distractors": [
+      "Lillestrøm",
+      "Start",
+      "Brann"
+    ],
+    "fact": "Som spiller fikk han 33 A-landskamper for Norge.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Bjarne Berntsen – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Bjarne_Berntsen"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-tom-prahl-3",
+    "expectedAnswer": "Malmö FF",
+    "difficulty": 2,
+    "category": "Gullåret",
+    "distractors": [
+      "IFK Göteborg",
+      "AIK",
+      "Djurgården"
+    ],
+    "fact": "Han tok gull med Halmstads BK i 1997 og 2000 før tittelen med Malmö FF i 2004.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Tom Prahl – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tom_Prahl"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-erling-moe-3",
+    "expectedAnswer": "Ole Gunnar Solskjær",
+    "difficulty": 2,
+    "category": "Trenerruten",
+    "distractors": [
+      "Per-Mathias Høgmo",
+      "Kjell Jonevret",
+      "Uwe Rösler"
+    ],
+    "fact": "Forgjengeren forlot klubben for å bli midlertidig manager i Manchester United.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Erling Moe (fotballtrener) – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Erling_Moe_(fotballtrener)"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-janne-andersson-5",
+    "expectedAnswer": "Malmö FF",
+    "difficulty": 2,
+    "category": "Gullåret",
+    "distractors": [
+      "IFK Göteborg",
+      "AIK",
+      "IF Elfsborg"
+    ],
+    "fact": "Det var IFK Norrköpings første seriegull på 26 år.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Janne Andersson – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Janne_Andersson"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-martin-sjogren-2",
+    "expectedAnswer": "Linköpings FC",
+    "difficulty": 2,
+    "category": "Gullåret",
+    "distractors": [
+      "FC Rosengård",
+      "Umeå IK",
+      "Kopparbergs/Göteborg"
+    ],
+    "fact": "Tidligere hadde han også vunnet to seriegull med LdB FC Malmö i 2010 og 2011.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Martin Sjögren – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Martin_Sj%C3%B6gren"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-ola-by-rise-6",
+    "expectedAnswer": "Adresseavisen",
+    "difficulty": 3,
+    "category": "Utenfor banen",
+    "distractors": [
+      "Bergens Tidende",
+      "Stavanger Aftenblad",
+      "Aftenposten"
+    ],
+    "fact": "Mens han var trener i Rosenborg jobbet han også som barne- og ungdomsbokanmelder i avisen.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Ola By Rise – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Ola_By_Rise"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-arne-sandsto-5",
+    "expectedAnswer": "Jerv",
+    "difficulty": 2,
+    "category": "Opprykket",
+    "distractors": [
+      "Arendal",
+      "Flekkerøy",
+      "Mandalskameratene"
+    ],
+    "fact": "Jerv endte på tredjeplass i OBOS-ligaen 2021 før de vant kvalifiseringen.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Arne Sandstø – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Arne_Sandst%C3%B8"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-thomas-frank-2",
+    "expectedAnswer": "Brøndby",
+    "difficulty": 2,
+    "category": "Trenerruten",
+    "distractors": [
+      "FC København",
+      "AGF Aarhus",
+      "AaB"
+    ],
+    "fact": "Han ledet Brøndby til fjerdeplass i 2013/14 og tredjeplass i 2014/15.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Thomas Frank (football manager) – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thomas_Frank_(football_manager)"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-roland-nilsson-2",
+    "expectedAnswer": "IFK Göteborg",
+    "difficulty": 2,
+    "category": "Spillerdagene",
+    "distractors": [
+      "AIK",
+      "Djurgården",
+      "IFK Norrköping"
+    ],
+    "fact": "Nilsson spilte totalt 116 A-landskamper for Sverige.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Roland Nilsson – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Roland_Nilsson"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-hallvar-thoresen-4",
+    "expectedAnswer": "Escape to Victory",
+    "difficulty": 2,
+    "category": "Utenfor banen",
+    "distractors": [
+      "Mean Machine",
+      "The Damned United",
+      "Goal!"
+    ],
+    "fact": "Hallvar Thoresens rollefigur i filmen het Gunnar Hilsson.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Hallvar Thoresen – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Hallvar_Thoresen"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-geir-bakke-2",
+    "expectedAnswer": "Vålerenga",
+    "difficulty": 2,
+    "category": "Trenerruten",
+    "distractors": [
+      "Rosenborg",
+      "Brann",
+      "Viking"
+    ],
+    "fact": "Tidligere hadde han også vært assistenttrener i Vålerenga da klubben vant seriegull i 2005.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Geir Bakke – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Geir_Bakke"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-tor-ole-skullerud-2",
+    "expectedAnswer": "Molde",
+    "difficulty": 1,
+    "category": "Trenerruten",
+    "distractors": [
+      "Rosenborg",
+      "Brann",
+      "Viking"
+    ],
+    "fact": "Han var hovedtrener for Molde frem til 6. august 2015.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Tor Ole Skullerud – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Tor_Ole_Skullerud"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-erling-moe-2",
+    "expectedAnswer": "Fredrikstad",
+    "difficulty": 2,
+    "category": "Trenerruten",
+    "distractors": [
+      "Bodø/Glimt",
+      "Brann",
+      "Viking"
+    ],
+    "fact": "Laget endte også på 5.-plass i Eliteserien den sesongen.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Erling Moe (fotballtrener) – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Erling_Moe_(fotballtrener)"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-dag-eilev-fagermo-5",
+    "expectedAnswer": "Borussia Dortmund",
+    "difficulty": 2,
+    "category": "Europacupen",
+    "distractors": [
+      "Schalke 04",
+      "Bayer Leverkusen",
+      "Werder Bremen"
+    ],
+    "fact": "Samme sesong endte Odd på fjerdeplass i Tippeligaen.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Dag-Eilev Fagermo – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Dag-Eilev_Fagermo"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-knut-torum-6",
+    "expectedAnswer": "Valencia",
+    "difficulty": 2,
+    "category": "Europacupen",
+    "distractors": [
+      "Sevilla",
+      "Deportivo La Coruña",
+      "Villarreal"
+    ],
+    "fact": "Tørum ble løst fra kontrakten med øyeblikkelig virkning 25. oktober 2007.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Knut Tørum – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Knut_T%C3%B8rum"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-geir-bakke-3",
+    "expectedAnswer": "Juventus",
+    "difficulty": 2,
+    "category": "Spillerdagene",
+    "distractors": [
+      "AC Milan",
+      "Inter",
+      "Parma"
+    ],
+    "fact": "Bakke signerte for Kongsvinger i 1993 etter å ha spilt for Strømmen og Bærum.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Geir Bakke – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Geir_Bakke"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-lars-bohinen-1",
+    "expectedAnswer": "Frankrike",
+    "difficulty": 1,
+    "category": "Spillerdagene",
+    "distractors": [
+      "USA",
+      "Russland",
+      "Storbritannia"
+    ],
+    "fact": "Bohinen spilte totalt 49 A-landskamper for Norge og scoret ti mål.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Lars Bohinen – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lars_Bohinen"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-janne-andersson-6",
+    "expectedAnswer": "Örgryte IS",
+    "difficulty": 3,
+    "category": "Trenerruten",
+    "distractors": [
+      "GAIS",
+      "BK Häcken",
+      "IFK Göteborg"
+    ],
+    "fact": "Andersson forlot klubben etter bare én sesong før han tok over IFK Norrköping i 2011.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Janne Andersson – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Janne_Andersson"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-bjorn-hansen-4",
+    "expectedAnswer": "1998",
+    "difficulty": 2,
+    "category": "Landslaget",
+    "distractors": [
+      "1986",
+      "1990",
+      "2002"
+    ],
+    "fact": "Han var assistenttrener på landslaget fra 1994 til 1998, og assistent for Nils Arne Eggen i Rosenborg.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Bjørn Hansen (footballer) – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bj%C3%B8rn_Hansen_(footballer)"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-tommy-svensson-5",
+    "expectedAnswer": "Joachim Björklund",
+    "difficulty": 3,
+    "category": "Utenfor banen",
+    "distractors": [
+      "Patrik Andersson",
+      "Olof Mellberg",
+      "Roland Nilsson"
+    ],
+    "fact": "Tommy Svensson er selv sønn av Öster-legenden Stig Svensson.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Tommy Svensson – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tommy_Svensson"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-david-hay-7",
+    "expectedAnswer": "Chelsea",
+    "difficulty": 2,
+    "category": "Spillerdagene",
+    "distractors": [
+      "Arsenal",
+      "Tottenham Hotspur",
+      "West Ham United"
+    ],
+    "fact": "Han måtte legge opp som spiller i 1979 på grunn av netthinneløsning og kneskade.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "David Hay – Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/David_Hay"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-jostein-grindhaug-2",
+    "expectedAnswer": "FK Haugesund",
+    "difficulty": 1,
+    "category": "Mannen på benken",
+    "distractors": [
+      "Sogndal",
+      "Bryne",
+      "Sandnes Ulf"
+    ],
+    "fact": "Samme år førte han også klubben til semifinale i cupen.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Jostein Grindhaug – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Jostein_Grindhaug"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-knut-torum-7",
+    "expectedAnswer": "OL",
+    "difficulty": 2,
+    "category": "Landslaget",
+    "distractors": [
+      "VM",
+      "EM",
+      "Algarve Cup"
+    ],
+    "fact": "Før dette hadde Tørum vært hovedtrener for Kolbotn Fotball Kvinner i 1998.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Knut Tørum – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Knut_T%C3%B8rum"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-christian-michelsen-2",
+    "expectedAnswer": "Stabæk",
+    "difficulty": 3,
+    "category": "Spillerdagene",
+    "distractors": [
+      "Viking",
+      "Molde",
+      "Lillestrøm"
+    ],
+    "fact": "Han gikk til Stabæk fra moderklubben Clausenengen i 1999.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Christian Michelsen (fotballspiller) – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Christian_Michelsen_(fotballspiller)"
+      }
+    ]
+  },
+  {
+    "sourceId": "tq-arne-larsen-okland-4",
+    "expectedAnswer": "Racing Club de Paris",
+    "difficulty": 2,
+    "category": "Spillerdagene",
+    "distractors": [
+      "AS Monaco",
+      "Olympique de Marseille",
+      "FC Nantes"
+    ],
+    "fact": "Den første sesongen i Frankrike endte med opprykk til den franske toppdivisjonen.",
+    "reviewedAt": "2026-12-29",
+    "sources": [
+      {
+        "title": "Arne Larsen Økland – Wikipedia",
+        "url": "https://no.wikipedia.org/wiki/Arne_Larsen_%C3%98kland"
+      }
+    ]
   }
 ]
