@@ -19253,5 +19253,3470 @@
         "Argentina"
       ]
     }
+  },
+  {
+    "id": "tq-bjarne-berntsen-5",
+    "coachId": "bjarne-berntsen",
+    "category": "trener",
+    "prompt": "Hvilken klubb trente Bjarne Berntsen til cupmesterskap i 1987?",
+    "answer": {
+      "label": "Bryne",
+      "aliases": [
+        "Bryne FK",
+        "Bryne Fotballklubb"
+      ]
+    },
+    "fact": "Som spiller fikk han 33 A-landskamper for Norge.",
+    "era": 1987,
+    "difficulty": 1,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Bjarne_Berntsen",
+        "title": "Bjarne Berntsen – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Han trente Bryne Fotballklubb til cupmesterskap i 1987» … «fikk i løpet av denne tiden også med seg 33 A-landskamper.»"
+      }
+    ],
+    "verify": {
+      "subject": "Bjarne Berntsen",
+      "mustMention": [
+        "Bryne",
+        "1987"
+      ]
+    }
+  },
+  {
+    "id": "tq-bjarne-berntsen-6",
+    "coachId": "bjarne-berntsen",
+    "category": "trener",
+    "prompt": "Hvilket land tapte Norges kvinnelandslag 1–3 for i EM-finalen i 2005 med Bjarne Berntsen som landslagssjef?",
+    "answer": {
+      "label": "Tyskland",
+      "aliases": []
+    },
+    "fact": "Norge hadde slått ut Sverige i semifinalen etter ekstraomganger.",
+    "era": 2005,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Bjarne_Berntsen",
+        "title": "Bjarne Berntsen – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «I semifinalen møtte Norge Sverige og vant etter ekstraomganger. I finalen spilte Norge mot Tyskland, og tapte 1–3.»"
+      }
+    ],
+    "verify": {
+      "subject": "Bjarne Berntsen",
+      "mustMention": [
+        "Tyskland",
+        "1–3"
+      ]
+    }
+  },
+  {
+    "id": "tq-bjarne-berntsen-7",
+    "coachId": "bjarne-berntsen",
+    "category": "trener",
+    "prompt": "Hvilken klubb var Bjarne Berntsen administrerende direktør i fra 1999 til 2004?",
+    "answer": {
+      "label": "Viking",
+      "aliases": [
+        "Viking FK",
+        "Viking Fotball ASA"
+      ]
+    },
+    "fact": "Som spiller spilte han for Viking fra 1977 til 1982.",
+    "era": 1999,
+    "difficulty": 3,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Bjarne_Berntsen",
+        "title": "Bjarne Berntsen – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Fra 1999 til 2004 var Berntsen administrerende direktør i Viking Fotball ASA.» … «Han spilte for Viking frem til 1982»"
+      }
+    ],
+    "verify": {
+      "subject": "Bjarne Berntsen",
+      "mustMention": [
+        "Viking",
+        "1999"
+      ]
+    }
+  },
+  {
+    "id": "tq-tor-ole-skullerud-2",
+    "coachId": "tor-ole-skullerud",
+    "category": "trener",
+    "prompt": "Hvilken Tippeliga-klubb ble Tor Ole Skullerud presentert som hovedtrener for i januar 2014?",
+    "answer": {
+      "label": "Molde",
+      "aliases": [
+        "Molde FK",
+        "Molde Fotballklubb"
+      ]
+    },
+    "fact": "Han var hovedtrener for Molde frem til 6. august 2015.",
+    "era": 2014,
+    "difficulty": 1,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Tor_Ole_Skullerud",
+        "title": "Tor Ole Skullerud – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «13. januar 2014 ble han presentert som hovedtrener for Molde Fotballklubb, og han var hovedtrener for Molde frem til 6. august 2015.»"
+      }
+    ],
+    "verify": {
+      "subject": "Tor Ole Skullerud",
+      "mustMention": [
+        "Molde",
+        "2014"
+      ]
+    }
+  },
+  {
+    "id": "tq-tor-ole-skullerud-3",
+    "coachId": "tor-ole-skullerud",
+    "category": "trener",
+    "prompt": "Hvilket land arrangerte U21-EM i 2013, der Tor Ole Skullerud ledet Norge til semifinalen?",
+    "answer": {
+      "label": "Israel",
+      "aliases": []
+    },
+    "fact": "I semifinalen ble Spania for sterke og vant 3–0.",
+    "era": 2013,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Tor_Ole_Skullerud",
+        "title": "Tor Ole Skullerud – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Han ledet Norge i U21-EM i fotball for herrer i Israel i 2013.» … «I utslagsrunden ble Spania for sterke, de vant 3–0 og tok seg dermed videre til finalen.»"
+      }
+    ],
+    "verify": {
+      "subject": "Tor Ole Skullerud",
+      "mustMention": [
+        "Israel",
+        "2013"
+      ]
+    }
+  },
+  {
+    "id": "tq-tor-ole-skullerud-4",
+    "coachId": "tor-ole-skullerud",
+    "category": "trener",
+    "prompt": "Hvilken trener tok Tor Ole Skullerud over etter som hovedtrener for Norges U21-landslag i januar 2013?",
+    "answer": {
+      "label": "Per Joar Hansen",
+      "aliases": [
+        "Perry"
+      ]
+    },
+    "fact": "Skullerud hadde vært assistent for Hansen, som forlot U21-jobben for å bli trener i Rosenborg.",
+    "era": 2013,
+    "difficulty": 3,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Tor_Ole_Skullerud",
+        "title": "Tor Ole Skullerud – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Etter å ha vært Per Joar Hansens assistent på U21-landslaget, tok han over som hovedtrener i januar 2013, etter at Hansen ble ny trener i Rosenborg.»"
+      }
+    ],
+    "verify": {
+      "subject": "Tor Ole Skullerud",
+      "mustMention": [
+        "Per Joar Hansen",
+        "2013"
+      ]
+    }
+  },
+  {
+    "id": "tq-dag-eilev-fagermo-4",
+    "coachId": "dag-eilev-fagermo",
+    "category": "trener",
+    "prompt": "Hvilken Oslo-klubb ble Dag-Eilev Fagermo presentert som hovedtrener for i januar 2020?",
+    "answer": {
+      "label": "Vålerenga",
+      "aliases": [
+        "Vålerenga Fotball",
+        "VIF"
+      ]
+    },
+    "fact": "I sin første sesong i klubben ledet han laget til bronse i Eliteserien.",
+    "era": 2020,
+    "difficulty": 1,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Dag-Eilev_Fagermo",
+        "title": "Dag-Eilev Fagermo – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Den 31. januar 2020 ble Fagermo presentert som ny hovedtrener for Vålerenga. I sin første sesong i klubben ledet han laget til bronse i Eliteserien.»"
+      }
+    ],
+    "verify": {
+      "subject": "Dag-Eilev Fagermo",
+      "mustMention": [
+        "Vålerenga",
+        "2020"
+      ]
+    }
+  },
+  {
+    "id": "tq-dag-eilev-fagermo-5",
+    "coachId": "dag-eilev-fagermo",
+    "category": "trener",
+    "prompt": "Hvilket tysk storlag tapte Dag-Eilev Fagermos Odd mot i play-off til Europaligaen i 2015?",
+    "answer": {
+      "label": "Borussia Dortmund",
+      "aliases": [
+        "Dortmund"
+      ]
+    },
+    "fact": "Samme sesong endte Odd på fjerdeplass i Tippeligaen.",
+    "era": 2015,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Dag-Eilev_Fagermo",
+        "title": "Dag-Eilev Fagermo – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «I 2015 havnet Odd på fjerdeplass i Tippeligaen, og spilte seg helt til play-off i europaligakvalifiseringen. Der ble det tap for storlaget Borussia Dortmund.»"
+      }
+    ],
+    "verify": {
+      "subject": "Dag-Eilev Fagermo",
+      "mustMention": [
+        "Borussia Dortmund",
+        "2015"
+      ]
+    }
+  },
+  {
+    "id": "tq-dag-eilev-fagermo-6",
+    "coachId": "dag-eilev-fagermo",
+    "category": "trener",
+    "prompt": "Hvilken klubb avslo et bud på 1 million kroner fra Bodø/Glimt på Dag-Eilev Fagermo kort tid etter at han hadde signert etter 2004-sesongen?",
+    "answer": {
+      "label": "Notodden",
+      "aliases": [
+        "Notodden Fotballklubb",
+        "Notodden FK"
+      ]
+    },
+    "fact": "Han hadde tidligere trent Skarphedin og Pors Grenland før han tok over Notodden.",
+    "era": 2005,
+    "difficulty": 3,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Dag-Eilev_Fagermo",
+        "title": "Dag-Eilev Fagermo – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Etter 2004-sesongen tok Fagermo over som hovedtrener i Notodden Fotballklubb. Kort tid etter at Fagermo hadde signert for Notodden forsøkte Bodø/Glimt å hente han, men fikk kontant nei fra Notodden på sitt bud på 1 million kroner.»"
+      }
+    ],
+    "verify": {
+      "subject": "Dag-Eilev Fagermo",
+      "mustMention": [
+        "Notodden",
+        "Bodø/Glimt"
+      ]
+    }
+  },
+  {
+    "id": "tq-jan-jonsson-13",
+    "coachId": "jan-jonsson",
+    "category": "trener",
+    "prompt": "Hvilken svensk klubb ledet Jan Jönsson opp til Allsvenskan før han tok over Stabæk i 2005?",
+    "answer": {
+      "label": "Landskrona BoIS",
+      "aliases": [
+        "Landskrona"
+      ]
+    },
+    "fact": "Han ledet Stabæk til opprykk i sin første sesong og vant serien i 2008.",
+    "era": 2005,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Jan_J%C3%B6nsson",
+        "title": "Jan Jönsson – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «After retiring, he was appointed manager for Landskrona, which he took to Allsvenskan, the Swedish top flight. In 2005, he took over Norwegian club Stabæk and led them to promotion in his first season. He won the league with Stabæk in 2008.»"
+      }
+    ],
+    "verify": {
+      "subject": "Jan Jönsson",
+      "mustMention": [
+        "Landskrona",
+        "Stabæk",
+        "Landskrona BoIS"
+      ]
+    }
+  },
+  {
+    "id": "tq-jan-jonsson-14",
+    "coachId": "jan-jonsson",
+    "category": "trener",
+    "prompt": "Hvilken svensk klubb tilbrakte Jan Jönsson mesteparten av spillerkarrieren sin i, og vendte tilbake til som hovedtrener i 2014?",
+    "answer": {
+      "label": "Halmstads BK",
+      "aliases": [
+        "Halmstad",
+        "HBK"
+      ]
+    },
+    "fact": "I 2016 førte han klubben opp igjen til Allsvenskan etter 3–2 sammenlagt i kvalifiseringen mot Helsingborg.",
+    "era": 2014,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Jan_J%C3%B6nsson",
+        "title": "Jan Jönsson – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «He spent most of his playing career with Halmstads BK.» … «On 19 November 2014 it was announced that Jan was moving home to Halmstad and had signed a 3-year contract as head coach of HBK.» … «faced Helsingborg in a two-legged play-off, which Halmstad won 3–2 on aggregate.»"
+      }
+    ],
+    "verify": {
+      "subject": "Jan Jönsson",
+      "mustMention": [
+        "Halmstads BK",
+        "2014"
+      ]
+    }
+  },
+  {
+    "id": "tq-ola-by-rise-4",
+    "coachId": "ola-by-rise",
+    "category": "trener",
+    "prompt": "Hvilken posisjon spilte Ola By Rise i sine 457 kamper for Rosenborg fra 1977 til 1995?",
+    "answer": {
+      "label": "Keeper",
+      "aliases": [
+        "Målvakt"
+      ]
+    },
+    "fact": "Han debuterte i toppdivisjonen i august 1977, bare 16 år gammel.",
+    "era": 1977,
+    "difficulty": 1,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Ola_By_Rise",
+        "title": "Ola By Rise – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «By Rise var keeper på Rosenborg fra 1977 til 1995. Han debuterte som keeper i toppdivisjonen 8. august 1977, bare 16 år gammel. Ola By Rise spilte hele 457 kamper for Rosenborg.»"
+      }
+    ],
+    "verify": {
+      "subject": "Ola By Rise",
+      "mustMention": [
+        "keeper",
+        "457"
+      ]
+    }
+  },
+  {
+    "id": "tq-ola-by-rise-5",
+    "coachId": "ola-by-rise",
+    "category": "trener",
+    "prompt": "Hvilken trønderklubb var Ola By Rise hovedtrener for fra juni og ut sesongen 2015?",
+    "answer": {
+      "label": "Ranheim",
+      "aliases": [
+        "Ranheim Fotball"
+      ]
+    },
+    "fact": "Tidligere hadde han vært assistenttrener på det norske herrelandslaget i sju år.",
+    "era": 2015,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Ola_By_Rise",
+        "title": "Ola By Rise – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Fra 8. juni 2015 og ut sesongen 2015 var han hovedtrener for Ranheim.» … «På landslaget var han assistenttrener i sju år.»"
+      }
+    ],
+    "verify": {
+      "subject": "Ola By Rise",
+      "mustMention": [
+        "Ranheim",
+        "2015"
+      ]
+    }
+  },
+  {
+    "id": "tq-ola-by-rise-6",
+    "coachId": "ola-by-rise",
+    "category": "trener",
+    "prompt": "Hvilken avis jobbet Ola By Rise som journalist i tolv år?",
+    "answer": {
+      "label": "Adresseavisen",
+      "aliases": [
+        "Adressa"
+      ]
+    },
+    "fact": "Mens han var trener i Rosenborg jobbet han også som barne- og ungdomsbokanmelder i avisen.",
+    "era": 1998,
+    "difficulty": 3,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Ola_By_Rise",
+        "title": "Ola By Rise – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «har jobbet tolv år i Adresseavisen og to år i Arbeider-Avisa. Mens han var trener i Rosenborg jobbet han som barne- og ungdomsbokanmelder i Adresseavisen.»"
+      }
+    ],
+    "verify": {
+      "subject": "Ola By Rise",
+      "mustMention": [
+        "Adresseavisen",
+        "tolv år"
+      ]
+    }
+  },
+  {
+    "id": "tq-per-joar-hansen-5",
+    "coachId": "per-joar-hansen",
+    "category": "trener",
+    "prompt": "Hvilket kallenavn er den norske fotballtreneren Per Joar Hansen kjent under?",
+    "answer": {
+      "label": "Perry",
+      "aliases": []
+    },
+    "fact": "Han ble født i Namsos i 1965 og vokste opp på Trofors i Nordland.",
+    "era": 2005,
+    "difficulty": 1,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Per_Joar_Hansen",
+        "title": "Per Joar Hansen – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Per Joar «Perry» Hansen (født 1965) er en norsk fotballtrener.» … «Hansen ble født 17. august 1965 i Namsos og vokste opp i den lille bygda Trofors i Nordland.»"
+      }
+    ],
+    "verify": {
+      "subject": "Per Joar Hansen",
+      "mustMention": [
+        "Perry",
+        "Rosenborg"
+      ]
+    }
+  },
+  {
+    "id": "tq-per-joar-hansen-6",
+    "coachId": "per-joar-hansen",
+    "category": "trener",
+    "prompt": "Hvilken svensk klubb var Per Joar Hansen hovedtrener for i to ulike perioder på 2000-tallet?",
+    "answer": {
+      "label": "GIF Sundsvall",
+      "aliases": [
+        "Sundsvall"
+      ]
+    },
+    "fact": "Han ledet klubben fra 2001 til 2003 og vendte tilbake foran 2008-sesongen.",
+    "era": 2008,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Per_Joar_Hansen",
+        "title": "Per Joar Hansen – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Høsten 2001 tok han over den svenske klubben GIF Sundsvall, hvor han som hovedtrener i sesongene 2001-2003» … «Før 2008-sesongen tok han igjen over som hovedtrener for GIF Sundsvall»"
+      }
+    ],
+    "verify": {
+      "subject": "Per Joar Hansen",
+      "mustMention": [
+        "GIF Sundsvall",
+        "2008"
+      ]
+    }
+  },
+  {
+    "id": "tq-per-joar-hansen-7",
+    "coachId": "per-joar-hansen",
+    "category": "trener",
+    "prompt": "Hvilken klubb førte Per Joar Hansen opp til Tippeligaen på første forsøk etter at han ble ansatt i desember 2005?",
+    "answer": {
+      "label": "Aalesund",
+      "aliases": [
+        "Aalesunds Fotballklubb",
+        "Aalesunds FK",
+        "AaFK"
+      ]
+    },
+    "fact": "Sturla Voll var assistenttrener under opprykkssesongen.",
+    "era": 2006,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Per_Joar_Hansen",
+        "title": "Per Joar Hansen – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «I desember 2005 ble Hansen ansatt som ny hovedtrener for Aalesunds Fotballklubb, der han førte klubben opp til Tippeligaen på første forsøk sammen med assistenttrener Sturla Voll.»"
+      }
+    ],
+    "verify": {
+      "subject": "Per Joar Hansen",
+      "mustMention": [
+        "Aalesunds Fotballklubb",
+        "Sturla Voll",
+        "Aalesund"
+      ]
+    }
+  },
+  {
+    "id": "tq-knut-torum-5",
+    "coachId": "knut-torum",
+    "category": "trener",
+    "prompt": "Hvilken klubb signerte Knut Tørum treårskontrakt som hovedtrener for i desember 2008?",
+    "answer": {
+      "label": "Start",
+      "aliases": [
+        "IK Start"
+      ]
+    },
+    "fact": "Han sa opp jobben i klubben i juni 2011.",
+    "era": 2008,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Knut_T%C3%B8rum",
+        "title": "Knut Tørum – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Den 11. desember 2008 signerte han en 3-årskontrakt som trener i Start, men sa opp jobben 22. juni 2011.»"
+      }
+    ],
+    "verify": {
+      "subject": "Knut Tørum",
+      "mustMention": [
+        "Start",
+        "2008"
+      ]
+    }
+  },
+  {
+    "id": "tq-knut-torum-6",
+    "coachId": "knut-torum",
+    "category": "trener",
+    "prompt": "Hvilken spansk klubb tapte 0–2 for Rosenborg dagen før Knut Tørum ble løst fra kontrakten i oktober 2007?",
+    "answer": {
+      "label": "Valencia",
+      "aliases": [
+        "Valencia CF"
+      ]
+    },
+    "fact": "Tørum ble løst fra kontrakten med øyeblikkelig virkning 25. oktober 2007.",
+    "era": 2007,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Knut_T%C3%B8rum",
+        "title": "Knut Tørum – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «men han ble løst fra kontrakten med øyeblikkelig virkning den 25. oktober 2007. Dette til tross for at RBK dagen i forveien hadde vunnet 2-0 mot Valencia CF.»"
+      }
+    ],
+    "verify": {
+      "subject": "Knut Tørum",
+      "mustMention": [
+        "Valencia CF",
+        "2007",
+        "Valencia"
+      ]
+    }
+  },
+  {
+    "id": "tq-knut-torum-7",
+    "coachId": "knut-torum",
+    "category": "trener",
+    "prompt": "Hvilket mesterskap tok det norske kvinnelandslaget gull i 2000 med Knut Tørum som assistenttrener?",
+    "answer": {
+      "label": "OL",
+      "aliases": [
+        "Olympiske leker",
+        "Sommer-OL"
+      ]
+    },
+    "fact": "Før dette hadde Tørum vært hovedtrener for Kolbotn Fotball Kvinner i 1998.",
+    "era": 2000,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Knut_T%C3%B8rum",
+        "title": "Knut Tørum – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Derpå var han assistent for Per-Mathias Høgmo på damelandslaget i 2000-sesongen da laget tok OL-gull.»"
+      }
+    ],
+    "verify": {
+      "subject": "Knut Tørum",
+      "mustMention": [
+        "OL-gull",
+        "2000",
+        "OL"
+      ]
+    }
+  },
+  {
+    "id": "tq-arne-larsen-okland-2",
+    "coachId": "arne-larsen-okland",
+    "category": "trener",
+    "prompt": "Hvilken tysk Bundesliga-klubb spilte Arne Larsen Økland tre sesonger for fra 1980?",
+    "answer": {
+      "label": "Bayer Leverkusen",
+      "aliases": [
+        "Leverkusen"
+      ]
+    },
+    "fact": "Han scoret 43 mål på 101 seriekamper for den tyske klubben.",
+    "era": 1980,
+    "difficulty": 1,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Arne_Larsen_%C3%98kland",
+        "title": "Arne Larsen Økland – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «men Arne ble proff i Bayer Leverkusen» … «Økland var tre sesonger i den tyske klubben, hvor han scoret 43 mål på 101 seriekamper.»"
+      }
+    ],
+    "verify": {
+      "subject": "Arne Larsen Økland",
+      "mustMention": [
+        "Bayer Leverkusen",
+        "101"
+      ]
+    }
+  },
+  {
+    "id": "tq-arne-larsen-okland-3",
+    "coachId": "arne-larsen-okland",
+    "category": "trener",
+    "prompt": "Mot hvilken tysk storklubb scoret Arne Larsen Økland hat-trick og fortalte dommeren ærlig at hans fjerde mål ikke hadde vært inne?",
+    "answer": {
+      "label": "Bayern München",
+      "aliases": [
+        "FC Bayern München"
+      ]
+    },
+    "fact": "Han spilte 54 A-landskamper og scoret 13 mål for Norge.",
+    "era": 1981,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Arne_Larsen_%C3%98kland",
+        "title": "Arne Larsen Økland – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Kort tid etter overgangen fra Bryne scoret han hat-trick mot Bayern München i en kamp som huskes best fordi Økland ble kreditert et fjerde mål, men var ærlig nok til å fortelle dommeren at ballen ikke hadde vært inne.» … «Han spilte 54 kamper og scoret 13 mål for det norske landslaget»"
+      }
+    ],
+    "verify": {
+      "subject": "Arne Larsen Økland",
+      "mustMention": [
+        "Bayern München",
+        "hat-trick"
+      ]
+    }
+  },
+  {
+    "id": "tq-arne-larsen-okland-4",
+    "coachId": "arne-larsen-okland",
+    "category": "trener",
+    "prompt": "Hvilken fransk klubb spilte Arne Larsen Økland for i to år før han returnerte til Bryne i 1985?",
+    "answer": {
+      "label": "Racing Club de Paris",
+      "aliases": [
+        "RC Paris",
+        "Racing Paris"
+      ]
+    },
+    "fact": "Den første sesongen i Frankrike endte med opprykk til den franske toppdivisjonen.",
+    "era": 1983,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Arne_Larsen_%C3%98kland",
+        "title": "Arne Larsen Økland – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Han var deretter to år i franske Racing Club de Paris før han returnerte til Bryne i 1985.» … «Den første av de to sesongene han tilbragte i Frankrike endte med opprykk til den franske toppdivisjonen»"
+      }
+    ],
+    "verify": {
+      "subject": "Arne Larsen Økland",
+      "mustMention": [
+        "Racing Club de Paris",
+        "1985"
+      ]
+    }
+  },
+  {
+    "id": "tq-hallvar-thoresen-3",
+    "coachId": "hallvar-thoresen",
+    "category": "trener",
+    "prompt": "Mot hvilket land scoret Hallvar Thoresen vinnermålet for Norge i 1981?",
+    "answer": {
+      "label": "England",
+      "aliases": []
+    },
+    "fact": "Thoresen spilte 50 A-landskamper og var kaptein i 38 av dem.",
+    "era": 1981,
+    "difficulty": 1,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Hallvar_Thoresen",
+        "title": "Hallvar Thoresen – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Han spilte tilsammen 50 A-landskamper, var kaptein i 38 av dem, og scoret ni mål, deriblant vinnermålet for Norge mot England i 1981.»"
+      }
+    ],
+    "verify": {
+      "subject": "Hallvar Thoresen",
+      "mustMention": [
+        "England",
+        "1981"
+      ]
+    }
+  },
+  {
+    "id": "tq-hallvar-thoresen-4",
+    "coachId": "hallvar-thoresen",
+    "category": "trener",
+    "prompt": "Hvilken spillefilm fra 1981 spilte Hallvar Thoresen i sammen med Pelé, Bobby Moore og Sylvester Stallone?",
+    "answer": {
+      "label": "Escape to Victory",
+      "aliases": [
+        "Flukten til seier"
+      ]
+    },
+    "fact": "Hallvar Thoresens rollefigur i filmen het Gunnar Hilsson.",
+    "era": 1981,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Hallvar_Thoresen",
+        "title": "Hallvar Thoresen – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «I 1981 var han med i filmen Escape to Victory, hvor han spilte mot Sylvester Stallone, Max von Sydow, Michael Caine og fotballstorhetene Pelé, Bobby Moore» … «Hallvars rollefigur hadde navnet Gunnar Hilsson.»"
+      }
+    ],
+    "verify": {
+      "subject": "Hallvar Thoresen",
+      "mustMention": [
+        "Escape to Victory",
+        "Gunnar Hilsson"
+      ]
+    }
+  },
+  {
+    "id": "tq-hallvar-thoresen-5",
+    "coachId": "hallvar-thoresen",
+    "category": "trener",
+    "prompt": "Hvilken nederlandsk klubb inviterte 19 år gamle Hallvar Thoresen på prøvespill etter at han og faren hadde sendt dem et brev?",
+    "answer": {
+      "label": "FC Twente",
+      "aliases": [
+        "Twente"
+      ]
+    },
+    "fact": "Allerede i sin første sesong var han med på å vinne den nederlandske cupen våren 1977.",
+    "era": 1976,
+    "difficulty": 3,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Hallvar_Thoresen",
+        "title": "Hallvar Thoresen – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Han fikk hjelp av sin far til å skrive brev til fotballklubben FC Twente i Nederland.» … «FC Twente svarte med å invitere ham på prøvespill da han var 19 år.» … «han var med på å vinne den nederlandske cupen våren 1977»"
+      }
+    ],
+    "verify": {
+      "subject": "Hallvar Thoresen",
+      "mustMention": [
+        "FC Twente",
+        "1977"
+      ]
+    }
+  },
+  {
+    "id": "tq-steinar-nilsen-4",
+    "coachId": "steinar-nilsen",
+    "category": "trener",
+    "prompt": "Hvilken klubb tok Steinar Nilsen over som hovedtrener fra 1. januar 2009?",
+    "answer": {
+      "label": "Brann",
+      "aliases": [
+        "SK Brann",
+        "Sportsklubben Brann"
+      ]
+    },
+    "fact": "Han trakk seg i mai 2010 etter et 0–1-tap for Fyllingen i 2. runde av cupen.",
+    "era": 2009,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Steinar_Nilsen",
+        "title": "Steinar Nilsen – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Den 21. november 2008 kunngjorde Sportsklubben Brann at han var ansatt som ny hovedtrener fra og med 1. januar 2009. 21. mai 2010 trakk Steinar Nilsen seg som Brann-trener etter dårlige resultater og 0-1 tap for Fyllingen i 2. runde av cupen.»"
+      }
+    ],
+    "verify": {
+      "subject": "Steinar Nilsen",
+      "mustMention": [
+        "Sportsklubben Brann",
+        "2009",
+        "Brann"
+      ]
+    }
+  },
+  {
+    "id": "tq-steinar-nilsen-5",
+    "coachId": "steinar-nilsen",
+    "category": "trener",
+    "prompt": "Hvilken tidligere Tromsø-spiss var Steinar Nilsens assistent da han tok over som midlertidig hovedtrener i Tromsø i oktober 2013?",
+    "answer": {
+      "label": "Sigurd Rushfeldt",
+      "aliases": [
+        "Rushfeldt"
+      ]
+    },
+    "fact": "I desember 2013 fikk Nilsen fast hovedtrenerjobb og førte Tromsø rett opp igjen i 2014.",
+    "era": 2013,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Steinar_Nilsen",
+        "title": "Steinar Nilsen – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «ble Nilsen presentert som ny hovedtrener ut sesongen, med Sigurd Rushfeldt som assistent.» … «Opprykket ble klart allerede i 2014-sesongen»"
+      }
+    ],
+    "verify": {
+      "subject": "Steinar Nilsen",
+      "mustMention": [
+        "Sigurd Rushfeldt",
+        "2014"
+      ]
+    }
+  },
+  {
+    "id": "tq-teitur-thordarson-7",
+    "coachId": "teitur-thordarson",
+    "category": "trener",
+    "prompt": "Hvilken norsk klubb var Teitur Thordarsons første hovedtrenerjobb i den norske toppdivisjonen i 1988?",
+    "answer": {
+      "label": "Brann",
+      "aliases": [
+        "SK Brann"
+      ]
+    },
+    "fact": "Han ledet Bergen-klubben til cupfinalen allerede i sin første sesong i 1988.",
+    "era": 1988,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Teitur_Thordarson",
+        "title": "Teitur Thordarson – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «In 1988, he landed his first head-coaching role in Norway's top-flight Tippeligaen when he joined Brann. He led the Bergen club to the 1988 Norwegian Football Cup Final»"
+      }
+    ],
+    "verify": {
+      "subject": "Teitur Thordarson",
+      "mustMention": [
+        "Brann",
+        "1988"
+      ]
+    }
+  },
+  {
+    "id": "tq-teitur-thordarson-8",
+    "coachId": "teitur-thordarson",
+    "category": "trener",
+    "prompt": "Hvilken estisk klubb ledet Teitur Thordarson til seriemesterskap samtidig som han var landslagssjef for Estland på slutten av 1990-tallet?",
+    "answer": {
+      "label": "Flora Tallinn",
+      "aliases": [
+        "FC Flora",
+        "Flora"
+      ]
+    },
+    "fact": "I 1998 vant klubben både serien, cupen og supercupen i Estland under Thordarson.",
+    "era": 1998,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Teitur_Thordarson",
+        "title": "Teitur Thordarson – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «In 1996, Teitur moved to Estonia to become head coach of their national team and Estonian club Flora Tallinn.» … «He also led the club to the Estonian Cup and the Estonian SuperCup titles in 1998.»"
+      }
+    ],
+    "verify": {
+      "subject": "Teitur Thordarson",
+      "mustMention": [
+        "Flora Tallinn",
+        "1998"
+      ]
+    }
+  },
+  {
+    "id": "tq-olle-nordin-5",
+    "coachId": "olle-nordin",
+    "category": "trener",
+    "prompt": "Hvilket landslag ledet svensken Olle Nordin i VM i 1990?",
+    "answer": {
+      "label": "Sverige",
+      "aliases": []
+    },
+    "fact": "Turneringen ble en nedtur for Sverige, som tapte alle tre gruppespillskampene 1–2.",
+    "era": 1990,
+    "difficulty": 1,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Olle_Nordin",
+        "title": "Olle Nordin – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «As national team coach, Nordin led Sweden to the 1990 FIFA World Cup» … «The tournament was a failure, however, as Sweden lost all three matches with 1–2.»"
+      }
+    ],
+    "verify": {
+      "subject": "Olle Nordin",
+      "mustMention": [
+        "Sweden",
+        "1990",
+        "Sverige"
+      ]
+    }
+  },
+  {
+    "id": "tq-olle-nordin-6",
+    "coachId": "olle-nordin",
+    "category": "trener",
+    "prompt": "I hvilket VM spilte Olle Nordin selv som aktiv, tolv år før han ledet hjemlandet som landslagssjef?",
+    "answer": {
+      "label": "1978",
+      "aliases": []
+    },
+    "fact": "Han fikk 19 A-landskamper mellom 1976 og 1979.",
+    "era": 1978,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Olle_Nordin",
+        "title": "Olle Nordin – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «A full international between 1976 and 1979, he won 19 caps for the Sweden national team and represented his country at the 1978 FIFA World Cup.»"
+      }
+    ],
+    "verify": {
+      "subject": "Olle Nordin",
+      "mustMention": [
+        "1978",
+        "19 caps"
+      ]
+    }
+  },
+  {
+    "id": "tq-bosse-johansson-4",
+    "coachId": "bosse-johansson",
+    "category": "trener",
+    "prompt": "Hvilket nordisk landslag ledet svensken Bo «Bosse» Johansson til kvartfinale i VM i 1998?",
+    "answer": {
+      "label": "Danmark",
+      "aliases": []
+    },
+    "fact": "I åttedelsfinalen tapte Nigeria 1–4 for Danmark, før Brasil vant 3–2 i kvartfinalen.",
+    "era": 1998,
+    "difficulty": 1,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Bo_Johansson",
+        "title": "Bo Johansson – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «In 1996, he was appointed Denmark national team coach» … «leading it to the 1998 World Cup in France» … «beating Nigeria 4–1 before losing out 3–2 in the quarter-final to the later silver medalists from Brazil.»"
+      }
+    ],
+    "verify": {
+      "subject": "Bo Johansson",
+      "mustMention": [
+        "Denmark",
+        "1998",
+        "Danmark"
+      ]
+    }
+  },
+  {
+    "id": "tq-bosse-johansson-5",
+    "coachId": "bosse-johansson",
+    "category": "trener",
+    "prompt": "Hvilken dansk klubb ledet Bo Johansson til dansk seriegull i 1994?",
+    "answer": {
+      "label": "Silkeborg IF",
+      "aliases": [
+        "Silkeborg"
+      ]
+    },
+    "fact": "Tidligere hadde han vunnet Allsvenskan med Östers IF i 1980 og 1981.",
+    "era": 1994,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Bo_Johansson",
+        "title": "Bo Johansson – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «leading Östers IF to back-to-back Swedish Allsvenskan championships in 1980 and 1981.» … «until 1994, when he led Danish team Silkeborg IF to the national Danish Superliga championship.»"
+      }
+    ],
+    "verify": {
+      "subject": "Bo Johansson",
+      "mustMention": [
+        "Silkeborg IF",
+        "1994"
+      ]
+    }
+  },
+  {
+    "id": "tq-bosse-johansson-6",
+    "coachId": "bosse-johansson",
+    "category": "trener",
+    "prompt": "Hvilken trener tok Bo Johansson over etter som dansk landslagssjef i 1996?",
+    "answer": {
+      "label": "Richard Møller Nielsen",
+      "aliases": [
+        "Møller Nielsen"
+      ]
+    },
+    "fact": "Forgjengeren hadde ledet laget til EM-gullet fire år tidligere.",
+    "era": 1996,
+    "difficulty": 3,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Bo_Johansson",
+        "title": "Bo Johansson – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «In 1996, he was appointed Denmark national team coach, taking over from Richard Møller Nielsen who had managed the Danish team to the Euro 1992 title»"
+      }
+    ],
+    "verify": {
+      "subject": "Bo Johansson",
+      "mustMention": [
+        "Richard Møller Nielsen",
+        "1996"
+      ]
+    }
+  },
+  {
+    "id": "tq-tom-prahl-2",
+    "coachId": "tom-prahl",
+    "category": "trener",
+    "prompt": "Hvilken trener tok svensken Tom Prahl over etter i Viking 1. januar 2006?",
+    "answer": {
+      "label": "Roy Hodgson",
+      "aliases": [
+        "Hodgson"
+      ]
+    },
+    "fact": "Oppholdet i Stavanger endte med sparken i september 2006 etter sju tap på åtte seriekamper.",
+    "era": 2006,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Tom_Prahl",
+        "title": "Tom Prahl – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «On 1 January 2006, he took over Viking from Roy Hodgson.» … «he was fired in September 2006 on the back of seven losses in eight league matches»"
+      }
+    ],
+    "verify": {
+      "subject": "Tom Prahl",
+      "mustMention": [
+        "Roy Hodgson",
+        "2006"
+      ]
+    }
+  },
+  {
+    "id": "tq-tom-prahl-3",
+    "coachId": "tom-prahl",
+    "category": "trener",
+    "prompt": "Hvilken svensk klubb vant Tom Prahl Allsvenskan med i 2004, etter tidligere å ha vunnet to gull med Halmstads BK?",
+    "answer": {
+      "label": "Malmö FF",
+      "aliases": [
+        "Malmö"
+      ]
+    },
+    "fact": "Han tok gull med Halmstads BK i 1997 og 2000 før tittelen med Malmö FF i 2004.",
+    "era": 2004,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Tom_Prahl",
+        "title": "Tom Prahl – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «He won the league since then with both Malmö FF and Halmstads BK.» … «Allsvenskan: 1997, 2000» … «Allsvenskan: 2004»"
+      }
+    ],
+    "verify": {
+      "subject": "Tom Prahl",
+      "mustMention": [
+        "Malmö FF",
+        "2004"
+      ]
+    }
+  },
+  {
+    "id": "tq-soren-akeby-4",
+    "coachId": "soren-akeby",
+    "category": "trener",
+    "prompt": "Hvilken Stockholms-klubb vant Sören Åkeby Allsvenskan med i både 2002 og 2003 sammen med Zoran Lukić?",
+    "answer": {
+      "label": "Djurgården",
+      "aliases": [
+        "Djurgårdens IF",
+        "DIF"
+      ]
+    },
+    "fact": "Åkeby ble kåret til årets trener i Sverige i både 2002 og 2003.",
+    "era": 2003,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/S%C3%B6ren_%C3%85keby",
+        "title": "Sören Åkeby – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Along with Zoran Lukić, Åkeby managed Djurgårdens IF from 1999 to 2003. The two were very successful during the first years of the 21st century winning the Allsvenskan in 2002 and 2003.» … «Swedish Manager of the Year: 2002, 2003»"
+      }
+    ],
+    "verify": {
+      "subject": "Sören Åkeby",
+      "mustMention": [
+        "Djurgårdens IF",
+        "2002",
+        "Djurgården"
+      ]
+    }
+  },
+  {
+    "id": "tq-soren-akeby-5",
+    "coachId": "soren-akeby",
+    "category": "trener",
+    "prompt": "Hvilken norsk klubb fikk Sören Åkeby sparken fra i 2008?",
+    "answer": {
+      "label": "Aalesund",
+      "aliases": [
+        "Aalesunds FK",
+        "AaFK"
+      ]
+    },
+    "fact": "Allerede 2. oktober samme år ble han presentert som ny trener for GIF Sundsvall.",
+    "era": 2008,
+    "difficulty": 3,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/S%C3%B6ren_%C3%85keby",
+        "title": "Sören Åkeby – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «During the 2008 season he managed the Norwegian team of Aalesunds FK, but was fired in September 2008. On 2 October the same year GIF Sundsvall announced that Sören Åkeby would be the new manager of the club.»"
+      }
+    ],
+    "verify": {
+      "subject": "Sören Åkeby",
+      "mustMention": [
+        "Aalesunds FK",
+        "2008",
+        "Aalesund"
+      ]
+    }
+  },
+  {
+    "id": "tq-jostein-grindhaug-2",
+    "coachId": "jostein-grindhaug",
+    "category": "trener",
+    "prompt": "Hvilken vestlandsklubb førte Jostein Grindhaug til en historisk 3.-plass i Tippeligaen i 2013?",
+    "answer": {
+      "label": "FK Haugesund",
+      "aliases": [
+        "Haugesund",
+        "FKH"
+      ]
+    },
+    "fact": "Samme år førte han også klubben til semifinale i cupen.",
+    "era": 2013,
+    "difficulty": 1,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Jostein_Grindhaug",
+        "title": "Jostein Grindhaug – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «før han i 2013 førte laget til en historisk 3.-plass. I cupen førte han laget til en kvartfinale i 2012 og semifinale i 2013.»"
+      }
+    ],
+    "verify": {
+      "subject": "Jostein Grindhaug",
+      "mustMention": [
+        "Haugesund",
+        "2013",
+        "FK Haugesund"
+      ]
+    }
+  },
+  {
+    "id": "tq-jostein-grindhaug-3",
+    "coachId": "jostein-grindhaug",
+    "category": "trener",
+    "prompt": "Hvilken engelsk assistenttrener tok over hovedtrenerjobben da Jostein Grindhaug gikk av høsten 2015?",
+    "answer": {
+      "label": "Mark Dempsey",
+      "aliases": [
+        "Dempsey"
+      ]
+    },
+    "fact": "Grindhaug gikk samtidig over i rollen som sportsdirektør i klubben.",
+    "era": 2015,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Jostein_Grindhaug",
+        "title": "Jostein Grindhaug – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Grindhaug gikk av som hovedtrener høsten 2015. Assistentrener, Mark Dempsey, overtok jobben som hovedtrener etter Grindhaugs avgang.» … «Fra 2015 var Grindhaug sportsdirektør»"
+      }
+    ],
+    "verify": {
+      "subject": "Jostein Grindhaug",
+      "mustMention": [
+        "Mark Dempsey",
+        "2015"
+      ]
+    }
+  },
+  {
+    "id": "tq-arild-stavrum-3",
+    "coachId": "arild-stavrum",
+    "category": "trener",
+    "prompt": "Hvilken skotsk klubb spilte Arild Stavrum to sesonger for fra 1999 og ble toppscorer i begge sesongene?",
+    "answer": {
+      "label": "Aberdeen",
+      "aliases": [
+        "Aberdeen FC"
+      ]
+    },
+    "fact": "Sommeren 2001 meldte han overgang fra Skottland til tyrkiske Beşiktaş.",
+    "era": 2000,
+    "difficulty": 1,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Arild_Stavrum",
+        "title": "Arild Stavrum – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Stavrum spilte to sesonger i Aberdeen, og ble klubbens toppscorer begge sesongene. Sommeren 2001 meldte han overgang til tyrkiske Beşiktaş»"
+      }
+    ],
+    "verify": {
+      "subject": "Arild Stavrum",
+      "mustMention": [
+        "Aberdeen",
+        "Beşiktaş"
+      ]
+    }
+  },
+  {
+    "id": "tq-arild-stavrum-4",
+    "coachId": "arild-stavrum",
+    "category": "trener",
+    "prompt": "Hva het debutromanen fra fotballmiljøet som Arild Stavrum ga ut på Oktober forlag i 2008?",
+    "answer": {
+      "label": "31 år på gress",
+      "aliases": []
+    },
+    "fact": "I 2012 fulgte han opp med kriminalromanen «Golden Boys» på samme forlag.",
+    "era": 2008,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Arild_Stavrum",
+        "title": "Arild Stavrum – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «I mars 2008 debuterte han med romanen 31 år på gress på Oktober forlag.» … «2012: Golden Boys (kriminalroman), Oktober forlag»"
+      }
+    ],
+    "verify": {
+      "subject": "Arild Stavrum",
+      "mustMention": [
+        "31 år på gress",
+        "2008"
+      ]
+    }
+  },
+  {
+    "id": "tq-arild-stavrum-5",
+    "coachId": "arild-stavrum",
+    "category": "trener",
+    "prompt": "Hvilken svensk klubb ble Arild Stavrum seriemester og toppscorer i Allsvenskan med under Åge Hareide på slutten av 1990-tallet?",
+    "answer": {
+      "label": "Helsingborg",
+      "aliases": [
+        "Helsingborgs IF"
+      ]
+    },
+    "fact": "I sin første sesong i Helsingborg ble han toppscorer i Allsvenskan med 18 mål.",
+    "era": 1999,
+    "difficulty": 3,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Arild_Stavrum",
+        "title": "Arild Stavrum – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «ble han kjøpt av den svenske klubben Helsingborg, der han ble gjenforent med sin gamle trener i Molde, Åge Hareide. I sin første sesong i Helsingborg, ble Stavrum toppscorer i Allsvenskan med 18 mål. Sesongen etter ble han svensk seriemester, og var nok en gang klubbens toppscorer.»"
+      }
+    ],
+    "verify": {
+      "subject": "Arild Stavrum",
+      "mustMention": [
+        "Helsingborg",
+        "18 mål"
+      ]
+    }
+  },
+  {
+    "id": "tq-vidar-davidsen-3",
+    "coachId": "vidar-davidsen",
+    "category": "trener",
+    "prompt": "Hvilken norsk toppklubb ble Vidar Davidsen seriemester med i 1981, 1983 og 1984?",
+    "answer": {
+      "label": "Vålerenga",
+      "aliases": [
+        "Vålerenga Fotball",
+        "VIF"
+      ]
+    },
+    "fact": "Han vant også cupen i sin debutsesong for klubben i 1980.",
+    "era": 1984,
+    "difficulty": 1,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Vidar_Davidsen",
+        "title": "Vidar Davidsen – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Han var med å vinne cupen i sin debutsesong i 1980 og var en markant midtbanespiller og kaptein for Vålerenga. Han ble seriemester med Vålerenga i 1981, 1983 og 1984.»"
+      }
+    ],
+    "verify": {
+      "subject": "Vidar Davidsen",
+      "mustMention": [
+        "Vålerenga",
+        "1984"
+      ]
+    }
+  },
+  {
+    "id": "tq-vidar-davidsen-4",
+    "coachId": "vidar-davidsen",
+    "category": "trener",
+    "prompt": "Hvilken TV-kanal jobbet Vidar Davidsen som ekspertkommentator for i 21 år frem til juni 2018?",
+    "answer": {
+      "label": "Viasat",
+      "aliases": []
+    },
+    "fact": "Som spiller fikk han 46 A-landskamper for Norge og scoret seks landslagsmål.",
+    "era": 2018,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Vidar_Davidsen",
+        "title": "Vidar Davidsen – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Han jobbet i 21 år (frem til juni 2018) som ekspertkommentator for Viasat.» … «Han har spilt 46 A-landskamper for Norge, og scoret seks landslagsmål.»"
+      }
+    ],
+    "verify": {
+      "subject": "Vidar Davidsen",
+      "mustMention": [
+        "Viasat",
+        "2018"
+      ]
+    }
+  },
+  {
+    "id": "tq-petter-myhre-2",
+    "coachId": "petter-myhre",
+    "category": "trener",
+    "prompt": "Hvilken trener tok Petter Myhre over etter i Vålerenga i august 2006?",
+    "answer": {
+      "label": "Kjetil Rekdal",
+      "aliases": [
+        "Rekdal"
+      ]
+    },
+    "fact": "Under Myhres ledelse klatret Vålerenga fra syvendeplass til bronse i 2006-sesongen.",
+    "era": 2006,
+    "difficulty": 1,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Petter_Myhre",
+        "title": "Petter Myhre – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Myhre overtok som trener i Vålerenga etter at Kjetil Rekdal trakk seg 22. august 2006.» … «Under hans tid i Vålerenga gikk klubben fra en syvendeplass på tabellen til en tredjeplass i serien etter 9 kamper»"
+      }
+    ],
+    "verify": {
+      "subject": "Petter Myhre",
+      "mustMention": [
+        "Kjetil Rekdal",
+        "2006"
+      ]
+    }
+  },
+  {
+    "id": "tq-petter-myhre-3",
+    "coachId": "petter-myhre",
+    "category": "trener",
+    "prompt": "Hvilken TV-kanal jobbet Petter Myhre som fotballekspert for fra 2007 helt til han signerte for Lillestrøm i 2022?",
+    "answer": {
+      "label": "TV 2",
+      "aliases": [
+        "TV2"
+      ]
+    },
+    "fact": "Mellom 2008 og 2011 kombinerte han TV-jobben med å være sidestilt hovedtrener i Strømmen IF.",
+    "era": 2022,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Petter_Myhre",
+        "title": "Petter Myhre – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Petter Myhre fikk kort tid etter sin tid i Vålerenga i 2007 tilbud som fotballekspert for TV2. Hans tilknytning til TV2 varte til 2022 da han signerte en fem års kontrakt med Lillestrøm Sportsklubb.» … «I 2008 ble han ansatt som sidestilt hovedtrener i Strømmen IF»"
+      }
+    ],
+    "verify": {
+      "subject": "Petter Myhre",
+      "mustMention": [
+        "TV2",
+        "Lillestrøm",
+        "TV 2"
+      ]
+    }
+  },
+  {
+    "id": "tq-bjorn-hansen-4",
+    "coachId": "bjorn-hansen",
+    "category": "trener",
+    "prompt": "I hvilket VM var Bjørn Hansen assistenttrener for det norske herrelandslaget?",
+    "answer": {
+      "label": "1998",
+      "aliases": []
+    },
+    "fact": "Han var assistenttrener på landslaget fra 1994 til 1998, og assistent for Nils Arne Eggen i Rosenborg.",
+    "era": 1998,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Bj%C3%B8rn_Hansen_(footballer)",
+        "title": "Bjørn Hansen (footballer) – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «He was also assistant coach for Norwegian national team from 1994 to 1998, including at the 1998 FIFA World Cup.»"
+      }
+    ],
+    "verify": {
+      "subject": "Bjørn Hansen (fotballspiller)",
+      "mustMention": [
+        "1998",
+        "assistant coach"
+      ]
+    }
+  },
+  {
+    "id": "tq-bjorn-hansen-5",
+    "coachId": "bjorn-hansen",
+    "category": "trener",
+    "prompt": "Hvilken midlertidig trener tok over Rosenborg da Bjørn Hansen trakk seg i august 1985 og førte laget til seriegull?",
+    "answer": {
+      "label": "Arne Dokken",
+      "aliases": [
+        "Dokken"
+      ]
+    },
+    "fact": "Hansen vendte tilbake til Rosenborg som assistenttrener for Nils Arne Eggen i 1988.",
+    "era": 1985,
+    "difficulty": 3,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Bj%C3%B8rn_Hansen_(footballer)",
+        "title": "Bjørn Hansen (footballer) – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «when Hansen resigned in August 1985 after feeling he did not manage to motivate the players enough. The club won the championship in October that year with Arne Dokken as temporary coach.» … «came back as assistant coach to Nils Arne Eggen in 1988.»"
+      }
+    ],
+    "verify": {
+      "subject": "Bjørn Hansen (fotballspiller)",
+      "mustMention": [
+        "Arne Dokken",
+        "1985"
+      ]
+    }
+  },
+  {
+    "id": "tq-arne-sandsto-4",
+    "coachId": "arne-sandsto",
+    "category": "trener",
+    "prompt": "Hvilken klubb ledet Arne Sandstø til norgesmesterskap i 2000?",
+    "answer": {
+      "label": "Odd",
+      "aliases": [
+        "Odd Grenland",
+        "Odds BK"
+      ]
+    },
+    "fact": "Han delte treneransvaret i klubben med Gaute Larsen etter at de overtok etter Tom Nordlie i 1999.",
+    "era": 2000,
+    "difficulty": 1,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Arne_Sandst%C3%B8",
+        "title": "Arne Sandstø – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Sammen med Gaute Larsen delte han  treneransvaret for eliteserielaget Odd Grenland, en jobb som han overtok i 1999 etter Tom Nordlie. I 2000 ledet han Odd Grenland til norgesmesterskap.»"
+      }
+    ],
+    "verify": {
+      "subject": "Arne Sandstø",
+      "mustMention": [
+        "Odd Grenland",
+        "2000",
+        "Odd"
+      ]
+    }
+  },
+  {
+    "id": "tq-arne-sandsto-5",
+    "coachId": "arne-sandsto",
+    "category": "trener",
+    "prompt": "Hvilken sørlandsklubb ble Arne Sandstø trener for i 2016 og førte opp til Eliteserien via kvalifiseringen i 2021?",
+    "answer": {
+      "label": "Jerv",
+      "aliases": [
+        "FK Jerv"
+      ]
+    },
+    "fact": "Jerv endte på tredjeplass i OBOS-ligaen 2021 før de vant kvalifiseringen.",
+    "era": 2021,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Arne_Sandst%C3%B8",
+        "title": "Arne Sandstø – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «I 2016 ble han trener for Jerv i Grimstad. I 2021 ble laget nummer tre i OBOS-ligaen og rykket opp i eliteserien etter å ha vunnet kvalifiseringen til Eliteserien 2022.»"
+      }
+    ],
+    "verify": {
+      "subject": "Arne Sandstø",
+      "mustMention": [
+        "Jerv",
+        "2021"
+      ]
+    }
+  },
+  {
+    "id": "tq-knut-torbjorn-eggen-4",
+    "coachId": "knut-torbjorn-eggen",
+    "category": "trener",
+    "prompt": "Hvilken klubb vant Knut Torbjørn Eggen cupfinalen med i 2006 i sin siste kamp som klubbens trener?",
+    "answer": {
+      "label": "Fredrikstad",
+      "aliases": [
+        "Fredrikstad Fotballklubb",
+        "FFK"
+      ]
+    },
+    "fact": "Han hadde tidligere trent klubben opp til 1. divisjon i 2002 og til Tippeligaen i 2003.",
+    "era": 2006,
+    "difficulty": 1,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Knut_Torbj%C3%B8rn_Eggen",
+        "title": "Knut Torbjørn Eggen – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Han trente Fredrikstad Fotballklubb opp til 1. divisjon i 2002 og deretter til Eliteserien i 2003 og endte med å vinne cupfinalen 2006, noe som ble hans siste kamp for klubben.»"
+      }
+    ],
+    "verify": {
+      "subject": "Knut Torbjørn Eggen",
+      "mustMention": [
+        "Fredrikstad",
+        "2006"
+      ]
+    }
+  },
+  {
+    "id": "tq-knut-torbjorn-eggen-5",
+    "coachId": "knut-torbjorn-eggen",
+    "category": "trener",
+    "prompt": "Hvilken kjent landslagstrener var Knut Torbjørn Eggen assistent for i 2005 før han selv tok over som hovedtrener igjen i august?",
+    "answer": {
+      "label": "Egil Olsen",
+      "aliases": [
+        "Drillo",
+        "Egil Drillo Olsen"
+      ]
+    },
+    "fact": "Egil Olsen trakk seg av helsemessige årsaker i august 2005, og Eggen tok da over igjen.",
+    "era": 2005,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Knut_Torbj%C3%B8rn_Eggen",
+        "title": "Knut Torbjørn Eggen – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «I 2005 ble Egil Olsen ansatt som hovedtrener i Fredrikstad, mens Knut Torbjørn Eggen fortsatte som assistenttrener. Da Olsen trakk seg fra stillingen av helsemessige årsaker i august samme år, ble Eggen nok en gang hovedtrener i FFK.»"
+      }
+    ],
+    "verify": {
+      "subject": "Knut Torbjørn Eggen",
+      "mustMention": [
+        "Egil Olsen",
+        "2005"
+      ]
+    }
+  },
+  {
+    "id": "tq-bo-henriksen-1",
+    "coachId": "bo-henriksen",
+    "category": "trener",
+    "prompt": "Hvilken tysk Bundesliga-klubb tok dansken Bo Henriksen over i februar 2024 og reddet fra nedrykk?",
+    "answer": {
+      "label": "Mainz 05",
+      "aliases": [
+        "1. FSV Mainz 05",
+        "Mainz"
+      ]
+    },
+    "fact": "Han ledet laget fra nedrykksstriden til 13.-plass i Bundesliga den våren.",
+    "era": 2024,
+    "difficulty": 1,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Bo_Henriksen",
+        "title": "Bo Henriksen – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «On 13 February 2024, Henriksen departed FC Zürich by mutual consent to take up the coaching position at Mainz 05» … «propelling the club from the relegation zone to 13th place.»"
+      }
+    ],
+    "verify": {
+      "subject": "Bo Henriksen",
+      "mustMention": [
+        "Mainz 05",
+        "13th place"
+      ]
+    }
+  },
+  {
+    "id": "tq-david-hay-7",
+    "coachId": "david-hay",
+    "category": "trener",
+    "prompt": "Hvilken London-klubb spilte David Hay over 100 seriekamper for etter at han forlot Celtic i 1974?",
+    "answer": {
+      "label": "Chelsea",
+      "aliases": [
+        "Chelsea FC"
+      ]
+    },
+    "fact": "Han måtte legge opp som spiller i 1979 på grunn av netthinneløsning og kneskade.",
+    "era": 1974,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/David_Hay",
+        "title": "David Hay – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «A contract dispute between Hay and Celtic led to him being transferred to Chelsea in 1974. He played in over 100 league games for Chelsea, but was forced to retire in 1979 due to a detached retina.»"
+      }
+    ],
+    "verify": {
+      "subject": "David Hay",
+      "mustMention": [
+        "Chelsea",
+        "1974"
+      ]
+    }
+  },
+  {
+    "id": "tq-svein-kvia-2",
+    "coachId": "svein-kvia",
+    "category": "trener",
+    "prompt": "Hvilken klubb vant Svein «Kvien» Kvia fire strake seriemesterskap med fra 1972 til 1975, før han senere trente klubbens A-lag?",
+    "answer": {
+      "label": "Viking",
+      "aliases": [
+        "Viking FK"
+      ]
+    },
+    "fact": "Han ble kåret til Årets spiller i norsk fotball av VG i 1976 og vant «The Double» i 1979.",
+    "era": 1975,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Svein_Kvia",
+        "title": "Svein Kvia – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Svein «Kvien» Kvia (1947–2005) var en norsk fotballspiller som spilte for Viking.» … «fikk med seg de fire sammenhengende seriemesterskapene i perioden 1972 til 1975.» … «var med på å vinne «The Double» i 1979. Han ble kåret til Årets spiller i norsk fotball av VG i 1976.» … «fortsatte han i klubben som både formann og trener for A-laget.»"
+      }
+    ],
+    "verify": {
+      "subject": "Svein Kvia",
+      "mustMention": [
+        "Viking",
+        "1975"
+      ]
+    }
+  },
+  {
+    "id": "tq-tommy-svensson-4",
+    "coachId": "tommy-svensson",
+    "category": "trener",
+    "prompt": "Hvilken belgisk klubb spilte Tommy Svensson for i utlandet under sin egen spillerkarriere?",
+    "answer": {
+      "label": "Standard Liège",
+      "aliases": []
+    },
+    "fact": "Svensson vant Guldbollen i 1969 og spilte for Sverige i VM i 1970.",
+    "era": 1970,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Tommy_Svensson",
+        "title": "Tommy Svensson – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Svensson's playing career took him to Östers IF as well as Belgian Standard Liège.» … «He was awarded Guldbollen in 1969 and played at the 1970 FIFA World Cup.»"
+      }
+    ],
+    "verify": {
+      "subject": "Tommy Svensson",
+      "mustMention": [
+        "Standard Liège",
+        "Guldbollen"
+      ]
+    }
+  },
+  {
+    "id": "tq-tommy-svensson-5",
+    "coachId": "tommy-svensson",
+    "category": "trener",
+    "prompt": "Hvilken tidligere svensk landslagsstopper er Tommy Svensson onkel til?",
+    "answer": {
+      "label": "Joachim Björklund",
+      "aliases": [
+        "Björklund"
+      ]
+    },
+    "fact": "Tommy Svensson er selv sønn av Öster-legenden Stig Svensson.",
+    "era": 1994,
+    "difficulty": 3,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Tommy_Svensson",
+        "title": "Tommy Svensson – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «He is the son of Stig Svensson and the uncle of Joachim Björklund.»"
+      }
+    ],
+    "verify": {
+      "subject": "Tommy Svensson",
+      "mustMention": [
+        "Joachim Björklund",
+        "Stig Svensson"
+      ]
+    }
+  },
+  {
+    "id": "tq-janne-andersson-5",
+    "coachId": "janne-andersson",
+    "category": "trener",
+    "prompt": "Hvilken regjerende mester tapte på hjemmebane for Janne Anderssons IFK Norrköping i siste serierunde da Norrköping vant Allsvenskan i 2015?",
+    "answer": {
+      "label": "Malmö FF",
+      "aliases": [
+        "Malmö"
+      ]
+    },
+    "fact": "Det var IFK Norrköpings første seriegull på 26 år.",
+    "era": 2015,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Janne_Andersson",
+        "title": "Janne Andersson – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «In 2015, he led Norrköping to win the league for the first time in 26 years after defeating defending champions Malmö FF away in the last game.»"
+      }
+    ],
+    "verify": {
+      "subject": "Janne Andersson",
+      "mustMention": [
+        "Malmö FF",
+        "2015"
+      ]
+    }
+  },
+  {
+    "id": "tq-janne-andersson-6",
+    "coachId": "janne-andersson",
+    "category": "trener",
+    "prompt": "Hvilken Göteborg-klubb trente Janne Andersson i Superettan i 2010 før klubben mistet lisensen på grunn av økonomiske problemer?",
+    "answer": {
+      "label": "Örgryte IS",
+      "aliases": [
+        "Örgryte"
+      ]
+    },
+    "fact": "Andersson forlot klubben etter bare én sesong før han tok over IFK Norrköping i 2011.",
+    "era": 2010,
+    "difficulty": 3,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Janne_Andersson",
+        "title": "Janne Andersson – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «He took over Superettan team Örgryte IS in December 2009» … «Örgryte suffered from serious financial problems which eventually led their Superettan licence to be revoked. Andersson left the club after only one season.»"
+      }
+    ],
+    "verify": {
+      "subject": "Janne Andersson",
+      "mustMention": [
+        "Örgryte IS",
+        "2009"
+      ]
+    }
+  },
+  {
+    "id": "tq-markku-kanerva-4",
+    "coachId": "markku-kanerva",
+    "category": "trener",
+    "prompt": "Hvilken finsk klubb spilte Markku Kanerva for i to perioder og avsluttet spillerkarrieren med i Champions League i 1998?",
+    "answer": {
+      "label": "HJK Helsinki",
+      "aliases": [
+        "HJK"
+      ]
+    },
+    "fact": "Kanerva spilte 59 A-landskamper for Finland og jobbet også som barneskolelærer.",
+    "era": 1998,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Markku_Kanerva",
+        "title": "Markku Kanerva – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «his hometown clubs HJK Helsinki (1983–1990 and 1994–1998)» … «His playing career ended in 1998 which included the historical UEFA Champions League participation with HJK.»"
+      }
+    ],
+    "verify": {
+      "subject": "Markku Kanerva",
+      "mustMention": [
+        "HJK Helsinki",
+        "1998"
+      ]
+    }
+  },
+  {
+    "id": "tq-markku-kanerva-5",
+    "coachId": "markku-kanerva",
+    "category": "trener",
+    "prompt": "I hvilket år ledet Markku Kanerva Finlands U21-landslag til EM-sluttspillet og ble kåret til årets trener i Finland?",
+    "answer": {
+      "label": "2009",
+      "aliases": []
+    },
+    "fact": "I desember 2016 ble han fast ansatt som landslagssjef for Finlands A-landslag.",
+    "era": 2009,
+    "difficulty": 3,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Markku_Kanerva",
+        "title": "Markku Kanerva – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «As the head coach of Finland under-21 national team, he led the team to the 2009 UEFA Euro U21 Championship final tournament. In the same year, he was awarded the Coach of the Year in Finland.» … «In December 2016, he was permanently appointed manager of the Finland national team»"
+      }
+    ],
+    "verify": {
+      "subject": "Markku Kanerva",
+      "mustMention": [
+        "2009",
+        "Coach of the Year"
+      ]
+    }
+  },
+  {
+    "id": "tq-bo-henriksen-2",
+    "coachId": "bo-henriksen",
+    "category": "trener",
+    "prompt": "Hvilken dansk klubb vant Bo Henriksen den danske cupen med og tok sølv i Superligaen med i 2021/22?",
+    "answer": {
+      "label": "FC Midtjylland",
+      "aliases": [
+        "Midtjylland"
+      ]
+    },
+    "fact": "Han hadde erstattet Brian Priske i mai 2021 før han forlot klubben i juli 2022.",
+    "era": 2022,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Bo_Henriksen",
+        "title": "Bo Henriksen – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «On 31 May 2021, Henriksen was named the new manager of Midtjylland, replacing Brian Priske» … «His tenure at Midtjylland included a second place in the league, only three points off winners Copenhagen and a Danish Cup win.»"
+      }
+    ],
+    "verify": {
+      "subject": "Bo Henriksen",
+      "mustMention": [
+        "Midtjylland",
+        "Danish Cup",
+        "FC Midtjylland"
+      ]
+    }
+  },
+  {
+    "id": "tq-bob-houghton-4",
+    "coachId": "bob-houghton",
+    "category": "trener",
+    "prompt": "Hvilken engelsk trenervenn fikk Bob Houghton inn i Halmstads BK i 1976, og forvandlet svensk fotball sammen med ham?",
+    "answer": {
+      "label": "Roy Hodgson",
+      "aliases": [
+        "Hodgson"
+      ]
+    },
+    "fact": "De to ble kalt «English Roy» og «English Bob» i Sverige etter at de innførte soneforsvar.",
+    "era": 1976,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Bob_Houghton",
+        "title": "Bob Houghton – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Houghton's early coaching career was closely linked to that of his friend Roy Hodgson.» … «Houghton moved to Sweden with Malmö in 1974 and two years later installed Hodgson at Halmstad.» … «The two were known in Sweden as English Roy and English Bob.»"
+      }
+    ],
+    "verify": {
+      "subject": "Bob Houghton",
+      "mustMention": [
+        "Roy Hodgson",
+        "Halmstad"
+      ]
+    }
+  },
+  {
+    "id": "tq-lars-lagerback-5",
+    "coachId": "lars-lagerback",
+    "category": "trener",
+    "prompt": "Hvilket landslag tapte for Lars Lagerbäcks Island i åttedelsfinalen i EM 2016?",
+    "answer": {
+      "label": "England",
+      "aliases": []
+    },
+    "fact": "EM 2016 var Islands første internasjonale mesterskapssluttspill noensinne.",
+    "era": 2016,
+    "difficulty": 1,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Lars_Lagerb%C3%A4ck",
+        "title": "Lars Lagerbäck – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «he led Iceland to unprecedented success as they qualified for their first finals competition, UEFA Euro 2016, and reached the quarter-finals, beating England in the last 16.»"
+      }
+    ],
+    "verify": {
+      "subject": "Lars Lagerbäck",
+      "mustMention": [
+        "England",
+        "2016"
+      ]
+    }
+  },
+  {
+    "id": "tq-lars-lagerback-6",
+    "coachId": "lars-lagerback",
+    "category": "trener",
+    "prompt": "Hvilket år trakk Lars Lagerbäck seg som Sveriges landslagssjef etter at laget ikke kvalifiserte seg til VM i Sør-Afrika?",
+    "answer": {
+      "label": "2009",
+      "aliases": []
+    },
+    "fact": "Før avgangen hadde han ledet Sverige til fem strake mesterskapssluttspill fra 1998 til 2009.",
+    "era": 2009,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Lars_Lagerb%C3%A4ck",
+        "title": "Lars Lagerbäck – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «He managed the Sweden national team from 1998 until 2009, leading Sweden to five consecutive tournaments. He resigned as manager in 2009, after Sweden failed to qualify for the 2010 FIFA World Cup in South Africa.»"
+      }
+    ],
+    "verify": {
+      "subject": "Lars Lagerbäck",
+      "mustMention": [
+        "2009",
+        "five consecutive"
+      ]
+    }
+  },
+  {
+    "id": "tq-erik-hamren-10",
+    "coachId": "erik-hamren",
+    "category": "trener",
+    "prompt": "Hvilken trener tok Erik Hamrén over etter som Islands landslagssjef i august 2018?",
+    "answer": {
+      "label": "Heimir Hallgrímsson",
+      "aliases": [
+        "Hallgrímsson"
+      ]
+    },
+    "fact": "Hamrén varslet sin avgang i november 2020 etter at Island misset EM-kvalifiseringen.",
+    "era": 2018,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Erik_Hamr%C3%A9n",
+        "title": "Erik Hamrén – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «On 8 August 2018, Hamrén was named as manager of the Iceland national football team, where he succeeded Heimir Hallgrímsson.»"
+      }
+    ],
+    "verify": {
+      "subject": "Erik Hamrén",
+      "mustMention": [
+        "Heimir Hallgrímsson",
+        "2018"
+      ]
+    }
+  },
+  {
+    "id": "tq-erik-hamren-11",
+    "coachId": "erik-hamren",
+    "category": "trener",
+    "prompt": "Hvilken Stockholms-klubb vant Erik Hamrén den svenske cupen med to år på rad i 1996 og 1997?",
+    "answer": {
+      "label": "AIK",
+      "aliases": []
+    },
+    "fact": "I 2000 vant han også den svenske cupen med Örgryte IS.",
+    "era": 1997,
+    "difficulty": 3,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Erik_Hamr%C3%A9n",
+        "title": "Erik Hamrén – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «AIK\n\nSvenska Cupen: 1995–1996, 1996-1997» … «Örgryte IS\n\nSvenska Cupen: 1999–2000»"
+      }
+    ],
+    "verify": {
+      "subject": "Erik Hamrén",
+      "mustMention": [
+        "AIK",
+        "1995–1996"
+      ]
+    }
+  },
+  {
+    "id": "tq-christian-michelsen-1",
+    "coachId": "christian-michelsen",
+    "category": "trener",
+    "prompt": "Hvilken klubb var Christian Michelsen hovedtrener for fra 2014 til august 2023 etter å ha lagt opp som spiller der?",
+    "answer": {
+      "label": "Kristiansund",
+      "aliases": [
+        "Kristiansund BK",
+        "KBK"
+      ]
+    },
+    "fact": "I juni 2024 tok han over som hovedtrener for Sarpsborg 08.",
+    "era": 2023,
+    "difficulty": 1,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Christian_Michelsen_(fotballspiller)",
+        "title": "Christian Michelsen (fotballspiller) – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Han signerte deretter for Kristiansund BK, og ble spilleklar for klubben foran 2008-sesongen. Etter 2013-sesongen la han opp som spiller og ble hovedtrener fra og med 2014 til han fikk sparken den 25. august 2023.» … «Den 25. juni 2024 tok han over som hovedtrener for Sarpsborg 08.»"
+      }
+    ],
+    "verify": {
+      "subject": "Christian Michelsen (fotballspiller)",
+      "mustMention": [
+        "Kristiansund BK",
+        "2023",
+        "Kristiansund"
+      ]
+    }
+  },
+  {
+    "id": "tq-uwe-rosler-11",
+    "coachId": "uwe-rosler",
+    "category": "trener",
+    "prompt": "Hvilken svensk storklubb trente Uwe Rösler i Allsvenskan før han tok over Fortuna Düsseldorf i Bundesliga?",
+    "answer": {
+      "label": "Malmö FF",
+      "aliases": [
+        "Malmö"
+      ]
+    },
+    "fact": "Senere trente han også AGF i den danske Superligaen.",
+    "era": 2019,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Uwe_R%C3%B6sler",
+        "title": "Uwe Rösler – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «as well as Malmö FF in Allsvenskan, Fortuna Düsseldorf in the Bundesliga, and most recently AGF in the Danish Superliga.»"
+      }
+    ],
+    "verify": {
+      "subject": "Uwe Rösler",
+      "mustMention": [
+        "Malmö FF",
+        "Fortuna Düsseldorf"
+      ]
+    }
+  },
+  {
+    "id": "tq-erling-moe-1",
+    "coachId": "erling-moe",
+    "category": "trener",
+    "prompt": "Hvilken klubb vant Erling Moe Eliteserien med i både 2019 og 2022?",
+    "answer": {
+      "label": "Molde",
+      "aliases": [
+        "Molde FK",
+        "Molde Fotballklubb"
+      ]
+    },
+    "fact": "Han vant også norgesmesterskapet 2021/2022 med klubben.",
+    "era": 2022,
+    "difficulty": 1,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Erling_Moe_(fotballtrener)",
+        "title": "Erling Moe (fotballtrener) – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Som Molde-trener vant Erling Moe Norgesmesterskapet 2021/2022 og Eliteserien to ganger, i 2019 og 2022.»"
+      }
+    ],
+    "verify": {
+      "subject": "Erling Moe (fotballtrener)",
+      "mustMention": [
+        "Molde",
+        "2019",
+        "2022"
+      ]
+    }
+  },
+  {
+    "id": "tq-erling-moe-2",
+    "coachId": "erling-moe",
+    "category": "trener",
+    "prompt": "Hvilken klubb tapte Erling Moes lag cupfinalen mot i desember 2024, rett før han fikk sparken?",
+    "answer": {
+      "label": "Fredrikstad",
+      "aliases": [
+        "Fredrikstad FK",
+        "FFK"
+      ]
+    },
+    "fact": "Laget endte også på 5.-plass i Eliteserien den sesongen.",
+    "era": 2024,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Erling_Moe_(fotballtrener)",
+        "title": "Erling Moe (fotballtrener) – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Den 8. desember 2024 ble det klart at Erling Moe hadde fått sparken etter 5. plass i Eliteserien og tap mot Fredrikstad i finalen av Norgesmesterskapet.»"
+      }
+    ],
+    "verify": {
+      "subject": "Erling Moe (fotballtrener)",
+      "mustMention": [
+        "Fredrikstad",
+        "2024"
+      ]
+    }
+  },
+  {
+    "id": "tq-erling-moe-3",
+    "coachId": "erling-moe",
+    "category": "trener",
+    "prompt": "Hvilken trener overtok Erling Moe midlertidig etter i desember 2018 før han fikk hovedtrenerjobben fast?",
+    "answer": {
+      "label": "Ole Gunnar Solskjær",
+      "aliases": [
+        "Solskjær"
+      ]
+    },
+    "fact": "Forgjengeren forlot klubben for å bli midlertidig manager i Manchester United.",
+    "era": 2018,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Erling_Moe_(fotballtrener)",
+        "title": "Erling Moe (fotballtrener) – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «I desember 2018 tok Moe igjen over som hovedtrener på midlertidig basis da Solskjær forlot klubben for å bli midlertidig manager i Manchester United.» … «Da det ble klart at Solskjær ikke kom til å returnere, ble Moe fra 19. desember 2018 Moldes hovedtrener.»"
+      }
+    ],
+    "verify": {
+      "subject": "Erling Moe (fotballtrener)",
+      "mustMention": [
+        "Solskjær",
+        "2018",
+        "Ole Gunnar Solskjær"
+      ]
+    }
+  },
+  {
+    "id": "tq-geir-bakke-1",
+    "coachId": "geir-bakke",
+    "category": "trener",
+    "prompt": "Hvilken Eliteserie-klubb førte Geir Bakke til bronse i 2017 og gruppespill i Europa League i 2018?",
+    "answer": {
+      "label": "Sarpsborg 08",
+      "aliases": [
+        "Sarpsborg"
+      ]
+    },
+    "fact": "I 2017 ble Bakke også kåret til årets trener på herresiden av Norsk Fotballtrenerforening.",
+    "era": 2018,
+    "difficulty": 1,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Geir_Bakke",
+        "title": "Geir Bakke – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «før de i 2017 endte på 3.-plass og tok bronse i Eliteserien.» … «Bakke ble i 2017 kåret til årets trener på herresiden i norsk fotball av Norsk Fotballtrenerforening.» … «i kvalifiseringen til Europa League, og avanserte til gruppespill.»"
+      }
+    ],
+    "verify": {
+      "subject": "Geir Bakke",
+      "mustMention": [
+        "Sarpsborg 08",
+        "Europa League"
+      ]
+    }
+  },
+  {
+    "id": "tq-geir-bakke-2",
+    "coachId": "geir-bakke",
+    "category": "trener",
+    "prompt": "Hvilken klubb signerte Geir Bakke som hovedtrener for i juli 2023 etter tre og et halvt år i Lillestrøm?",
+    "answer": {
+      "label": "Vålerenga",
+      "aliases": [
+        "Vålerenga Fotball",
+        "VIF"
+      ]
+    },
+    "fact": "Tidligere hadde han også vært assistenttrener i Vålerenga da klubben vant seriegull i 2005.",
+    "era": 2023,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Geir_Bakke",
+        "title": "Geir Bakke – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «12. juli 2023 signerte han som hovedtrener for Vålerenga» … «og i 2005 seriegull.»"
+      }
+    ],
+    "verify": {
+      "subject": "Geir Bakke",
+      "mustMention": [
+        "Vålerenga",
+        "2023"
+      ]
+    }
+  },
+  {
+    "id": "tq-geir-bakke-3",
+    "coachId": "geir-bakke",
+    "category": "trener",
+    "prompt": "Mot hvilken italiensk storklubb spilte Geir Bakke 1–1 på Ullevaal Stadion med Kongsvinger i UEFA-cupen i 1993?",
+    "answer": {
+      "label": "Juventus",
+      "aliases": []
+    },
+    "fact": "Bakke signerte for Kongsvinger i 1993 etter å ha spilt for Strømmen og Bærum.",
+    "era": 1993,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Geir_Bakke",
+        "title": "Geir Bakke – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «I Kongsvinger var han blant annet med å spille 1–1 mot Juventus på Ullevaal Stadion i UEFA-cupen i 1993.»"
+      }
+    ],
+    "verify": {
+      "subject": "Geir Bakke",
+      "mustMention": [
+        "Juventus",
+        "1993"
+      ]
+    }
+  },
+  {
+    "id": "tq-lars-bohinen-1",
+    "coachId": "lars-bohinen",
+    "category": "trener",
+    "prompt": "Hvilket land nektet Lars Bohinen å spille landskamp mot for Norge i protest mot atomprøvesprengninger i Stillehavet?",
+    "answer": {
+      "label": "Frankrike",
+      "aliases": []
+    },
+    "fact": "Bohinen spilte totalt 49 A-landskamper for Norge og scoret ti mål.",
+    "era": 1995,
+    "difficulty": 1,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Lars_Bohinen",
+        "title": "Lars Bohinen – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «He once refused to play for Norway against France in protest after the French Army started carrying out nuclear tests in the South Pacific.» … «earned 49 caps, scoring 10 goals.»"
+      }
+    ],
+    "verify": {
+      "subject": "Lars Bohinen",
+      "mustMention": [
+        "France",
+        "nuclear tests",
+        "Frankrike"
+      ]
+    }
+  },
+  {
+    "id": "tq-lars-bohinen-2",
+    "coachId": "lars-bohinen",
+    "category": "trener",
+    "prompt": "Hvilken engelsk mesterklubb utløste utkjøpsklausulen på 700 000 pund og hentet Lars Bohinen fra Nottingham Forest i 1995?",
+    "answer": {
+      "label": "Blackburn Rovers",
+      "aliases": [
+        "Blackburn"
+      ]
+    },
+    "fact": "Senere gikk han videre til Derby County i mars 1998 for 1,45 millioner pund.",
+    "era": 1995,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Lars_Bohinen",
+        "title": "Lars Bohinen – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «In 1995 English champions Blackburn matched the £700,000 buyout clause in his contract and Bohinen moved to Ewood Park, signing a three-year contract.» … «Bohinen joined Derby County from Blackburn in March 1998 for £1.45 million.»"
+      }
+    ],
+    "verify": {
+      "subject": "Lars Bohinen",
+      "mustMention": [
+        "Blackburn",
+        "1995",
+        "Blackburn Rovers"
+      ]
+    }
+  },
+  {
+    "id": "tq-lars-bohinen-3",
+    "coachId": "lars-bohinen",
+    "category": "trener",
+    "prompt": "Hvilken kjent norsk tidligere spiss er Lars Bohinen fetter til?",
+    "answer": {
+      "label": "Sigurd Rushfeldt",
+      "aliases": [
+        "Rushfeldt"
+      ]
+    },
+    "fact": "Bohinen ble født i Vadsø i Finnmark og er også far til landslagsspilleren Emil Bohinen.",
+    "era": 1994,
+    "difficulty": 3,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Lars_Bohinen",
+        "title": "Lars Bohinen – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «He is a cousin of Sigurd Rushfeldt and the father of Emil Bohinen.» … «Bohinen was born in Vadsø in Finnmark county»"
+      }
+    ],
+    "verify": {
+      "subject": "Lars Bohinen",
+      "mustMention": [
+        "Sigurd Rushfeldt",
+        "Vadsø"
+      ]
+    }
+  },
+  {
+    "id": "tq-vegard-hansen-1",
+    "coachId": "vegard-hansen",
+    "category": "trener",
+    "prompt": "Hvilken klubb var Vegard Hansen hovedtrener for i nesten 17 år fra 2006 til august 2022?",
+    "answer": {
+      "label": "Mjøndalen",
+      "aliases": [
+        "Mjøndalen IF",
+        "MIF"
+      ]
+    },
+    "fact": "Han tok over klubben i 3. divisjon og førte dem hele veien opp til Eliteserien.",
+    "era": 2022,
+    "difficulty": 1,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Vegard_Hansen",
+        "title": "Vegard Hansen – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Den 18. august 2022 ble det kjent at Hansen hadde fått sparken i Mjøndalen, etter sviktende resultater over en periode. Dermed tok han farvel med klubben etter nesten 17 år som hovedtrener.»"
+      }
+    ],
+    "verify": {
+      "subject": "Vegard Hansen",
+      "mustMention": [
+        "Mjøndalen",
+        "17 år"
+      ]
+    }
+  },
+  {
+    "id": "tq-vegard-hansen-2",
+    "coachId": "vegard-hansen",
+    "category": "trener",
+    "prompt": "Hvilken klubb tapte kvalifiseringen mot Vegard Hansens lag da de rykket opp til Tippeligaen i 2014?",
+    "answer": {
+      "label": "Brann",
+      "aliases": [
+        "SK Brann",
+        "Sportsklubben Brann"
+      ]
+    },
+    "fact": "Laget rykket rett ned i 2015, men Hansen ledet dem til et nytt opprykk i 2018.",
+    "era": 2014,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Vegard_Hansen",
+        "title": "Vegard Hansen – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «I 2014 ledet han Mjøndalen opp til Eliteserien, etter å ha slått Sportsklubben Brann i kvalifiseringen. Mjøndalen rykket rett ned igjen fra Eliteserien i 2015.» … «ledet Hansen Mjøndalen til et nytt opprykk i 2018.»"
+      }
+    ],
+    "verify": {
+      "subject": "Vegard Hansen",
+      "mustMention": [
+        "Sportsklubben Brann",
+        "2014",
+        "Brann"
+      ]
+    }
+  },
+  {
+    "id": "tq-bo-henriksen-3",
+    "coachId": "bo-henriksen",
+    "category": "trener",
+    "prompt": "Hvilken sveitsisk klubb tok Bo Henriksen over på bunnen av tabellen i oktober 2022, og vant 2–1 mot Bodø/Glimt i Europa League med?",
+    "answer": {
+      "label": "FC Zürich",
+      "aliases": [
+        "Zürich"
+      ]
+    },
+    "fact": "Klubben var regjerende sveitsisk mester, men sto med bare fire poeng etter ti kamper da han kom.",
+    "era": 2022,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Bo_Henriksen",
+        "title": "Bo Henriksen – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «On 10 October 2022, he was confirmed as the new head coach of FC Zürich. He signed a contract until summer 2024 with the defending Swiss champions, who found themselves at the bottom of the league after ten games played and with only four points» … «earning their first win in the Europa League that season following a 2–1 victory over Bodø/Glimt.»"
+      }
+    ],
+    "verify": {
+      "subject": "Bo Henriksen",
+      "mustMention": [
+        "FC Zürich",
+        "Bodø/Glimt"
+      ]
+    }
+  },
+  {
+    "id": "tq-christian-michelsen-2",
+    "coachId": "christian-michelsen",
+    "category": "trener",
+    "prompt": "Hvilken Tippeliga-klubb ble Christian Michelsen toppscorer for i 2000-sesongen med 11 mål?",
+    "answer": {
+      "label": "Stabæk",
+      "aliases": [
+        "Stabæk Fotball"
+      ]
+    },
+    "fact": "Han gikk til Stabæk fra moderklubben Clausenengen i 1999.",
+    "era": 2000,
+    "difficulty": 3,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Christian_Michelsen_(fotballspiller)",
+        "title": "Christian Michelsen (fotballspiller) – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Han gikk fra Clausenengen til Stabæk i 1999, og ble klubbens toppscorer i eliteserien i 2000-sesongen med 11 mål.»"
+      }
+    ],
+    "verify": {
+      "subject": "Christian Michelsen (fotballspiller)",
+      "mustMention": [
+        "Stabæk",
+        "11 mål"
+      ]
+    }
+  },
+  {
+    "id": "tq-thomas-frank-1",
+    "coachId": "thomas-frank",
+    "category": "trener",
+    "prompt": "Hvilken engelsk klubb ledet dansken Thomas Frank opp til Premier League etter 2020/21-sesongen?",
+    "answer": {
+      "label": "Brentford",
+      "aliases": [
+        "Brentford FC"
+      ]
+    },
+    "fact": "Han ble bare den andre hovedtreneren i klubbens historie som rykket opp til øverste nivå i England.",
+    "era": 2021,
+    "difficulty": 1,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Thomas_Frank_(football_manager)",
+        "title": "Thomas Frank (football manager) – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «At the end of the 2020–21 season, Frank became only the second Brentford head coach or manager to achieve promotion to the top-flight of English football.»"
+      }
+    ],
+    "verify": {
+      "subject": "Thomas Frank (football manager)",
+      "mustMention": [
+        "Brentford",
+        "2020–21"
+      ]
+    }
+  },
+  {
+    "id": "tq-thomas-frank-2",
+    "coachId": "thomas-frank",
+    "category": "trener",
+    "prompt": "Hvilken dansk storklubb var Thomas Franks første hovedtrenerjobb i seniorfotball i 2013?",
+    "answer": {
+      "label": "Brøndby",
+      "aliases": [
+        "Brøndby IF"
+      ]
+    },
+    "fact": "Han ledet Brøndby til fjerdeplass i 2013/14 og tredjeplass i 2014/15.",
+    "era": 2013,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Thomas_Frank_(football_manager)",
+        "title": "Thomas Frank (football manager) – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Frank was named as manager of Danish Superliga club Brøndby on 10 June 2013, his first position in senior football» … «Frank achieved fourth and third-place finishes in the 2013–14 and 2014–15 seasons»"
+      }
+    ],
+    "verify": {
+      "subject": "Thomas Frank (football manager)",
+      "mustMention": [
+        "Brøndby",
+        "2013"
+      ]
+    }
+  },
+  {
+    "id": "tq-thomas-frank-3",
+    "coachId": "thomas-frank",
+    "category": "trener",
+    "prompt": "Hvilken engelsk storklubb tok dansken Thomas Frank over som hovedtrener for i juni 2025?",
+    "answer": {
+      "label": "Tottenham Hotspur",
+      "aliases": [
+        "Tottenham",
+        "Spurs"
+      ]
+    },
+    "fact": "Oppholdet varte i åtte måneder før han fikk sparken i februar 2026.",
+    "era": 2025,
+    "difficulty": 3,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Thomas_Frank_(football_manager)",
+        "title": "Thomas Frank (football manager) – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «In June 2025, Frank departed from Brentford after seven years at the club to join Tottenham Hotspur as head coach. After eight months in charge, Frank was dismissed by Tottenham Hotspur in February 2026»"
+      }
+    ],
+    "verify": {
+      "subject": "Thomas Frank (football manager)",
+      "mustMention": [
+        "Tottenham Hotspur",
+        "2025"
+      ]
+    }
+  },
+  {
+    "id": "tq-pia-sundhage-1",
+    "coachId": "pia-sundhage",
+    "category": "trener",
+    "prompt": "Hvilket landslag ledet svenske Pia Sundhage til to strake OL-gull fra 2008 til 2012?",
+    "answer": {
+      "label": "USA",
+      "aliases": []
+    },
+    "fact": "Suksessen gjorde at hun ble kåret til FIFA World Coach of the Year i 2012.",
+    "era": 2012,
+    "difficulty": 1,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Pia_Sundhage",
+        "title": "Pia Sundhage – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Sundhage was the head coach of the United States national team from 2008 to 2012 and led the team to two Olympic gold medals and a silver medal at the World Cup. Her success led to her winning the 2012 FIFA World Coach of the Year.»"
+      }
+    ],
+    "verify": {
+      "subject": "Pia Sundhage",
+      "mustMention": [
+        "United States",
+        "2012",
+        "USA"
+      ]
+    }
+  },
+  {
+    "id": "tq-pia-sundhage-2",
+    "coachId": "pia-sundhage",
+    "category": "trener",
+    "prompt": "Hvilket søramerikansk landslag trente Pia Sundhage fra 2019 til 2023?",
+    "answer": {
+      "label": "Brasil",
+      "aliases": []
+    },
+    "fact": "Før Brasil hadde hun ledet hjemlandet Sverige til OL-sølv i 2016.",
+    "era": 2019,
+    "difficulty": 1,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Pia_Sundhage",
+        "title": "Pia Sundhage – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Sundhage later became the head coach of her native Sweden from 2012 to 2017, winning an Olympic silver medal in 2016. She coached the Brazil national team from 2019 to 2023.»"
+      }
+    ],
+    "verify": {
+      "subject": "Pia Sundhage",
+      "mustMention": [
+        "Brazil",
+        "2019",
+        "Brasil"
+      ]
+    }
+  },
+  {
+    "id": "tq-pia-sundhage-3",
+    "coachId": "pia-sundhage",
+    "category": "trener",
+    "prompt": "Hvilken berømt stadion scoret Pia Sundhage det første målet i en kvinnekamp på i 1989?",
+    "answer": {
+      "label": "Wembley Stadium",
+      "aliases": [
+        "Wembley"
+      ]
+    },
+    "fact": "Sverige vant kampen 2–0 mot England i forspillet til Rous Cup.",
+    "era": 1989,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Pia_Sundhage",
+        "title": "Pia Sundhage – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «In 1989 Sundhage scored the first goal in a women's match at Wembley Stadium, as Sweden beat England 2–0 in a curtain–raiser for the Rous Cup.»"
+      }
+    ],
+    "verify": {
+      "subject": "Pia Sundhage",
+      "mustMention": [
+        "Wembley Stadium",
+        "1989"
+      ]
+    }
+  },
+  {
+    "id": "tq-martin-sjogren-1",
+    "coachId": "martin-sjogren",
+    "category": "trener",
+    "prompt": "Hvilket landslag var svenske Martin Sjögren landslagssjef for fra desember 2016 til juli 2022?",
+    "answer": {
+      "label": "Norges kvinnelandslag",
+      "aliases": [
+        "Norge",
+        "Kvinnelandslaget"
+      ]
+    },
+    "fact": "Under hans ledelse nådde Norge kvartfinalen i VM i Frankrike i 2019.",
+    "era": 2019,
+    "difficulty": 1,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Martin_Sj%C3%B6gren",
+        "title": "Martin Sjögren – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Fra desember 2016 til juli 2022 var han trener for Norges kvinnelandslag i fotball.» … «To år senere tok han Norge til kvartfinale i VM i Frankrike 2019.»"
+      }
+    ],
+    "verify": {
+      "subject": "Martin Sjögren",
+      "mustMention": [
+        "Norges kvinnelandslag",
+        "2019"
+      ]
+    }
+  },
+  {
+    "id": "tq-martin-sjogren-2",
+    "coachId": "martin-sjogren",
+    "category": "trener",
+    "prompt": "Hvilken svensk klubb ledet Martin Sjögren til seriemesterskap i Damallsvenskan i 2016, rett før han tok over Norge?",
+    "answer": {
+      "label": "Linköpings FC",
+      "aliases": [
+        "Linköping"
+      ]
+    },
+    "fact": "Tidligere hadde han også vunnet to seriegull med LdB FC Malmö i 2010 og 2011.",
+    "era": 2016,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://no.wikipedia.org/wiki/Martin_Sj%C3%B6gren",
+        "title": "Martin Sjögren – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Deretter trente han Linköpings FC fra 2012 til 2016, og ledet laget til seriemesterskap i Damallsvenskan i 2016.» … «LdB FC Malmö, som vant to seriemesterskap under hans ledelse i 2010 og 2011.»"
+      }
+    ],
+    "verify": {
+      "subject": "Martin Sjögren",
+      "mustMention": [
+        "Linköpings FC",
+        "2016"
+      ]
+    }
+  },
+  {
+    "id": "tq-sami-hyypia-1",
+    "coachId": "sami-hyypia",
+    "category": "trener",
+    "prompt": "Hvilken engelsk storklubb spilte finnen Sami Hyypiä ti år for og vant Champions League med i 2005?",
+    "answer": {
+      "label": "Liverpool",
+      "aliases": [
+        "Liverpool FC"
+      ]
+    },
+    "fact": "Han kom til klubben fra nederlandske Willem II i 1999 for 2,6 millioner pund.",
+    "era": 2005,
+    "difficulty": 1,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Sami_Hyypi%C3%A4",
+        "title": "Sami Hyypiä – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «In 1999, he moved to Liverpool, the team he supported as a child, in a deal worth £2.6 million.» … «Hyypiä won his highest football honour in 2005 as part of Liverpool's victorious 2004–05 Champions League campaign»"
+      }
+    ],
+    "verify": {
+      "subject": "Sami Hyypiä",
+      "mustMention": [
+        "Liverpool",
+        "2005"
+      ]
+    }
+  },
+  {
+    "id": "tq-sami-hyypia-2",
+    "coachId": "sami-hyypia",
+    "category": "trener",
+    "prompt": "Hvilken tysk Bundesliga-klubb avsluttet Sami Hyypiä spillerkarrieren i og returnerte til som trener fra 2012/13-sesongen?",
+    "answer": {
+      "label": "Bayer Leverkusen",
+      "aliases": [
+        "Leverkusen"
+      ]
+    },
+    "fact": "Han fikk 105 A-landskamper for Finland og ble innlemmet i Finlands sports Hall of Fame i 2024.",
+    "era": 2012,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Sami_Hyypi%C3%A4",
+        "title": "Sami Hyypiä – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «From 2009 to 2011, Hyypiä played for German Bundesliga side Bayer Leverkusen, where he retired as a player in 2011.» … «From the 2012–13 season, he returned to Bayer Leverkusen as its full team manager.» … «with 105 caps before retiring in 2010» … «Hyypiä was named in the Finnish Sports Hall of Fame in 2024.»"
+      }
+    ],
+    "verify": {
+      "subject": "Sami Hyypiä",
+      "mustMention": [
+        "Bayer Leverkusen",
+        "2012–13"
+      ]
+    }
+  },
+  {
+    "id": "tq-sami-hyypia-3",
+    "coachId": "sami-hyypia",
+    "category": "trener",
+    "prompt": "Hvilken sveitsisk klubb trente Sami Hyypiä fra august 2015 til mai 2016?",
+    "answer": {
+      "label": "FC Zürich",
+      "aliases": [
+        "Zürich"
+      ]
+    },
+    "fact": "Før oppholdet i Sveits hadde han trent engelske Brighton & Hove Albion i 2014.",
+    "era": 2015,
+    "difficulty": 3,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Sami_Hyypi%C3%A4",
+        "title": "Sami Hyypiä – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «he returned to English football in 2014 for a brief spell as manager of now Premier League club Brighton & Hove Albion. From August 2015 to May 2016, he was manager of Swiss club Zürich.»"
+      }
+    ],
+    "verify": {
+      "subject": "Sami Hyypiä",
+      "mustMention": [
+        "Zürich",
+        "2015",
+        "FC Zürich"
+      ]
+    }
+  },
+  {
+    "id": "tq-rikard-norling-1",
+    "coachId": "rikard-norling",
+    "category": "trener",
+    "prompt": "Hvilken svensk storklubb vant Rikard Norling Allsvenskan med i 2013 etter å ha erstattet Roland Nilsson i 2011?",
+    "answer": {
+      "label": "Malmö FF",
+      "aliases": [
+        "Malmö"
+      ]
+    },
+    "fact": "I mai 2016 vendte Norling tilbake som hovedtrener for barndomsklubben AIK.",
+    "era": 2013,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Rikard_Norling",
+        "title": "Rikard Norling – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Halfway through the 2011 season he was presented as the new manager for reigning Swedish champions Malmö FF to replace Roland Nilsson. At Malmö FF he won the 2013 league title» … «In May 2016 Norling returned to AIK as manager again.»"
+      }
+    ],
+    "verify": {
+      "subject": "Rikard Norling",
+      "mustMention": [
+        "Malmö FF",
+        "2013"
+      ]
+    }
+  },
+  {
+    "id": "tq-rikard-norling-2",
+    "coachId": "rikard-norling",
+    "category": "trener",
+    "prompt": "Mot hvilken engelsk klubb ledet Rikard Norling AIK på Wembley i Champions League i 1999 mens Stuart Baxter var utestengt?",
+    "answer": {
+      "label": "Arsenal",
+      "aliases": [
+        "Arsenal FC"
+      ]
+    },
+    "fact": "Baxter var utestengt etter en episode mot fjerdedommeren i kampen mot Barcelona.",
+    "era": 1999,
+    "difficulty": 3,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Rikard_Norling",
+        "title": "Rikard Norling – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «With Baxter suspended after verbally abusing the fourth official during the first round group match against FC Barcelona, Norling saw himself at the helm when AIK played Arsenal at Wembley Stadium.»"
+      }
+    ],
+    "verify": {
+      "subject": "Rikard Norling",
+      "mustMention": [
+        "Arsenal",
+        "Wembley Stadium"
+      ]
+    }
+  },
+  {
+    "id": "tq-stuart-baxter-1",
+    "coachId": "stuart-baxter",
+    "category": "trener",
+    "prompt": "Hvilken Stockholms-klubb ledet Stuart Baxter til svensk seriegull i 1998 og gruppespill i Champions League året etter?",
+    "answer": {
+      "label": "AIK",
+      "aliases": []
+    },
+    "fact": "I gruppespillet i Champions League møtte laget Barcelona, Arsenal og Fiorentina.",
+    "era": 1998,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Stuart_Baxter",
+        "title": "Stuart Baxter – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «In 1998, Baxter was bought back to Sweden by AIK, where he guided them to the Swedish championship. Having qualified for the UEFA Champions League, Baxter took AIK into the group stages where the Swedish champions played against some of Europe's largest teams, such as Barcelona, Arsenal and Fiorentina.»"
+      }
+    ],
+    "verify": {
+      "subject": "Stuart Baxter",
+      "mustMention": [
+        "AIK",
+        "1998"
+      ]
+    }
+  },
+  {
+    "id": "tq-stuart-baxter-2",
+    "coachId": "stuart-baxter",
+    "category": "trener",
+    "prompt": "Hvilket nordisk landslag ble Stuart Baxter landslagssjef for i starten av 2008?",
+    "answer": {
+      "label": "Finland",
+      "aliases": []
+    },
+    "fact": "Tidligere hadde han også vært landslagssjef for Sør-Afrika og Englands U19-landslag.",
+    "era": 2008,
+    "difficulty": 1,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Stuart_Baxter",
+        "title": "Stuart Baxter – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «At the beginning of 2008, Baxter was appointed manager of Finland national team on a two-year contract.» … «In international football, he has managed South Africa twice as well as Finland and the England under-19 team.»"
+      }
+    ],
+    "verify": {
+      "subject": "Stuart Baxter",
+      "mustMention": [
+        "Finland",
+        "2008"
+      ]
+    }
+  },
+  {
+    "id": "tq-stuart-baxter-3",
+    "coachId": "stuart-baxter",
+    "category": "trener",
+    "prompt": "Hvilken liten norsk klubb i Nord-Norge var Stuart Baxters første hovedtrenerjobb for et seniorlag i 1986?",
+    "answer": {
+      "label": "IF Skarp",
+      "aliases": [
+        "Skarp"
+      ]
+    },
+    "fact": "Året etter fikk han jobb i portugisiske Vitória de Setúbal før tre år i Halmstads BK.",
+    "era": 1986,
+    "difficulty": 3,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Stuart_Baxter",
+        "title": "Stuart Baxter – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «In 1986, he was appointed manager of minor Norwegian side IF Skarp. The following year he landed a larger managerial role with Portuguese team Vitória de Setúbal»"
+      }
+    ],
+    "verify": {
+      "subject": "Stuart Baxter",
+      "mustMention": [
+        "IF Skarp",
+        "1986"
+      ]
+    }
+  },
+  {
+    "id": "tq-roland-nilsson-1",
+    "coachId": "roland-nilsson",
+    "category": "trener",
+    "prompt": "Hvilken norsk trener tok Roland Nilsson over etter i FC København sommeren 2011?",
+    "answer": {
+      "label": "Ståle Solbakken",
+      "aliases": [
+        "Solbakken"
+      ]
+    },
+    "fact": "Nilsson kom fra seriegull med Malmö FF i 2010, men fikk sparken i FCK i januar 2012.",
+    "era": 2011,
+    "difficulty": 1,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Roland_Nilsson",
+        "title": "Roland Nilsson – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «He won his first major honour as a manager in 2010 with Malmö FF when the team won Allsvenskan. On 1 April 2011 Copenhagen confirmed Nilsson as the club's new manager to replace Ståle Solbakken» … «was sacked after six months on 9 January 2012.»"
+      }
+    ],
+    "verify": {
+      "subject": "Roland Nilsson",
+      "mustMention": [
+        "Ståle Solbakken",
+        "2011"
+      ]
+    }
+  },
+  {
+    "id": "tq-roland-nilsson-2",
+    "coachId": "roland-nilsson",
+    "category": "trener",
+    "prompt": "Hvilken svensk storklubb vant Roland Nilsson UEFA-cupen med som spiller i 1987 etter finaleseier mot Dundee United?",
+    "answer": {
+      "label": "IFK Göteborg",
+      "aliases": [
+        "Göteborg"
+      ]
+    },
+    "fact": "Nilsson spilte totalt 116 A-landskamper for Sverige.",
+    "era": 1987,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Roland_Nilsson",
+        "title": "Roland Nilsson – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Nilsson played 116 games for Sweden» … «played a key role in IFK's UEFA Cup success, during which the team knocked out, amongst others, Internazionale before beating Dundee United in the final.»"
+      }
+    ],
+    "verify": {
+      "subject": "Roland Nilsson",
+      "mustMention": [
+        "IFK Göteborg",
+        "Dundee United"
+      ]
+    }
+  },
+  {
+    "id": "tq-jorgen-lennartsson-1",
+    "coachId": "jorgen-lennartsson",
+    "category": "trener",
+    "prompt": "Hvilken svensk klubb vant Jörgen Lennartsson Allsvenskan med i 2012 etter én sesong i Stabæk?",
+    "answer": {
+      "label": "IF Elfsborg",
+      "aliases": [
+        "Elfsborg"
+      ]
+    },
+    "fact": "Han hadde overtatt etter Magnus Haglund, som gikk til Lillestrøm.",
+    "era": 2012,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/J%C3%B6rgen_Lennartsson",
+        "title": "Jörgen Lennartsson – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Before the 2012 Allsvenskan season, Lennartsson signed a four-year contract as a head manager for IF Elfsborg. He took over Elfsborg from Magnus Haglund» … «IF Elfsborg\n\nAllsvenskan: 2012 Allsvenskan»"
+      }
+    ],
+    "verify": {
+      "subject": "Jörgen Lennartsson",
+      "mustMention": [
+        "IF Elfsborg",
+        "2012"
+      ]
+    }
+  },
+  {
+    "id": "tq-jorgen-lennartsson-2",
+    "coachId": "jorgen-lennartsson",
+    "category": "trener",
+    "prompt": "Hvilken svensk trener tok Jörgen Lennartsson over etter i Stabæk fra 1. januar 2011?",
+    "answer": {
+      "label": "Jan Jönsson",
+      "aliases": [
+        "Jönsson"
+      ]
+    },
+    "fact": "Lennartsson forlot Stabæk etter bare én sesong på grunn av klubbens store økonomiske problemer.",
+    "era": 2011,
+    "difficulty": 3,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/J%C3%B6rgen_Lennartsson",
+        "title": "Jörgen Lennartsson – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «On 2 August 2010, Stabæk announced that Lennartson would take over as head coach, and replace Jan Jönsson on 1 January 2011. But only after one season in Stabæk, Lennartson had to leave his post as a manager due to Stabæks big economic problems.»"
+      }
+    ],
+    "verify": {
+      "subject": "Jörgen Lennartsson",
+      "mustMention": [
+        "Jan Jönsson",
+        "2011"
+      ]
+    }
+  },
+  {
+    "id": "tq-henrik-rydstrom-1",
+    "coachId": "henrik-rydstrom",
+    "category": "trener",
+    "prompt": "Hvilken svensk storklubb ledet Henrik Rydström til to strake gull i Allsvenskan i 2023 og 2024?",
+    "answer": {
+      "label": "Malmö FF",
+      "aliases": [
+        "Malmö"
+      ]
+    },
+    "fact": "I 2023/24 vant laget hans også den svenske cupen.",
+    "era": 2024,
+    "difficulty": 1,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Henrik_Rydstr%C3%B6m",
+        "title": "Henrik Rydström – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «Malmö FF\n\nAllsvenskan: 2023, 2024\nSvenska Cupen: 2023–24»"
+      }
+    ],
+    "verify": {
+      "subject": "Henrik Rydström",
+      "mustMention": [
+        "Malmö FF",
+        "2023, 2024"
+      ]
+    }
+  },
+  {
+    "id": "tq-henrik-rydstrom-2",
+    "coachId": "henrik-rydstrom",
+    "category": "trener",
+    "prompt": "Hvilken svensk klubb har Henrik Rydström klubbrekorden i med hele 802 spilte kamper fra 1994 til 2013?",
+    "answer": {
+      "label": "Kalmar FF",
+      "aliases": [
+        "Kalmar"
+      ]
+    },
+    "fact": "Han vant Allsvenskan som spiller med klubben i 2008 og den svenske cupen i 2007.",
+    "era": 2013,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Henrik_Rydstr%C3%B6m",
+        "title": "Henrik Rydström – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «He made his debut for Kalmar FF in 1994 and played his last game for the team in 2013.» … «Rydström holds the club record for most games played for Kalmar FF with 802 games.» … «Kalmar FF\n\nAllsvenskan: 2008\nSvenska Cupen: 2007»"
+      }
+    ],
+    "verify": {
+      "subject": "Henrik Rydström",
+      "mustMention": [
+        "Kalmar FF",
+        "802"
+      ]
+    }
+  },
+  {
+    "id": "tq-jess-thorup-1",
+    "coachId": "jess-thorup",
+    "category": "trener",
+    "prompt": "Hvilken dansk klubb vant Jess Thorup den danske cupen med i 2012/13, før han ble kåret til årets trener i Danmark?",
+    "answer": {
+      "label": "Esbjerg fB",
+      "aliases": [
+        "Esbjerg"
+      ]
+    },
+    "fact": "Esbjerg vant cupfinalen mot Randers etter å ha rykket rett opp igjen sesongen før.",
+    "era": 2013,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Jess_Thorup",
+        "title": "Jess Thorup – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «won the Danish Cup in 2012–13, beating Randers. Thorup was then voted Danish Football Manager of the Year for 2013.»"
+      }
+    ],
+    "verify": {
+      "subject": "Jess Thorup",
+      "mustMention": [
+        "Esbjerg",
+        "2012–13",
+        "Esbjerg fB"
+      ]
+    }
+  },
+  {
+    "id": "tq-jess-thorup-2",
+    "coachId": "jess-thorup",
+    "category": "trener",
+    "prompt": "Hvilken engelsk storklubb tapte 1–2 for Jess Thorups FC Midtjylland i første kamp i Europa League-sluttspillet i 2016?",
+    "answer": {
+      "label": "Manchester United",
+      "aliases": [
+        "Man United"
+      ]
+    },
+    "fact": "Returoppgjøret endte imidlertid 5–1 til engelskmennene, slik at Midtjylland røk ut.",
+    "era": 2016,
+    "difficulty": 2,
+    "status": "single_source",
+    "sources": [
+      {
+        "url": "https://en.wikipedia.org/wiki/Jess_Thorup",
+        "title": "Jess Thorup – Wikipedia",
+        "kind": "web",
+        "accessed": "2026-12-29",
+        "note": "Lest mot artikkelteksten 29. desember 2026 (Trener Genius-utvidelse), av Grok Bot og ikke av et menneske: «the club caught the eye with a 2–1 first leg win over Premier League giants Manchester United, but were eliminated from the competition after a 5–1 defeat in the second leg.»"
+      }
+    ],
+    "verify": {
+      "subject": "Jess Thorup",
+      "mustMention": [
+        "Manchester United",
+        "2015–16"
+      ]
+    }
   }
 ]

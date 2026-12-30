@@ -111,6 +111,31 @@ The 2 medium and 24 hard entries left over on 9 October are used first, in round
 The next extension again needs easy questions: all 32 new easy entries are used. 2 medium
 and 10 hard reviewed entries are left over.
 
+**Extension, 30 December.** 108 more reviewed entries (30 easy, 58 medium, 20 hard)
+give 126 rounds, to about 28 January. Rounds 1–96 are unchanged (byte-identical
+`buildGeniusPuzzles()` output before and after); new entries are appended in hash order.
+The 2 medium and 10 hard entries left over on 22 November are used first, in rounds 97–126.
+- All 108 are new bank entries; no `recall` entries were reused. 16 coaches were added to
+  `trenere.json` to get enough easy questions: Erling Moe, Geir Bakke, Lars Bohinen,
+  Vegard Hansen, Christian Michelsen, Thomas Frank, Pia Sundhage, Martin Sjögren,
+  Sami Hyypiä, Rikard Norling, Stuart Baxter, Roland Nilsson, Jörgen Lennartsson,
+  Henrik Rydström, Jess Thorup and Bo Henriksen. Their spells are `recall`, like the rest
+  of the file.
+- Every answer, wrong-answer premise and fact was checked against a sentence in one
+  Norwegian or English Wikipedia article fetched 29 December. The sentence is quoted in
+  the bank entry's source `note`. Status is `single_source`, checked by Grok Bot and not
+  by a person. A second, independent check (Boss, 29 December) found wording problems
+  that were fixed before merge.
+- The rules from 25 September, 9 October and 22 November still apply: match questions say
+  who lost («tapte 1–2 for»), no prompt contains its own answer or an alias, and no prompt
+  or fact gives away the answer to another new question.
+- Entries from 2024–26 describe recent events and should be checked again if anything
+  changes: Erling Moe leaving Molde, Thomas Frank at Tottenham, Bo Henriksen at Mainz,
+  Henrik Rydström at Malmö, and the fact texts for Christian Michelsen and Sami Hyypiä.
+
+The next extension again needs easy questions: all 30 new easy entries are used. 0 medium
+and 0 hard reviewed entries are left over.
+
 Unreviewed bank entries are deliberately excluded. If no daily round exists, the
 screen says the round is not ready; it does not silently repeat questions.
 

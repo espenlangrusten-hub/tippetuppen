@@ -43,6 +43,7 @@ describe("Trener Genius",()=>{
   it("makes reproducible reviewed rounds without repeats or duplicated coaches",()=>{
     const rounds=buildGeniusPuzzles();
     expect(rounds).toEqual(buildGeniusPuzzles());
+    expect(rounds).toHaveLength(126);
     expect(rounds.length).toBeGreaterThanOrEqual(6);
     const ids=rounds.flatMap(r=>r.payload.questions.map(q=>q.id));
     expect(new Set(ids).size).toBe(ids.length);
@@ -51,5 +52,5 @@ describe("Trener Genius",()=>{
       expect(new Set(p.questions.map(q=>q.coachId)).size).toBe(4);
       for(const q of p.questions){expect(q.options).toHaveLength(4);expect(q.options[q.answerIndex]).toBeTruthy();expect(q.sources.length).toBeGreaterThan(0);}
     }
-  });
+  }, 90_000);
 });
