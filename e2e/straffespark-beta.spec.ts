@@ -28,9 +28,12 @@ test("daily Straffespark plays exactly five questions and restarts the same dail
 
 test("home presents Straffespark as a daily game after Finn spilleren", async ({ page }) => {
   await page.goto("/");
-  // The Julespesial banner (an h2 in the same region) is visible while the event
-  // is open; it is not one of the six daily game cards.
-  const cards = (await page.getByRole("region", { name: "Dagens spill" }).getByRole("heading", { level: 2 }).allTextContents())
+  // Only linked game cards count: the editorial section heading is not a game.
+  // The linked Christmas banner is also separate from the six daily fixtures.
+  const gamesRegion = page.getByRole("region", { name: "Dagens spill" });
+  const gameHeadings = gamesRegion.getByRole("link").getByRole("heading", { level: 2 });
+  await expect(gameHeadings.filter({ hasNotText: "Julespesial" })).toHaveCount(6);
+  const cards = (await gameHeadings.allTextContents())
     .map((t) => t.trim())
     .filter((t) => t !== "Julespesial");
   expect(cards).toHaveLength(6);
