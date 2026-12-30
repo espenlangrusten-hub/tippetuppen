@@ -131,7 +131,7 @@ display:flex;
 align-items:baseline;
 gap:28px
 }
-.sectionHeading h3 {
+.sectionHeading h2 {
 font:700 30px Georgia,serif;
 letter-spacing:-.04em;
 white-space:nowrap
@@ -463,7 +463,7 @@ align-items:start
 .sectionHeading>div {
 display:block
 }
-.sectionHeading h3 {
+.sectionHeading h2 {
 font-size:28px
 }
 .sectionHeading p {
@@ -712,3 +712,12 @@ transition:none
 @media (prefers-reduced-motion: reduce) {
   .xmasBanner::after { animation: none; }
 }
+
+/* Printed fixture numbers echo the seasonal match programme year-round. */
+.cardNo { position:absolute; z-index:1; top:9px; left:9px; background:#fff7e7; color:#284839; border:1px solid #959681; padding:2px 6px; font:700 11px/1.35 ui-monospace,monospace; }
+.sectionHeading h2 { white-space:normal; }
+.gameCard:focus-visible { outline:3px solid #24674a; outline-offset:2px; }
+.matchNotes { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:4px 20px; color:#506054; margin:0; padding:8px clamp(18px,3.4vw,48px); background:#f2ecdf; border-bottom:1px solid #d9cfbc; font-size:12px; }
+.matchNotes .nudge { margin:0; font-size:12px; }
+.matchNotes>a { text-decoration:underline; text-underline-offset:2px; }
+@media(prefers-reduced-motion:reduce) { .gameCard:hover { transform:none; } }

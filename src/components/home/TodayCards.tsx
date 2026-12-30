@@ -10,7 +10,10 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { apiGet } from "@/lib/api";
 import { BASE_PATH, type GameSlug } from "@/lib/site";
-import { formatDateNo, osloDateKey } from "@/lib/dates";
+import { formatDateNo } from "@/lib/dates";
+import { isNewYear } from "@/lib/nyttarsquiz";
+import { useOsloDay } from "./useOsloDay";
+import { NewYearHero } from "./NewYearHero";
 import { isJuleOpen } from "@/lib/julespesial";
 import { SeasonEyebrow, SeasonHeroDecor, useJuleSesong } from "@/components/layout/JuleSesong";
 import { loadRecords } from "@/lib/storage";
@@ -45,13 +48,12 @@ const games = KJAPPEN_ENABLED ? allGames : allGames.filter((g) => g.slug !== "kj
 export function TodayCards() {
   const [done, setDone] = useState<Partial<Record<DailySlug, boolean>>>({});
   const [streak, setStreak] = useState<number | null>(null);
-  const [special, setSpecial] = useState<{ open: boolean; today: string } | null>(null);
+  const today = useOsloDay();
+  const newYear = isNewYear(today);
   const xmas = useJuleSesong();
 
   useEffect(() => {
     let active = true;
-    const today = osloDateKey();
-    setSpecial({ open: isJuleOpen(today), today });
     apiGet<{ ok: boolean; today?: string }>("/today?game=mangler-xi")
       .then((response) => {
         if (!active || !response.today) return;
@@ -65,7 +67,7 @@ export function TodayCards() {
 
   return (
     <div className={s.page}>
-      <section className={`${s.hero} season-surface`}>
+      {newYear ? <NewYearHero /> : <section className={`${s.hero} season-surface`}>
         <SeasonHeroDecor />
         <div className={s.heroCopy}>
           <SeasonEyebrow className={s.eyebrow} tail="For alle" />
@@ -83,27 +85,28 @@ export function TodayCards() {
         <div className={s.heroArt} aria-hidden="true">
           <ReferenceArt name="homeHero" />
         </div>
-      </section>
+      </section>}
+      {newYear && <div className={s.matchNotes}><AccountNudge />{streak ? <span>{streak} {streak === 1 ? "dag" : "dager"} på rad</span> : null}{isJuleOpen(today) && <Link href="/julespesial/">Siste julerunde: spill om ligapoeng →</Link>}</div>}
 
       <PrizeSection />
 
       <section id="spill" className={s.gamesSection} aria-label="Dagens spill">
         <div className={s.sectionHeading}>
           <div>
-            <h3>Våre spill</h3>
-            <p>Seks ulike måter å teste fotballkunnskapene dine på. Nye oppgaver hver dag!</p>
+            <h2>{newYear ? "Dagens kampprogram" : "Våre spill"}</h2>
+            <p>Seks fotballspill. Velg din favoritt, eller prøv en du ikke har spilt før.</p>
           </div>
           <Link href="/arkiv/">Se alle spill <span aria-hidden="true">→</span></Link>
         </div>
 
-        {special?.open && (
+        {!newYear && isJuleOpen(today) && (
           <Link
             href="/julespesial/"
             className={s.xmasBanner}
             aria-label={done.julespesial ? "Se resultat for Julespesialen" : "Spill Julespesialen"}
           >
             <div className={s.xmasCopy}>
-              <p className={s.xmasKicker}>Julespesial · {formatDateNo(special.today)}</p>
+              <p className={s.xmasKicker}>Julespesial · {formatDateNo(today)}</p>
               <h2>Jule<span>spesial</span></h2>
               <p>Fem lette, fem middels og fem vanskelige spørsmål. Poengene teller i ligaen — helt til 30. desember.</p>
             </div>
@@ -114,7 +117,7 @@ export function TodayCards() {
         )}
 
         <div className={s.gameGrid}>
-          {games.map((game) => {
+          {games.map((game, index) => {
             const completed = game.recordSlug ? done[game.recordSlug] : false;
             return (
               <Link
@@ -132,6 +135,7 @@ export function TodayCards() {
                 }
               >
                 <div className={s.gameArt}>
+                  <span aria-hidden="true" className={s.cardNo}>{String(index + 1).padStart(2, "0")}</span>
                   {game.art === "trainer"
                     ? <Image src={BASE_PATH + game.image!} alt="" fill sizes="(max-width: 760px) 50vw, 20vw" />
                     : game.art === "word"
@@ -146,7 +150,7 @@ export function TodayCards() {
                     <p>{game.description}</p>
                   </div>
                   <span className={s.gameArrow} aria-hidden="true">→</span>
-                  <small>{completed ? "✓ Fullført" : game.slug === "kjappen" ? "Spill Kjappen →" : xmas ? "I JULETIDEN" : "NYE OPPGAVER HVER DAG"}</small>
+                  <small>{completed ? "✓ Fullført" : game.slug === "kjappen" ? "Spill Kjappen →" : xmas ? "I JULETIDEN" : "DAGENS RUNDE"}</small>
                 </div>
               </Link>
             );

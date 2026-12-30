@@ -2,6 +2,7 @@
 
 import { useEffect, useState, type ReactNode } from "react";
 import { msUntilNextOsloMidnight, osloDateKey } from "@/lib/dates";
+import { isNewYear } from "@/lib/nyttarsquiz";
 import { isJuleSeason } from "@/lib/julespesial";
 
 /** Client-only: the static export cannot know the visitor’s Oslo date at build time. */
@@ -11,7 +12,8 @@ export function useJuleSesong(): boolean {
   useEffect(() => {
     let timer: number | undefined;
     const sync = () => {
-      setOpen(isJuleSeason(osloDateKey()));
+      const today = osloDateKey();
+      setOpen(isJuleSeason(today) && !isNewYear(today));
       timer = window.setTimeout(sync, msUntilNextOsloMidnight() + 50);
     };
     sync();

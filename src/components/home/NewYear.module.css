@@ -1,0 +1,73 @@
+
+/* A two-colour match programme, with a perforated illustrated ticket. */
+.cover,.quizWrap { --pine:#173e35; --paper:#fff8e8; --gold:#f5cb82; --rust:#99513d; }
+.cover { color:var(--paper); isolation:isolate; position:relative; background:radial-gradient(ellipse at 72% 4%,#24483f,transparent 65%),#102e29; padding:15px clamp(18px,3.4vw,48px) 34px; border-bottom:5px solid #ba9b64; }
+.folio,.mast,.printHead,.poster figcaption,.kicker,.meta,.pre,.fine { font-family:ui-monospace,SFMono-Regular,Consolas,monospace; }
+.folio,.mast { display:flex; justify-content:space-between; gap:12px; align-items:center; font-size:10px; font-weight:700; letter-spacing:.14em; }
+.folio { color:#deccb0; border-bottom:1px solid #708878; padding:0 0 10px; }
+.spread { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.95fr); align-items:center; gap:clamp(24px,5vw,82px); padding-top:23px; }
+.coverCopy { padding:4px 0; }
+.kicker,.pre { text-transform:uppercase; font-size:11px; letter-spacing:.14em; font-weight:700; line-height:1.6; }
+.cover .kicker,.quizHead .kicker { color:var(--gold); }
+.kicker i { display:inline-block; width:24px; height:1px; margin:0 .4em; background:currentColor; vertical-align:middle; }
+.cover h1 { font:700 clamp(42px,5.9vw,89px)/.98 Georgia,serif; letter-spacing:-.065em; margin:13px 0; color:var(--paper); }
+.cover h1 em { color:var(--gold); font-weight:400; }
+.ingress { color:#f1eadb; font-size:clamp(15px,1.15vw,18px); line-height:1.5; max-width:40ch; }
+.actions { margin-top:23px; display:flex; align-items:center; gap:10px 22px; flex-wrap:wrap; }
+.gold,.quizCta { display:inline-flex; justify-content:center; align-items:center; min-height:46px; padding:10px 20px; border:1px solid transparent; border-radius:5px; font-weight:750; font-size:16px; gap:18px; cursor:pointer; }
+.gold { color:#152d25; background:var(--gold); box-shadow:0 3px 0 #9b713d; }
+.gold:hover { background:#ffe0a2; }
+.secondary { color:#f4ebd7; font-size:14px; font-weight:650; text-decoration:underline; text-underline-offset:4px; padding:12px 0; }
+.meta { font-size:11px; color:#d6dfd0; margin-top:16px; line-height:1.4; }
+.meta span { margin-inline:3px; color:var(--gold); }
+.poster { margin:0 4px 0 0; background:#ecdfc0; color:#22382e; border:1px solid #f5e6c2; padding:8px 8px 0; box-shadow:4px 5px 0 rgb(5 24 21 / 45%); transform:rotate(1.1deg); }
+.printHead { display:flex; justify-content:space-between; align-items:center; font-size:9px; font-weight:800; letter-spacing:.17em; padding:0 4px 6px; }
+.printHead b { color:#914e39; letter-spacing:.2em; }
+.poster img { width:100%; height:auto; display:block; border:1px solid #315247; }
+.poster figcaption { display:flex; align-items:center; gap:10px; margin-top:6px; padding:7px 4px 8px; border-top:1px dashed #85795b; font-size:9px; font-weight:bold; letter-spacing:.06em; }
+.poster figcaption strong { text-transform:uppercase; margin-left:auto; white-space:nowrap; }
+.poster figcaption i { height:14px; width:37px; background:repeating-linear-gradient(90deg,#344337 0 1px,transparent 1px 3px,#344337 3px 5px,transparent 5px 6px); }
+.quizWrap { max-width:740px; margin:24px auto; background:#faf5e9; border:1px solid #cfc6b0; color:#17342c; border-radius:5px; overflow:hidden; }
+.mast { color:#253f35; padding:11px clamp(18px,4vw,38px); border-bottom:1px solid #c6bda7; }
+.mast a { font:650 14px var(--font-sans),sans-serif; text-decoration:underline; text-underline-offset:3px; }
+.quizHead { padding:24px clamp(18px,4vw,38px) 25px; background:var(--pine); color:var(--paper); border-bottom:4px solid #d1aa68; }
+.quizHead h1 { font:700 clamp(40px,7vw,66px)/1 Georgia,serif; letter-spacing:-.055em; margin:5px 0 8px; color:var(--paper); }
+.quizHead>p:last-child { font-size:14px; color:#e7e7d3; }
+.panel { padding:23px clamp(18px,4vw,38px) 27px; }
+.panel h2 { margin:12px 0 17px; font:700 clamp(24px,4vw,34px)/1.12 Georgia,serif; letter-spacing:-.035em; color:#182e27; }
+.panel h2:focus:not(:focus-visible) { outline:none; }
+.pre { color:#79502e; }
+.dashes { display:flex; gap:4px; margin:8px 0 20px; }
+.dashes i { width:22px; height:4px; background:#d6cebb; }
+.dashes i[data-fill=true] { background:#997035; }
+.answers { display:grid; gap:8px; grid-template-columns:repeat(2,minmax(0,1fr)); }
+.answers button { min-height:50px; display:flex; align-items:center; gap:10px; text-align:left; border-radius:4px; border:1px solid #bcb6a5; background:#fffdf6; color:#19332b; padding:10px; font-size:15px; font-weight:650; cursor:pointer; }
+.answers b { flex:none; padding:2px 5px; border:1px solid #c9c0ae; font:600 12px ui-monospace,monospace; }
+.answers button:hover:not(:disabled) { background:#f1e8ce; border-color:#7d6e49; }
+.answers button:disabled { cursor:default; opacity:1; }
+.answers [data-result=right] { background:#e4efdf; border-color:#41774e; }
+.answers [data-result=wrong] { background:#f5e5dd; border-color:#99513d; }
+.answers span { margin-left:auto; font-size:11px; }
+.reveal { margin-top:16px; padding:12px 14px; background:#f1e9d7; line-height:1.5; border-left:3px solid #ac8544; }
+.reveal a { white-space:nowrap; text-decoration:underline; color:#335843; }
+.quizCta { background:#184a39; color:white; margin-top:18px; }
+.quizCta:hover { background:#256346; }
+.review { margin:18px 0 0; padding:12px; border-block:1px solid #cfc6b0; }
+.review summary { font-weight:bold; cursor:pointer; }
+.review li { margin:12px 0 0 20px; list-style:decimal; }
+.review p,.fine { font-size:13px; }
+.fine { padding:14px clamp(18px,4vw,38px); border-top:1px dashed #aba28b; color:#575c4f; line-height:1.6; }
+.cover :focus-visible,.quizWrap :focus-visible { outline:3px solid #a05225; outline-offset:3px; }
+.cover :focus-visible { outline-color:#fff8dc; }
+@media (max-width:760px) {
+ .cover { padding-bottom:20px; }
+ .spread { grid-template-columns:1fr; gap:18px; padding-top:19px; }
+ .cover h1 { font-size:clamp(42px,10vw,66px); }
+ .actions { margin-top:14px; } .meta { margin-top:11px; }
+ .poster { width:min(100%,470px); justify-self:center; transform:rotate(.5deg); }
+ .poster img { max-height:160px; object-fit:cover; object-position:50% 60%; }
+ .folio { font-size:8px; }
+ .quizWrap { margin:10px auto; }
+}
+@media (max-width:530px) { .answers { grid-template-columns:1fr; } .mast { font-size:8px; } }
+@media (max-width:370px) { .cover { padding-inline:14px; } .actions { gap:12px; } .gold { padding-inline:12px; } .poster figcaption { font-size:8px; } }

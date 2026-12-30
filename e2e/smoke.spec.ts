@@ -1,9 +1,10 @@
 import { test, expect } from "@playwright/test";
 
 test.describe("Tippetuppen smoke", () => {
-  test("home shows both games and Mangler XI plays end-to-end", async ({ page }, testInfo) => {
+  test("home presents the current edition and Mangler XI plays end-to-end", async ({ page }, testInfo) => {
     await page.goto("/");
-    await expect(page.getByRole("heading", { level: 1 })).toContainText("du norsk fotball?");
+    // The main heading can change during seasonal editions; the game journey must not.
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText(/du norsk fotball\?|For et fotballår!/);
     await page.screenshot({ path: `e2e/screenshots/home-${testInfo.project.name}.png`, fullPage: true });
     await expect(page.getByRole("link", { name: "Spill dagens XI", exact: true })).toBeVisible();
 
